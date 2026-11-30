@@ -13,7 +13,7 @@ Historical source details retain their recorded approval limits; the [current ca
 > This campaign geography is proposed. Exact distances, bearings and travel times require a map pass. Existing locked geographic constraints remain in force.
 
 ## Identity and terrain
-Canonical name for the ancient surviving dwarf racial capital and the D3 level 15–20 campaign zone. D1 Orndal and D2 Kharvek are distinct zones; no shared umbrella region name is currently established.
+Canonical name for the ancient surviving dwarf racial capital and the D3 level 15–20 campaign zone. D1 Orndal and D2 Karvek are distinct zones; no shared umbrella region name is currently established.
 
 ## Connections
 Existing human–dwarf treaty trade road from the inland route/Tidehold network
