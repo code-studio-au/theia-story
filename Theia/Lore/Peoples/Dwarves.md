@@ -12,11 +12,13 @@ Shaper-created and worshipping; confederation of autonomous holds led by thanes,
 
 ## Launch racial campaign (levels 1–20)
 
+**Locked zone names and identifiers (1 December 2026):** D1 — Orndal (levels 1–7); D2 — Kharvek (levels 8–14); D3 — Kar Durn (levels 15–20). These are three distinct zones. Kar Durn is also the dwarven capital. No collective D1–D3 region name is established; older map labels such as Deepward Holds must not be treated as a canonical umbrella name.
+
 The dwarven story moves from a declining mining community to renewed prosperity and the defence of dwarven sovereignty. Deepsteel is a nonmagical metal; its discovery offers a livelihood, not supernatural power.
 
 - **Orndal (1–7):** Mountain glades and exhausted mines. Borin and Torven confront decline, rescue miners after a collapse and discover Deepsteel in forgotten galleries. Dagna refines it; Torven chooses to stay.
 - **Kharvek (8–14):** Expanding mines and agricultural basins. Expeditions, dangerous wildlife and reckless excavation give way to missing prospectors and the discovery of a concealed, unauthorized Deepsteel operation.
-- **Kar Durn (15–20):** The ancient capital and surrounding highland basin (superseding Barund as the third zone name). Bromund authorizes an expedition; the player helps reclaim the mines, rescue prisoners and defeat Commander Varek. Orndal's recovery closes the story.
+- **Kar Durn (15–20):** The ancient capital and surrounding highland basin. Bromund authorizes an expedition; the player helps reclaim the mines, rescue prisoners and defeat Commander Varek. Orndal's recovery closes the story.
 
 The campaign has 24 main and 16 optional quests. Optional stories explore farming, craft, ancestral traditions, trade and the Human–Dwarven treaty. The player learns only that an unidentified group was extracting Deepsteel without permission; no Conclave identity, purpose or revealing documents are disclosed. Later Human campaign revelations remain separate.
 
