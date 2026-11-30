@@ -220,11 +220,11 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
-### DW-K-S1 — Iron and Bread (level 8, optional)
+### DW-D-S1 — Iron and Bread (level 8, optional)
 
 **Offer:** Merchant Brunna. **Turn-in:** Merchant Brunna. **Objectives:** Escort supply caravan on separate trade route. **Reward:** XP and appropriate local reward (TBD).
 
-### DW-K-S2 — Weight of the Mountain (level 9, optional)
+### DW-D-S2 — Weight of the Mountain (level 9, optional)
 
 **Offer:** Engineer Keldrin. **Turn-in:** Engineer Keldrin. **Objectives:** Recover reinforcement materials from infested galleries. **Reward:** XP and appropriate local reward (TBD).
 
@@ -232,7 +232,7 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Offer:** Farmer Orvik. **Turn-in:** Farmer Orvik. **Objectives:** Investigate blasting damage and mediate dispute. **Reward:** XP and appropriate local reward (TBD).
 
-### DW-K-S4 — Below the Waterline (level 11, optional)
+### DW-D-S4 — Below the Waterline (level 11, optional)
 
 **Offer:** Engineer Keldrin. **Turn-in:** Engineer Keldrin. **Objectives:** Explore flooded tunnels and restore drainage. **Reward:** XP and appropriate local reward (TBD).
 
@@ -350,18 +350,22 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Offer:** Historian Aldrun. **Turn-in:** Historian Aldrun. **Objectives:** Trace historic Human–Dwarven treaty. **Reward:** XP and appropriate local reward (TBD).
 
-### DW-K-S3 — The Engineer's Apprentice (level 17, optional)
+### DW-D-S3 — The Watchtower Above (level 17, optional)
 
-**Offer:** Brynja Flintwake. **Turn-in:** Brynja Flintwake. **Objectives:** Investigate malfunctioning machinery. **Reward:** XP and appropriate local reward (TBD).
+**Offer:** Captain Harek. **Turn-in:** Captain Harek. **Objectives:** Follow a silent watchtower's missing patrol into the highlands above Kar Durn; fight hostile creatures along cliff paths, locate surviving guards, defeat a named territorial elite occupying the tower, and secure the site so Dwarven sentries can return. **Reward:** XP and appropriate local reward (TBD).
+
+**World-state payoff:** The secured watchtower becomes a staffed Dwarven outpost. Encounter counts, elite identity, and solo/group balance remain open. Brynja's engineering instruction remains available as non-quest ambient/service interaction.
 
 ### DW-K-S4 — Beneath the Great Hall (level 18, optional)
 
 **Offer:** Rurik Anvilmark. **Turn-in:** Rurik Anvilmark. **Objectives:** Clear hostile creatures from maintenance galleries separate from later Human encounter. **Reward:** XP and appropriate local reward (TBD).
 
-### DW-K-S5 — A Hearth for Every Hold (level 19, optional)
+### DW-D-S5 — The Mountain's Claim (level 19, optional)
 
-**Offer:** Astrid. **Turn-in:** Astrid. **Objectives:** Prepare gathering of autonomous holds. **Reward:** XP and appropriate local reward (TBD).
+**Offer:** Astrid. **Turn-in:** Astrid. **Objectives:** Investigate attacks on travellers and livestock along a remote highland route; follow tracks through mountain woodland and rocky slopes, locate the territorial mountain beast's lair, and defeat the named elite. **Reward:** XP and appropriate local reward (TBD).
+
+**Encounter direction:** Optional outdoor small-group elite challenge, potentially soloable with suitable preparation; exact creature, scaling, and rewards remain open. Astrid's gathering-of-holds preparations remain ambient cultural activity rather than a numbered quest.
 
 ## Authoring notes
 
-Orndal establishes daily life before fragile hope; Karvek contrasts prosperity with its costs and escalates from natural to organized threats; Kar Durn delivers a military and emotional payoff. Torven's decision to stay and rescue of Borin complete his arc. Optional quests encourage above-ground exploration. No new conspiracy cliffhanger. Side dialogue, exact objective counts, elite names, reward stats and XP are open. The verbal authorization claim replaces earlier draft references to false documents to preserve the no-documents boundary.
+Orndal establishes daily life before fragile hope; Karvek contrasts prosperity with its costs and escalates from natural to organized threats; Kar Durn delivers a military and emotional payoff. Torven's decision to stay and rescue of Borin complete his arc. Kar Durn's level-17 watchtower and level-19 mountain-beast optional quests add outdoor highland combat and exploration; their earlier engineering and gathering activities remain ambient interactions. Optional quests encourage above-ground exploration. No new conspiracy cliffhanger. Side dialogue, exact objective counts, elite names, reward stats and XP are open. The verbal authorization claim replaces earlier draft references to false documents to preserve the no-documents boundary.
