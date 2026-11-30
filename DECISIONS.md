@@ -1,5 +1,10 @@
 # Story decisions and maintenance
 
+## 2026-12-01 — Dwarven launch zone names locked
+
+The Dwarven level 1–20 campaign uses three distinct canonical zones: **D1 Orndal** (levels 1–7), **D2 Kharvek** (levels 8–14), and **D3 Kar Durn** (levels 15–20). **Kar Durn is also the ancient Dwarven capital.** Do not use Barund as the third-zone name. No broader umbrella name for these three zones is approved; the old terrain-map label **Deepward Holds** is not a canonical replacement or collective name. Keep the approved 40-quest narrative (24 main, 16 optional), Deepsteel nonmagical, and the unidentified mining group unrevealed. Historical archives and map-source labels may be retained as provenance, not asserted as current zone canon.
+
+
 ## 2026-11-27 — Story home moves to theia-story
 
 The creator requested a new `theia-story` repository for all Theia story/lore,
