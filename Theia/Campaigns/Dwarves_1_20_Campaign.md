@@ -2,7 +2,7 @@
 
 Approved narrative direction; working authoring details. 24 main quests, 16 optional. Editorial IDs only; not executable content. Main quests unlock in order; optional quests unlock on reaching their indicated level and zone. XP and numerical rewards remain open. Deepsteel is entirely nonmagical. No Conclave identification, revealing documents or employer motives. Varek dies; the local operation is defeated. Exact geography and encounter implementation remain open.
 
-The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Kharvek (levels 8–14), and D3 Kar Durn (levels 15–20). Kar Durn is also the dwarven capital. No umbrella region name is assigned to these zones.
+The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (levels 8–14), and D3 Kar Durn (levels 15–20). Kar Durn is also the dwarven capital. No umbrella region name is assigned to these zones.
 
 ## D1 — Orndal
 
@@ -94,7 +94,7 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Kharvek (lev
 
 **Offer:** Haldrek. **Turn-in:** Haldrek. **Prerequisite:** DW-M07.
 
-**Scene and objectives:** Secure deposit and prepare Kharvek expedition.
+**Scene and objectives:** Secure deposit and prepare Karvek expedition.
 
 **Haldrek, offer:** “This could keep the hold alive.”
 
@@ -122,9 +122,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Kharvek (lev
 
 **Offer:** Freyda. **Turn-in:** Freyda. **Objectives:** Defend farmland and recover provisions. **Reward:** XP and appropriate local reward (TBD).
 
-## D2 — Kharvek
+## D2 — Karvek
 
-### DW-M09 — Into Kharvek (level 8)
+### DW-M09 — Into Karvek (level 8)
 
 **Offer:** Haldrek. **Turn-in:** Haldrek. **Prerequisite:** DW-M08.
 
@@ -132,7 +132,7 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Kharvek (lev
 
 **Haldrek, offer:** “Stay with the wagons.”
 
-**Haldrek, completion:** “Welcome to Kharvek.”
+**Haldrek, completion:** “Welcome to Karvek.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -364,4 +364,4 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Kharvek (lev
 
 ## Authoring notes
 
-Orndal establishes daily life before fragile hope; Kharvek contrasts prosperity with its costs and escalates from natural to organized threats; Kar Durn delivers a military and emotional payoff. Torven's decision to stay and rescue of Borin complete his arc. Optional quests encourage above-ground exploration. No new conspiracy cliffhanger. Side dialogue, exact objective counts, elite names, reward stats and XP are open. The verbal authorization claim replaces earlier draft references to false documents to preserve the no-documents boundary.
+Orndal establishes daily life before fragile hope; Karvek contrasts prosperity with its costs and escalates from natural to organized threats; Kar Durn delivers a military and emotional payoff. Torven's decision to stay and rescue of Borin complete his arc. Optional quests encourage above-ground exploration. No new conspiracy cliffhanger. Side dialogue, exact objective counts, elite names, reward stats and XP are open. The verbal authorization claim replaces earlier draft references to false documents to preserve the no-documents boundary.
