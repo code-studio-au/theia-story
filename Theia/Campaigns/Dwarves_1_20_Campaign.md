@@ -2,7 +2,9 @@
 
 Approved narrative direction; working authoring details. 24 main quests, 16 optional. Editorial IDs only; not executable content. Main quests unlock in order; optional quests unlock on reaching their indicated level and zone. XP and numerical rewards remain open. Deepsteel is entirely nonmagical. No Conclave identification, revealing documents or employer motives. Varek dies; the local operation is defeated. Exact geography and encounter implementation remain open.
 
-## Orndal
+The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Kharvek (levels 8–14), and D3 Kar Durn (levels 15–20). Kar Durn is also the dwarven capital. No umbrella region name is assigned to these zones.
+
+## D1 — Orndal
 
 ### DW-M01 — A Hold in Decline (level 1)
 
@@ -120,7 +122,7 @@ Approved narrative direction; working authoring details. 24 main quests, 16 opti
 
 **Offer:** Freyda. **Turn-in:** Freyda. **Objectives:** Defend farmland and recover provisions. **Reward:** XP and appropriate local reward (TBD).
 
-## Kharvek
+## D2 — Kharvek
 
 ### DW-M09 — Into Kharvek (level 8)
 
@@ -242,7 +244,7 @@ Approved narrative direction; working authoring details. 24 main quests, 16 opti
 
 **Offer:** Captain Harek. **Turn-in:** Captain Harek. **Objectives:** Clear creatures from damaged crossing. **Reward:** XP and appropriate local reward (TBD).
 
-## Kar Durn
+## D3 — Kar Durn
 
 ### DW-M17 — Before the High Thane (level 15)
 
