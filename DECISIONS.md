@@ -1,5 +1,15 @@
 # Story decisions and maintenance
 
+## 2026-12-01 — Correct the Korrath documents' repository
+
+The creator confirmed that the newly added Korrath story documents belong in
+`theia-story`, not `theia-mmo`. Relocate the approved arc and its three supporting
+planning documents here, preserving their recorded approval classifications,
+provisional names and existing-map boundary constraints. This reaffirms the
+27 November ownership decision; it does not approve additional narrative or
+runtime behavior. See the [Korrath reading order](README.md#korrath-levels-120)
+and [transfer provenance](MIGRATION.md#1-december-2026--korrath-location-correction).
+
 ## 2026-12-01 — Dwarven launch zone names locked
 
 The Dwarven level 1–20 campaign uses three distinct canonical zones: **D1 Orndal** (levels 1–7), **D2 Karvek** (levels 8–14), and **D3 Kar Durn** (levels 15–20). **Kar Durn is also the ancient Dwarven capital.** Do not use Barund as the third-zone name. No broader umbrella name for these three zones is approved; the old terrain-map label **Deepward Holds** is not a canonical replacement or collective name. Keep the approved 40-quest narrative (24 main, 16 optional), Deepsteel nonmagical, and the unidentified mining group unrevealed. Historical archives and map-source labels may be retained as provenance, not asserted as current zone canon.

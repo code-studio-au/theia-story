@@ -17,6 +17,17 @@ The historical import table below records source provenance and is **not** the c
 
 The older 1–60 campaign, quest register and imported review materials below are historical references only. Their old quest counts, progression and finale do not override the approved 1–80 campaign. Historical source documents may still contain unreconciled details; do not delete them without comparison and link verification.
 
+## Korrath levels 1–20
+
+[The Weight of the Ancestors — approved arc](KORRATH_LEVEL_1_20_APPROVED_ARC.md)
+is the recorded narrative and quest-catalogue baseline. Its supporting
+[zone/NPC roster](KORRATH_LEVEL_1_20_ZONE_NPC_ROSTER.md),
+[settlements and characters](KORRATH_LEVEL_1_20_SETTLEMENTS_AND_CHARACTERS.md), and
+[geography and layouts](KORRATH_LEVEL_1_20_ZONE_GEOGRAPHY_LAYOUT.md) retain their
+draft status. Proposed names and placements are not approved by this transfer.
+K1/K2/K3 use the existing Covenant map boundaries. These documents are narrative
+planning, not executable quests or authored runtime placements.
+
 ## Historical import index (not current campaign authority)
 
 | Subject | Documents |

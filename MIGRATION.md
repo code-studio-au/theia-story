@@ -38,3 +38,22 @@ repositories. This repository is published as private at
 [code-studio-au/theia-story](https://github.com/code-studio-au/theia-story) on
 `main`. The MMO migration was initially pushed on `feat/website-character-roster`;
 the creator subsequently authorized aligning that migration with MMO `main`.
+
+## 1 December 2026 — Korrath location correction
+
+Four Korrath documents were mistakenly added under `theia-mmo/docs/story/`
+after the repository split. At the creator's request, their latest versions at
+MMO commit `81837dd820685091c8a46196b8c617184a52bdd4` move to this repository's
+root, retaining their filenames and approval classifications:
+
+- [Approved arc](KORRATH_LEVEL_1_20_APPROVED_ARC.md)
+- [Zone and NPC roster](KORRATH_LEVEL_1_20_ZONE_NPC_ROSTER.md)
+- [Settlements and characters](KORRATH_LEVEL_1_20_SETTLEMENTS_AND_CHARACTERS.md)
+- [Geography and layouts](KORRATH_LEVEL_1_20_ZONE_GEOGRAPHY_LAYOUT.md)
+
+[Source snapshot](https://github.com/code-studio-au/theia-mmo/tree/81837dd820685091c8a46196b8c617184a52bdd4/docs/story).
+The first three files are byte-identical to that snapshot. The geography draft
+only changes its MMO terrain-guide reference into a sibling-repository link.
+The original migration manifest remains the immutable 27 November baseline.
+The correction removes the four source files from the MMO tree. Prior commits
+remain available as provenance.
