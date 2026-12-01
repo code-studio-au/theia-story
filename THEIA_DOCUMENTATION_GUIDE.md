@@ -96,3 +96,7 @@ sentence and other unresolved details must not be inferred from historical draft
 Other implementation-oriented Markdown records keep their existing planning/evidence purpose; this guide does not validate code, architecture, schemas or runtime behavior. The original import manifest remains immutable provenance, not a current file inventory.
 
 For individual notes, `source-specific` is a provenance description, not a seventh canon classification or blanket approval. Read each claim under its stated source scope and the six classifications in the README; historical `Needs Review` means WORKING. Preserve legitimate OPEN creative decisions without reopening later-confirmed facts.
+
+## Covenant racial campaign documentation
+
+[Covenant racial 1–20 overview](COVENANT_RACIAL_1_20_OVERVIEW.md) · [Human NPC/quest register](Theia/Characters/Human_1_20_Zone_NPC_Register.md) · [Aelari NPC/quest register](Theia/Characters/Aelari_1_20_Zone_NPC_Register.md) · [Dwarven NPC/quest register](Theia/Characters/Dwarven_1_20_Zone_NPC_Register.md) · [Korrath NPC/quest register](Theia/Characters/Korrath_1_20_Zone_NPC_Register.md). All four Covenant homeland arcs are documented; individual source approval and implementation limits remain unchanged.
