@@ -45,3 +45,7 @@ The campaign has 24 main and 16 optional quests. Optional stories explore farmin
 **Creator-locked leadership:** The Dwarven confederation is headed by **High Thane Bromund Stonevein**, with individual holds led by **thanes**. Earlier 'High King' wording is superseded. Holds retain autonomy; the Covenant High Ruler is a separate office.
 
 This scoped decision supersedes conflicting older *working* descriptions; other details remain governed by [the decision ledger](../../../DECISIONS.md) and current campaign.
+
+## Covenant racial campaign documentation
+
+[Covenant racial 1–20 overview](../../../COVENANT_RACIAL_1_20_OVERVIEW.md) · [Dwarven level 1–20 zone/NPC register](../../../Theia/Characters/Dwarven_1_20_Zone_NPC_Register.md). All four Covenant homeland arcs are documented; individual source approval and implementation limits remain unchanged.
