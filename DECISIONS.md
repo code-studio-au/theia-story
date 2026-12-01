@@ -211,3 +211,8 @@ The new `Main_Story_1_60_Draft.md` under the vault's Campaigns folder follows th
 - **Locked:** Q184 uses the shared quest and reward structure. The Aelari variant returns the player to Talan at Maerin’s orchard fence in Boughstead. The conversation completes the quest. The apprentice orchard walk is optional after turn-in. The Human variant remains Elara in Millhaven. The shared post-20 Covenant storyline remains in place.
 
 [First Hunt dialogue scripts](Theia/Campaigns/Aelari_1_20_NPC_Dialogue_Scripts.md) · [Q184 finale dialogue](Theia/Campaigns/Human_80_Finale_NPC_Dialogue_Scripts.md#q184--the-road-home-race-specific-shared-epilogue)
+
+## 2026-12-02 — Korrath atlas naming and progression correction (LOCKED)
+
+Creator-confirmed Covenant Terrain & Zone Atlas (planning revision 4; supplied 2026-12-02): **K1 First Highlands (levels 1–6, 3.65 km²), K2 Wardstone Uplands (levels 6–12, 4.77 km²), K3 Drom Kar / Chronicle Basin (levels 12–20, 4.39 km²)**. Shared transition levels 6 and 12 are intentional. Existing boundaries, terrain and land areas are unchanged. Chapter titles are narrative labels, not zone names. The approved 24 main and 16 optional quests retain their order and objectives; individual quest level tuning is editorial, not executable content.
+This supersedes the previous Korrath chapter level bands and unnamed K1/K2 placeholders only. Other races' later naming or progression decisions remain unaffected by the older atlas labels. See [approved arc](KORRATH_LEVEL_1_20_APPROVED_ARC.md) and [geography](KORRATH_LEVEL_1_20_ZONE_GEOGRAPHY_LAYOUT.md).
