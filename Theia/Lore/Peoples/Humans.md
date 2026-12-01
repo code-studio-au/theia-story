@@ -47,3 +47,7 @@ Further campaign cast: [Characters](../../Characters/Characters.md) · [Human Ca
 ## Related notes
 
 [The Judge](../../Characters/Divine/The%20Judge.md) · [The Guardian](../../Characters/Divine/The%20Guardian.md)
+
+## Covenant racial campaign documentation
+
+[Covenant racial 1–20 overview](../../../COVENANT_RACIAL_1_20_OVERVIEW.md) · [Human level 1–20 zone/NPC register](../../../Theia/Characters/Human_1_20_Zone_NPC_Register.md). All four Covenant homeland arcs are documented; individual source approval and implementation limits remain unchanged.
