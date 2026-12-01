@@ -220,3 +220,7 @@ This supersedes the previous Korrath chapter level bands and unnamed K1/K2 place
 ## 2026-12-02 — Covenant racial openings documentation consolidation
 
 All four homeland campaigns now have documented narrative/catalogue baselines; [Covenant racial 1–20 overview](COVENANT_RACIAL_1_20_OVERVIEW.md) records the current coverage and source-specific status. Earlier statements that non-Human plots remain open are historical as of their date and superseded by the subsequent approved scopes (Aelari 19 November, Dwarven 1 December naming/campaign, Korrath approved arc). No extra plot approval is implied. Human Q001–Q034: 19 main/15 optional; Aelari 18/16; Dwarves 24/16; Korrath 24/16. Q035 onward excluded from totals. Narrative documents, NPC registers and conceptual geography belong only in the story repository. Game assets and executable implementation remain separate. No geography or story outcome is changed.
+
+## 2026-12-02 — Korrath provisioner naming correction
+
+At the creator's request, rename the K1 provisioner previously provisionally called Borin to **Vorun**. Preserve the established Dwarven Borin unchanged. Vorun's role, K1-S01 Highland Provisions association, and existing review status of quest endpoints and dialogue are unchanged. The selected replacement name is an editorial naming decision under the creator's rename instruction.
