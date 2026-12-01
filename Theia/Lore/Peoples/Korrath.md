@@ -31,3 +31,8 @@ trolls co-created by Keeper + Ascendant; chiefly Keeper-worshipping; elders' cou
 **Creator-approved historical direction:** The ancestral troll tradition is associated with the people who ultimately aligned with Dominion; the Korrath are a divergent branch that ultimately joined Covenant, in contrast to the reciprocal Aelari/Vaelari pattern. This does **not** mean either modern alliance existed at the time of the ancient schism. The Korrath value safety, restraint and Keeper-linked preservation, sometimes at the cost of restrictive customs. Urodan remains an older, wise traditionalist and clashes constructively with Tarek's more questioning approach. The level 1–20 Korrath homeland story is distinct and resolves before Tidehold; exact plot remains open.
 
 This scoped decision supersedes conflicting older *working* descriptions; other details remain governed by [the decision ledger](../../../DECISIONS.md) and current campaign.
+
+## 2026-12-02 — Korrath atlas confirmation
+
+Creator-confirmed Covenant Terrain & Zone Atlas (planning revision 4; supplied 2026-12-02): **K1 First Highlands (levels 1–6, 3.65 km²), K2 Wardstone Uplands (levels 6–12, 4.77 km²), K3 Drom Kar / Chronicle Basin (levels 12–20, 4.39 km²)**. Shared transition levels 6 and 12 are intentional. Existing boundaries, terrain and land areas are unchanged. Chapter titles are narrative labels, not zone names. The approved 24 main and 16 optional quests retain their order and objectives; individual quest level tuning is editorial, not executable content.
+The Korrath campaign is approved; see [approved arc](../../../KORRATH_LEVEL_1_20_APPROVED_ARC.md).
