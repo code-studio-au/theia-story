@@ -487,3 +487,8 @@ The human racial opening culminates in exposing the King's new adviser, a knowin
 - **Epilogue:** Q184 retains a single shared quest/completion structure with race-specific homeland and familiar NPCs; Elara is the human contact. Darian remains a serving human soldier attached temporarily to Northwatch and survives; Brenna remains an independent merchant and is unrelated to Darian; Sister Anwen's title belongs to a healing order, not a religious vocation.
 
 **Implementation scope:** This section records approved direction. Existing detailed dialogue, Chronicle prose and executable quest integration require separate context-aware reconciliation. No new racial quest plot, precise ancestry date, or technical runtime gate is implied by this note.
+
+## 2026-12-02 — Korrath atlas confirmation
+
+Creator-confirmed Covenant Terrain & Zone Atlas (planning revision 4; supplied 2026-12-02): **K1 First Highlands (levels 1–6, 3.65 km²), K2 Wardstone Uplands (levels 6–12, 4.77 km²), K3 Drom Kar / Chronicle Basin (levels 12–20, 4.39 km²)**. Shared transition levels 6 and 12 are intentional. Existing boundaries, terrain and land areas are unchanged. Chapter titles are narrative labels, not zone names. The approved 24 main and 16 optional quests retain their order and objectives; individual quest level tuning is editorial, not executable content.
+The Korrath campaign is approved; see [approved arc](KORRATH_LEVEL_1_20_APPROVED_ARC.md).
