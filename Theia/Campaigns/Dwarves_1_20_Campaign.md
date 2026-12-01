@@ -369,3 +369,7 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 ## Authoring notes
 
 Orndal establishes daily life before fragile hope; Karvek contrasts prosperity with its costs and escalates from natural to organized threats; Kar Durn delivers a military and emotional payoff. Torven's decision to stay and rescue of Borin complete his arc. Kar Durn's level-17 watchtower and level-19 mountain-beast optional quests add outdoor highland combat and exploration; their earlier engineering and gathering activities remain ambient interactions. Optional quests encourage above-ground exploration. No new conspiracy cliffhanger. Side dialogue, exact objective counts, elite names, reward stats and XP are open. The verbal authorization claim replaces earlier draft references to false documents to preserve the no-documents boundary.
+
+## Covenant racial campaign documentation
+
+[Covenant racial 1–20 overview](../../COVENANT_RACIAL_1_20_OVERVIEW.md) · [Dwarven level 1–20 zone/NPC register](../../Theia/Characters/Dwarven_1_20_Zone_NPC_Register.md). All four Covenant homeland arcs are documented; individual source approval and implementation limits remain unchanged.
