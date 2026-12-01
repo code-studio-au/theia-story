@@ -37,3 +37,7 @@ This scoped decision supersedes conflicting older *working* descriptions; other 
 [First Hunt character roster](../../Characters/Characters.md#aelari-homeland-cast--the-first-hunt)
 
 [The First Hunt — levels 1–20 quest and dialogue scripts](../../Campaigns/Aelari_1_20_NPC_Dialogue_Scripts.md) records the approved campaign outline and the dialogue review draft. Exact geography, XP and rewards remain open.
+
+## Covenant racial campaign documentation
+
+[Covenant racial 1–20 overview](../../../COVENANT_RACIAL_1_20_OVERVIEW.md) · [Aelari level 1–20 zone/NPC register](../../../Theia/Characters/Aelari_1_20_Zone_NPC_Register.md). All four Covenant homeland arcs are documented; individual source approval and implementation limits remain unchanged.
