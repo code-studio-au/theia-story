@@ -66,3 +66,7 @@ Narrative Markdown remains separate from server-authoritative executable quest J
 
 ## Editorial quest-level reconciliation
 Main quest target levels, in existing order: K1: 1, 2, 3, 4, 4–5, 5, 6, 6; K2: 6, 7, 8, 9, 9–10, 10, 11, 12; K3: 12, 13, 14, 15, 16, 18, 19–20, 20. Optional quest bands in existing order: K1: 1–2, 2–3, 3–4, 4–5, 5–6; K2: 6–7, 7–8, 8–9, 9–10, 10–11, 11–12; K3: 12–14, 14–15, 15–17, 17–18, 19–20. These are proposed target levels for balancing, not hard access gates.
+
+## Covenant racial campaign documentation
+
+[Covenant racial 1–20 overview](COVENANT_RACIAL_1_20_OVERVIEW.md) · [Korrath level 1–20 zone/NPC register](Theia/Characters/Korrath_1_20_Zone_NPC_Register.md). All four Covenant homeland arcs are documented; individual source approval and implementation limits remain unchanged.
