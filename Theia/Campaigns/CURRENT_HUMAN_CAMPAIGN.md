@@ -53,3 +53,7 @@ The duplicate 184-entry `Human_1_80_Production_Quest_Specification.md` has been 
 
 The creator has discontinued Obsidian. Obsidian-only navigation (`Story Browser.base`, `Quest Index.md`, `Welcome.md`) has been removed. Legacy H/HS per-quest Obsidian notes are being retired; some were deleted, but **the removal is not yet complete or verified**. Do not treat surviving H/HS vault pages or old source-library copies as active quest content. Preserve the 184-quest manifest, canonical narrative, approved dialogue and engine agreement. Before removing source-library duplicates or old H/HS registers, verify original editorial provenance and links.
 
+
+## Covenant racial campaign documentation
+
+[Covenant racial 1–20 overview](../../COVENANT_RACIAL_1_20_OVERVIEW.md) · [Korrath level 1–20 zone/NPC register](../../Theia/Characters/Korrath_1_20_Zone_NPC_Register.md). All four Covenant homeland arcs are documented; individual source approval and implementation limits remain unchanged.
