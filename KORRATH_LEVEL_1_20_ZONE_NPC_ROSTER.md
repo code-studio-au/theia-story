@@ -1,5 +1,7 @@
 # Korrath — Levels 1–20 Zone and NPC Roster (Draft V1)
 
+Creator-confirmed Covenant Terrain & Zone Atlas (planning revision 4; supplied 2026-12-02): **K1 First Highlands (levels 1–6, 3.65 km²), K2 Wardstone Uplands (levels 6–12, 4.77 km²), K3 Drom Kar / Chronicle Basin (levels 12–20, 4.39 km²)**. Shared transition levels 6 and 12 are intentional. Existing boundaries, terrain and land areas are unchanged. Chapter titles are narrative labels, not zone names. The approved 24 main and 16 optional quests retain their order and objectives; individual quest level tuning is editorial, not executable content.
+
 **Companion to:** [Approved Korrath arc](KORRATH_LEVEL_1_20_APPROVED_ARC.md)  
 **Status:** Production-planning roster; newly proposed NPCs, settlements and local landmarks remain provisional. Does not change approved narrative canon.
 
@@ -7,9 +9,9 @@
 
 | Zone | Levels | Story role | Key hubs | Main / optional |
 |---|---|---|---|---|
-| K1 — The Fractured Faith | 1–7 | Highland home, boundary markers, first Unbound dispute | Starting village (name TBD), watch post, old road | 8 / 5 |
-| K2 — The Divided Truth | 8–14 | Survey expedition, ruined sanctuaries, militant escalation | Expedition forward camp, reclaimed outposts, sanctuary approach | 8 / 6 |
-| K3 — The Last Binding | 15–20 | Drom Kar capital, council, fort siege, final sanctuary | Drom Kar, Stonewatch (working name), First Sanctuary (working name) | 8 / 5 |
+| K1 — First Highlands: The Fractured Faith | 1–6 | Highland home, boundary markers, first Unbound dispute | Starting village (name TBD), watch post, old road | 8 / 5 |
+| K2 — Wardstone Uplands: The Divided Truth | 6–12 | Survey expedition, ruined sanctuaries, militant escalation | Expedition forward camp, reclaimed outposts, sanctuary approach | 8 / 6 |
+| K3 — Drom Kar / Chronicle Basin: The Last Binding | 12–20 | Drom Kar capital, council, fort siege, final sanctuary | Drom Kar, Stonewatch (working name), First Sanctuary (working name) | 8 / 5 |
 
 ### K1 — Zone content
 - **Terrain:** Sheltered highland village, grazing terraces, eastern hunting slopes, northern caves, ridge watchtower and old mountain passage.
@@ -82,7 +84,7 @@
 | Unbound Path | Peaceful debate; minority sabotage | Mixed peaceful teachers and organised militants | Civilian reformers distinct from violent leadership |
 
 ## Production rules
-- Treat K1/K2 labels, minor NPC names, service placements and landmark names as provisional until zone geography is approved.
+- Treat minor NPC names, service placements and landmark names as provisional until their details are approved.
 - Do not conflate the Unbound Path's ordinary adherents with militant enemies.
 - The Conclave operative must not appear as an identified NPC in levels 1–20.
 - Keep narrative and zone/NPC roster separate from executable quests and spawn data.
