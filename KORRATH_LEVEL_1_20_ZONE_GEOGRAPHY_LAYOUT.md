@@ -1,5 +1,7 @@
 # Korrath 1–20 — Zone Geography and Settlement Layouts (Draft V1)
 
+Creator-confirmed Covenant Terrain & Zone Atlas (planning revision 4; supplied 2026-12-02): **K1 First Highlands (levels 1–6, 3.65 km²), K2 Wardstone Uplands (levels 6–12, 4.77 km²), K3 Drom Kar / Chronicle Basin (levels 12–20, 4.39 km²)**. Shared transition levels 6 and 12 are intentional. Existing boundaries, terrain and land areas are unchanged. Chapter titles are narrative labels, not zone names. The approved 24 main and 16 optional quests retain their order and objectives; individual quest level tuning is editorial, not executable content.
+
 **Status:** Proposed *internal* spatial design only. **Zone boundaries are already defined in the Covenant zone map and must be reused unchanged.** This is not a surveyed heightmap, boundary proposal or approved placement of new zone polygons. Companion to [approved story](KORRATH_LEVEL_1_20_APPROVED_ARC.md), [NPC roster](KORRATH_LEVEL_1_20_ZONE_NPC_ROSTER.md), and [settlements/characters](KORRATH_LEVEL_1_20_SETTLEMENTS_AND_CHARACTERS.md).
 
 ## Authoritative boundary constraint (2026-12-01)
@@ -16,7 +18,7 @@
 - Settlement and encounter placement should use manually authored 16-bit heightmaps and the zone editor, not runtime procedural terrain.
 - Preserve separate peaceful Unbound meeting areas and hostile militant camps.
 
-## K1 — Fractured Faith: sheltered starting highlands (levels 1–7)
+## K1 — First Highlands: The Fractured Faith: sheltered starting highlands (levels 1–6)
 **Topology:** Inhabited valley floor enclosed by two ridges; farms and memorials near village; hunting slopes east; northern caves; watchtower on a road-facing spur; old mountain gate beyond.
 
 ### Hub layout (conceptual, not to scale)
@@ -52,7 +54,7 @@ The diagram represents quest adjacency, not fixed compass directions or actual r
 
 **Terrain/visibility:** Ridge watchtower should be a recognisable skyline landmark. The ward markers need clear sightlines for K1-03 and visible damage states later. Village defence should use multiple physical approaches, not spawning enemies inside homes.
 
-## K2 — Divided Truth: exposed mountain expedition (levels 8–14)
+## K2 — Wardstone Uplands: The Divided Truth: exposed mountain expedition (levels 6–12)
 **Topology:** Switchback ascent from K1 into a high saddle; forward camp on defensible shelf; two outposts above supply road; bridge crossing over ravine; lower sanctuary; deeper unstable chambers; militant-controlled upper spur.
 
 ### Hub layout (conceptual)
@@ -88,7 +90,7 @@ Peaceful Unbound gatherings should have a distinct, accessible path rather than 
 
 **Terrain/visibility:** Use cliff edges and ravines for dramatic elevation but maintain a navigable main road. Mana hazards are authored encounter volumes, not indiscriminate terrain-wide damage.
 
-## K3 — Last Binding: Drom Kar and fortified approaches (levels 15–20)
+## K3 — Drom Kar / Chronicle Basin: The Last Binding: Drom Kar and fortified approaches (levels 12–20)
 **Topology:** Capital on tiered highland terraces; lower market and housing; elevated council precinct; archive beneath council; fortified supply road through mountain pass; Stonewatch; sanctuary ascent.
 
 ### Hub layout (conceptual)
@@ -154,7 +156,7 @@ Ceremonial hall adjoins the council; civilian reformers and ordinary commerce re
 10. Only then approve coordinates and implement spawn/quest data.
 
 ## Open decisions (do not silently lock)
-- Final K1/K2 names, settlement names and homeland coordinates.
+- Settlement names and precise internal placement coordinates.
 - Exact elevation profile, terrain footprint and biome transitions.
 - Whether Drom Kar has a flightpath at launch; any transport must follow the established travel model.
 - Final NPC names, population density and service distribution.
