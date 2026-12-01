@@ -18,7 +18,7 @@ K1 First Highlands 1–6; K2 Wardstone Uplands 6–12; K3 Drom Kar / Chronicle B
 | K1-06 The Missing Custodians | Main | Tarek Oss | Tarek Oss | — |
 | K1-07 When the Stones Fall | Main | Captain Raska | Urodan | — |
 | K1-08 Beyond the Old Road | Main | Tarek Oss | Tarek Oss | — |
-| K1-S01 Highland Provisions | Optional | Village provisioner (working Borin; name collision with dwarf) | TBD / same contact proposed | Supporting assignment, not locked |
+| K1-S01 Highland Provisions | Optional | Vorun, village provisioner | TBD / same contact proposed | Supporting assignment, not locked |
 | K1-S02 The Shepherd's Loss | Optional | Miren | TBD / same contact proposed | Supporting assignment, not locked |
 | K1-S03 Names in Stone | Optional | Eran | TBD / same contact proposed | Supporting assignment, not locked |
 | K1-S04 The Forgotten Mine | Optional | Dema Stonehand | TBD / same contact proposed | Supporting assignment, not locked |
@@ -66,7 +66,7 @@ K1 First Highlands 1–6; K2 Wardstone Uplands 6–12; K3 Drom Kar / Chronicle B
 - **Urodan:** K1-01, K1-03, K1-05, K1-07, K2-08, K3-02, K3-05, K3-07, K3-08
 - **Captain Raska:** K1-02, K1-04, K1-07
 - **Tarek Oss:** K1-04, K1-06, K1-08, K2-01, K2-02, K2-03, K2-04, K2-05, K2-06, K2-07, K2-08
-- **Village provisioner (working Borin; name collision with dwarf):** K1-S01
+- **Vorun, village provisioner:** K1-S01
 - **Miren:** K1-S02
 - **Eran:** K1-S03
 - **Dema Stonehand:** K1-S04
@@ -86,6 +86,6 @@ K1 First Highlands 1–6; K2 Wardstone Uplands 6–12; K3 Drom Kar / Chronicle B
 - **Korin / Vessa:** K3-S04
 - **Highland commander (proposed):** K3-S05
 
-**Open:** sect leader name and biography, unnamed rescues/commanders, service NPCs, precise locations and dialogue approval. Existing working name Borin duplicates the established Dwarven Borin; keep Korrath provisioner as role-only until renamed. Sela remains non-hostile and separate from the militant leader. Optional assignments require review. No new zone boundaries.
+**Open:** sect leader name and biography, unnamed rescues/commanders, service NPCs, precise locations and dialogue approval. Vorun is the Korrath provisioner; the Dwarven Borin is a separate character. Sela remains non-hostile and separate from the militant leader. Optional assignments require review. No new zone boundaries.
 
 [Working dialogue pass](../Campaigns/Korrath_1_20_NPC_Dialogue_Scripts.md).
