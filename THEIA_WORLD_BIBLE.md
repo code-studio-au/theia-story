@@ -492,3 +492,7 @@ The human racial opening culminates in exposing the King's new adviser, a knowin
 
 Creator-confirmed Covenant Terrain & Zone Atlas (planning revision 4; supplied 2026-12-02): **K1 First Highlands (levels 1–6, 3.65 km²), K2 Wardstone Uplands (levels 6–12, 4.77 km²), K3 Drom Kar / Chronicle Basin (levels 12–20, 4.39 km²)**. Shared transition levels 6 and 12 are intentional. Existing boundaries, terrain and land areas are unchanged. Chapter titles are narrative labels, not zone names. The approved 24 main and 16 optional quests retain their order and objectives; individual quest level tuning is editorial, not executable content.
 The Korrath campaign is approved; see [approved arc](KORRATH_LEVEL_1_20_APPROVED_ARC.md).
+
+## 2026-12-02 — Covenant homeland campaign status
+
+All four Covenant peoples now have documented 1–20 campaigns, with distinct local resolutions: Human betrayal investigation, Aelari First Hunt, Dwarven Deepsteel, and Korrath Weight of the Ancestors. See [Covenant racial 1–20 overview](COVENANT_RACIAL_1_20_OVERVIEW.md) for counts, zone bands and NPC/settlement references. This supersedes earlier statements that their plots are wholly open, but preserves each source's approval limitations. No change to divine history, shared-campaign reveal timing, or runtime scope.
