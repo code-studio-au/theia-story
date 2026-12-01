@@ -1,5 +1,7 @@
 # The Weight of the Ancestors — Korrath Levels 1–20
 
+Creator-confirmed Covenant Terrain & Zone Atlas (planning revision 4; supplied 2026-12-02): **K1 First Highlands (levels 1–6, 3.65 km²), K2 Wardstone Uplands (levels 6–12, 4.77 km²), K3 Drom Kar / Chronicle Basin (levels 12–20, 4.39 km²)**. Shared transition levels 6 and 12 are intentional. Existing boundaries, terrain and land areas are unchanged. Chapter titles are narrative labels, not zone names. The approved 24 main and 16 optional quests retain their order and objectives; individual quest level tuning is editorial, not executable content.
+
 Status: **Approved narrative and quest-catalogue baseline (2026-12-01)**. This locks the agreed story direction, not executable quest data or provisional proper names.
 
 ## Premise
@@ -8,7 +10,7 @@ A young Korrath protects their highland community as the Unbound Path, a sincere
 ## Structure
 40 drafted quests: 24 main and 16 optional. Religious quests are important but a minority; most gameplay is combat, rescue, exploration, defence and expeditions. Ordinary Unbound Path believers are not automatically enemies.
 
-### K1 — The Fractured Faith (levels 1–7)
+### K1 — First Highlands: The Fractured Faith (levels 1–6)
 Main:
 1. A Keeper's Duty — Urodan; assist defenders, defeat six ridge predators.
 2. The Missing Hunters — track and rescue missing hunters from hostile creatures.
@@ -21,7 +23,7 @@ Main:
 
 Optional: Highland Provisions; The Shepherd's Loss; Names in Stone; The Forgotten Mine; The Ridge Stalker.
 
-### K2 — The Divided Truth (levels 8–14)
+### K2 — Wardstone Uplands: The Divided Truth (levels 6–12)
 Main:
 1. Into the Forbidden Highlands — escort Tarek's expedition and establish camp.
 2. The Silent Outposts — reclaim watchtowers and records.
@@ -34,7 +36,7 @@ Main:
 
 Optional: The Lost Surveyors; Teeth of the Mountain; The Watcher's Burden; Relics of the First Exile; The Broken Bridge; Guardian of the Deep.
 
-### K3 — The Last Binding (levels 15–20; Drom Kar)
+### K3 — Drom Kar / Chronicle Basin: The Last Binding (levels 12–20; Drom Kar)
 Main:
 1. A City Divided — report to First Elder Dromak and protect civilians.
 2. The Keeper's Oath — present evidence at a council ceremony.
@@ -56,8 +58,11 @@ Optional: The Families Left Behind; The Elder's Trial; Supplies for the Watch; T
 - Urodan learns preservation requires explanation; Tarek provides investigative counterweight; Dromak balances safety and reform.
 - The level-20 storyline resolves locally. The wider mystery remains for later campaigns.
 - Main story completion must not require group dungeon matchmaking; group dungeon remains rewarding.
-- K1/K2 zone names, Stonewatch, First Sanctuary, ritual titles and unnamed NPCs are provisional.
+- Stonewatch, First Sanctuary, ritual titles and unnamed NPCs are provisional.
 - 40 is a first-pass catalogue, not a permanent production cap.
 
 ## Implementation boundary
 Narrative Markdown remains separate from server-authoritative executable quest JSON. Future passes add stable IDs, prerequisite chains, dialogue, objective definitions, rewards and validation without silently changing approved narrative canon.
+
+## Editorial quest-level reconciliation
+Main quest target levels, in existing order: K1: 1, 2, 3, 4, 4–5, 5, 6, 6; K2: 6, 7, 8, 9, 9–10, 10, 11, 12; K3: 12, 13, 14, 15, 16, 18, 19–20, 20. Optional quest bands in existing order: K1: 1–2, 2–3, 3–4, 4–5, 5–6; K2: 6–7, 7–8, 8–9, 9–10, 10–11, 11–12; K3: 12–14, 14–15, 15–17, 17–18, 19–20. These are proposed target levels for balancing, not hard access gates.
