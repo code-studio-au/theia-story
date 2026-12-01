@@ -1,5 +1,7 @@
 # Korrath 1–20 — Settlements, Daily Life and NPC Relationships (Draft V1)
 
+Creator-confirmed Covenant Terrain & Zone Atlas (planning revision 4; supplied 2026-12-02): **K1 First Highlands (levels 1–6, 3.65 km²), K2 Wardstone Uplands (levels 6–12, 4.77 km²), K3 Drom Kar / Chronicle Basin (levels 12–20, 4.39 km²)**. Shared transition levels 6 and 12 are intentional. Existing boundaries, terrain and land areas are unchanged. Chapter titles are narrative labels, not zone names. The approved 24 main and 16 optional quests retain their order and objectives; individual quest level tuning is editorial, not executable content.
+
 **Status:** Proposed worldbuilding extension, not locked canon. Companion to [approved narrative](KORRATH_LEVEL_1_20_APPROVED_ARC.md) and [zone/NPC roster](KORRATH_LEVEL_1_20_ZONE_NPC_ROSTER.md). Preserve all established story beats and quest counts. All new names below are **working names**.
 
 ## Design pillars
@@ -9,8 +11,8 @@
 4. **Visible consequences:** Damaged wards change wildlife paths and civilian routines; players see restoration after quests.
 5. **No teleport convenience:** Settlements connect through roads and, where appropriate, established physical transport; no instant-travel waypoints.
 
-## K1 — Highland starting settlement (levels 1–7)
-**Working settlement name:** Hearthstone Vale (not canon; replace once K1 geography is named).
+## K1 — First Highlands: Highland starting settlement (levels 1–6)
+**Working settlement name:** Hearthstone Vale (not canon; settlement name distinct from confirmed zone name).
 
 ### Spatial plan and player flow
 - **Village commons:** Urodan's memorial circle, notice board, gathering area, small market; spawn/tutorial and quest turn-ins.
@@ -42,7 +44,7 @@
 - After K1-07: visible repair work, temporary barricades and returning livestock; civilians thank defenders.
 - Side stories unrelated to the sect: missing tools, livestock rescue, dangerous mine and ridge predator.
 
-## K2 — Expedition forward camp (levels 8–14)
+## K2 — Wardstone Uplands: Expedition forward camp (levels 6–12)
 **Working hub name:** Highpass Camp (not canon).
 
 ### Spatial plan and player flow
@@ -74,7 +76,7 @@
 - Peaceful gathering remains accessible and non-hostile even after militant encounters.
 - Expedition soldiers carry visible injuries and damaged gear after the ambush.
 
-## K3 — Drom Kar and mountain approaches (levels 15–20)
+## K3 — Drom Kar / Chronicle Basin and mountain approaches (levels 12–20)
 
 ### Spatial plan and player flow
 - **Lower terraces:** Markets, homes, displaced families and civic guards; shows social division without constant fighting.
