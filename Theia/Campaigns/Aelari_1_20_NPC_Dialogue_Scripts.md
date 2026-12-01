@@ -365,3 +365,7 @@
 ## Encounter and state handoffs
 
 Record each cub at its own shelter upon completion of AE1-03, AE1-07 and AE1-13. The crossing unlocks after all three rescues and the boundary survey. Stage the cubs when the solo reunion starts. A failed or interrupted attempt can replay the encounter from entry without resetting earlier rescues. On completion, the bear leaves with all three and the meal becomes available. City-side work, access to services and the delivery road chain remain available independently of the reunion. Ilyen can greet the player according to the first chain in which they met.
+
+## Covenant racial campaign documentation
+
+[Covenant racial 1–20 overview](../../COVENANT_RACIAL_1_20_OVERVIEW.md) · [Aelari level 1–20 zone/NPC register](../../Theia/Characters/Aelari_1_20_Zone_NPC_Register.md). All four Covenant homeland arcs are documented; individual source approval and implementation limits remain unchanged.
