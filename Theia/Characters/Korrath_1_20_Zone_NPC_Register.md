@@ -86,4 +86,6 @@ K1 First Highlands 1–6; K2 Wardstone Uplands 6–12; K3 Drom Kar / Chronicle B
 - **Korin / Vessa:** K3-S04
 - **Highland commander (proposed):** K3-S05
 
-**Open:** sect leader name and biography, unnamed rescues/commanders, service NPCs, precise locations, dialogue scripts. Existing working name Borin duplicates the established Dwarven Borin; keep Korrath provisioner as role-only until renamed. Sela remains non-hostile and separate from the militant leader. Optional assignments require review. No new zone boundaries.
+**Open:** sect leader name and biography, unnamed rescues/commanders, service NPCs, precise locations and dialogue approval. Existing working name Borin duplicates the established Dwarven Borin; keep Korrath provisioner as role-only until renamed. Sela remains non-hostile and separate from the militant leader. Optional assignments require review. No new zone boundaries.
+
+[Working dialogue pass](../Campaigns/Korrath_1_20_NPC_Dialogue_Scripts.md).
