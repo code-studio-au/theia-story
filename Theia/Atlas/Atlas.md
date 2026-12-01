@@ -2,6 +2,10 @@
 
 Browse the `Places/` location notes and `Enclaves/` Kel'vari enclave notes as individual reference notes. The obsolete Obsidian Story Browser embed has been retired; it was not a valid current location index.
 
+## Covenant homeland zones
+
+[Covenant racial 1–20 overview](../../COVENANT_RACIAL_1_20_OVERVIEW.md) indexes all twelve racial zones and their existing boundaries. [Dwarven settlement brief](../../THEIA_DWARVEN_HOMELAND_SETTLEMENT_REGISTER.md) · [Korrath settlement brief](../../KORRATH_LEVEL_1_20_SETTLEMENTS_AND_CHARACTERS.md) · [Korrath internal geography](../../KORRATH_LEVEL_1_20_ZONE_GEOGRAPHY_LAYOUT.md). Campaign level bands follow later approved race-specific records; diagrams do not redefine map boundaries.
+
 ## Sources
 
 - [Retained historical geography and service context](../Campaigns/Human_Legacy_Sidequest_Zone_Character_Archive.md#retired-cast-geography-and-service-packet); individual place notes preserve their approval limits
