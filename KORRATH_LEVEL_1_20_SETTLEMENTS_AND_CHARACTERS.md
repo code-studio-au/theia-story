@@ -33,7 +33,7 @@ Creator-confirmed Covenant Terrain & Zone Atlas (planning revision 4; supplied 2
 | **Miren** (provisional) | Shepherd; warm but anxious after attacks | Family depends on village defenders | Farm terraces daytime; commons at dusk | K1-S02 |
 | **Eran** (provisional) | Memorial keeper; quietly humorous | Knows many family histories | Memorial rise and home visits | K1-S03 |
 | **Sela** (provisional) | Peaceful Unbound speaker; sincere, articulate | Public disagreement with Urodan; friend to local craftspeople | Market discussions; evening gatherings | K1-05; candidate K2-05 return |
-| **Borin** (provisional) | Provisioner; no religious allegiance | Supplies hunters and expedition | Market and stockroom | K1-S01; ambient economy |
+| **Vorun** | Provisioner; no religious allegiance | Supplies hunters and expedition | Market and stockroom | K1-S01; ambient economy |
 
 **Key relationship scene:** Urodan and Sela disagree at the commons without shouting. Sela asks why young people are denied the reasons behind restrictions; Urodan answers that the danger is real but cannot supply the full historical explanation. The player hears a genuine unresolved question.
 
