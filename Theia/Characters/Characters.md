@@ -1,5 +1,9 @@
 # Characters — current navigation
 
+## Racial homeland NPC registers
+
+[Covenant racial 1–20 overview](../../COVENANT_RACIAL_1_20_OVERVIEW.md) · [Human NPC/quest register](../../Theia/Characters/Human_1_20_Zone_NPC_Register.md) · [Aelari NPC/quest register](../../Theia/Characters/Aelari_1_20_Zone_NPC_Register.md) · [Dwarven NPC/quest register](../../Theia/Characters/Dwarven_1_20_Zone_NPC_Register.md) · [Korrath NPC/quest register](../../Theia/Characters/Korrath_1_20_Zone_NPC_Register.md). Each register maps the current 1–20 quest catalogue to contacts and distinguishes provisional names and unresolved endpoints from established cast. Existing individual character cards retain authority within their approval scope.
+
 ## Sixth Scholar and Corrupted Conclave
 
 These overarching arcs are creator-approved, while specific scenes retain their individual approval limits.
