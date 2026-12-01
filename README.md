@@ -25,7 +25,7 @@ is the recorded narrative and quest-catalogue baseline. Its supporting
 [settlements and characters](KORRATH_LEVEL_1_20_SETTLEMENTS_AND_CHARACTERS.md), and
 [geography and layouts](KORRATH_LEVEL_1_20_ZONE_GEOGRAPHY_LAYOUT.md) retain their
 draft status. Proposed names and placements are not approved by this transfer.
-K1/K2/K3 use the existing Covenant map boundaries. These documents are narrative
+K1/K2/K3 use the existing Covenant map boundaries. Creator-confirmed Covenant Terrain & Zone Atlas (planning revision 4; supplied 2026-12-02): **K1 First Highlands (levels 1–6, 3.65 km²), K2 Wardstone Uplands (levels 6–12, 4.77 km²), K3 Drom Kar / Chronicle Basin (levels 12–20, 4.39 km²)**. Shared transition levels 6 and 12 are intentional. Existing boundaries, terrain and land areas are unchanged. Chapter titles are narrative labels, not zone names. The approved 24 main and 16 optional quests retain their order and objectives; individual quest level tuning is editorial, not executable content. These documents are narrative
 planning, not executable quests or authored runtime placements.
 
 ## Historical import index (not current campaign authority)
