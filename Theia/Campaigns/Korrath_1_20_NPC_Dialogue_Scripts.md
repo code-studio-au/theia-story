@@ -54,9 +54,9 @@
 
 ### K1-S01 Highland Provisions
 
-**Village provisioner (working Borin; name collision with dwarf), offer (working):** “The stores need provisions. Bring back enough for the next round of meals.”
+**Vorun, village provisioner, offer (working):** “The stores need provisions. Bring back enough for the next round of meals.”
 
-**Village provisioner (working Borin; name collision with dwarf) (proposed), completion (working):** “That will help feed the settlement.”
+**Vorun, village provisioner (proposed), completion (working):** “That will help feed the settlement.”
 
 ### K1-S02 The Shepherd's Loss
 
