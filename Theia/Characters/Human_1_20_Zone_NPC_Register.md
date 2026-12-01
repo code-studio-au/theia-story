@@ -1,0 +1,81 @@
+# Human — Level 1–20 zone and NPC register
+
+**Status:** Derived narrative planning index, not new canon or runtime definitions. Source: [canonical campaign](../Campaigns/Human_1_80_Canonical_Campaign.md), [dependency index](../Campaigns/Human_1_80_Quest_Dependencies.json), [manifest](../Campaigns/Human_1_80_Current_Quest_Authoring_Manifest.json), [1–10 dialogue](../Campaigns/Human_1_10_NPC_Dialogue_Scripts.md), [10–20 dialogue](../Campaigns/Human_10_20_NPC_Dialogue_Scripts.md), [settlement register](../../THEIA_HUMAN_HEARTLANDS_SETTLEMENT_REGISTER.md). Existing approved roles and provisional names retain their status. Zone assignment is by campaign segment; recurring NPCs need not reside permanently in every zone they visit. Unnamed contacts remain role labels. All quest IDs are editorial. See [racial overview](../../COVENANT_RACIAL_1_20_OVERVIEW.md).
+
+## Zone coverage
+H1 Millhaven (1–5), H2 Stoneford (5–10; includes Greyfall Quarry and Millhaven return visits), H3 Valecrown (10–20; includes Millhaven homecoming). Tidehold is the alliance capital and shared handoff, not the Human racial capital. 19 main and 15 optional concepts from Q001–Q034 (dependency classifications).
+
+## H1 — Millhaven / Q001–Q008
+
+| Quest | Type | Offer / primary contact | Turn-in | Supporting / notes |
+|---|---|---|---|---|
+| Q001 Before the Next Caravan | Main | Elara | Elara | Manifest contact; exact endpoint review remains open. |
+| Q002 The Road Patrol | Main | Darian | Darian | Manifest contact; exact endpoint review remains open. |
+| Q003 What the Healing House Needs | Main | Anwen | Anwen | Manifest contact; exact endpoint review remains open. |
+| Q004 The Missing Wheels | Main | Brenna | Brenna | Manifest contact; exact endpoint review remains open. |
+| Q005 The Fence at Dawn | Optional | Elara | Elara | Dialogue uses farm steward for offer/completion; Elara report. Reconcile before runtime. |
+| Q006 Seed Before Winter | Optional | Tomas | Tomas | Manifest contact; exact endpoint review remains open. |
+| Q007 A Cart That Can Move | Optional | Heddan | Heddan | Manifest contact; exact endpoint review remains open. |
+| Q008 The Healer's Ledger | Optional | Anwen | Anwen | Manifest contact; exact endpoint review remains open. |
+
+## H2 — Stoneford and regional routes / Q009–Q017
+
+| Quest | Type | Offer / primary contact | Turn-in | Supporting / notes |
+|---|---|---|---|---|
+| Q009 An Unusual Buyer | Main | Elara | Elara | Manifest contact; exact endpoint review remains open. |
+| Q010 A Seal Without a Name | Main | Elara / Heddan | Elara / Heddan | Dialogue uses Heddan; manifest lists Elara / Heddan. |
+| Q011 At the River Crossing | Main | Brenna | Brenna | Manifest contact; exact endpoint review remains open. |
+| Q012 Three Books | Main | Mara's local correspondent | Mara's local correspondent | Manifest contact; exact endpoint review remains open. |
+| Q013 The Office After Edric | Main | Elara | Elara | Dialogue starts with correspondent, completes with Elara after authorized Perrin interview. |
+| Q014 The Quarry Bell | Optional | Joss | Joss | Manifest contact; exact endpoint review remains open. |
+| Q015 One Bridge, Two Claims | Optional | Stoneford reeve | Stoneford reeve | Manifest contact; exact endpoint review remains open. |
+| Q016 The Warehouse Night Watch | Optional | Brenna | Brenna | Manifest contact; exact endpoint review remains open. |
+| Q017 The Long Way Home | Optional | Elara | Elara | Manifest contact; exact endpoint review remains open. |
+
+## H3 — Valecrown / Q018–Q026
+
+| Quest | Type | Offer / primary contact | Turn-in | Supporting / notes |
+|---|---|---|---|---|
+| Q018 An Investigator's Standard | Main | Mara | Mara | Manifest contact; exact endpoint review remains open. |
+| Q019 Dates in the Register | Main | Lysa | Lysa | Manifest contact; exact endpoint review remains open. |
+| Q020 The King's Confidence | Main | Aldren / Cassian | Aldren / Cassian | Aldren audience; Cassian supplies lead, not a new independent quest. |
+| Q021 A Convenient Suspect | Main | Garrick | Garrick | Manifest contact; exact endpoint review remains open. |
+| Q022 Before the Request | Main | Mara | Mara | Manifest contact; exact endpoint review remains open. |
+| Q023 The Clerk's Queue | Optional | Lysa | Lysa | Manifest contact; exact endpoint review remains open. |
+| Q024 Bread and Barracks | Optional | City quartermaster | City quartermaster | Manifest contact; exact endpoint review remains open. |
+| Q025 A Witness's Own Words | Optional | Mara | Mara | Manifest contact; exact endpoint review remains open. |
+| Q026 The Walls Outside Court | Optional | Garrick | Garrick | Manifest contact; exact endpoint review remains open. |
+
+## H3 and Millhaven return / Q027–Q034
+
+| Quest | Type | Offer / primary contact | Turn-in | Supporting / notes |
+|---|---|---|---|---|
+| Q027 The Price of an Office | Main | Mara | Mara | Manifest contact; exact endpoint review remains open. |
+| Q028 A Warrant, Not a Challenge | Main | Aldren | Aldren | Manifest contact; exact endpoint review remains open. |
+| Q029 Before the Hidden Passage | Main | Mara | Mara | Manifest contact; exact endpoint review remains open. |
+| Q030 The Hidden Passage | Main | Mara | Mara | Manifest contact; exact endpoint review remains open. |
+| Q031 The Commission | Main | Aldren | Elara | Aldren warrant then required Elara home report. |
+| Q032 After the Arrest | Optional | Elara | Elara | Manifest contact; exact endpoint review remains open. |
+| Q033 The Watch Restored | Optional | Darian | Darian | Manifest contact; exact endpoint review remains open. |
+| Q034 A Village Still Working | Optional | Brenna | Brenna | Manifest contact; exact endpoint review remains open. |
+
+## Contact-to-quest index (manifest aliases)
+
+- **Elara:** Q001, Q005, Q009, Q013, Q017, Q031, Q032
+- **Darian:** Q002, Q033
+- **Anwen:** Q003, Q008
+- **Brenna:** Q004, Q011, Q016, Q034
+- **Tomas:** Q006
+- **Heddan:** Q007
+- **Elara / Heddan:** Q010
+- **Mara's local correspondent:** Q012
+- **Joss:** Q014
+- **Stoneford reeve:** Q015
+- **Mara:** Q018, Q022, Q025, Q027, Q029, Q030
+- **Lysa:** Q019, Q023
+- **Aldren / Cassian:** Q020
+- **Garrick:** Q021, Q026
+- **City quartermaster:** Q024
+- **Aldren:** Q028, Q031
+
+**Scene cast:** Iven Rusk (Q009), Perrin (Q012–013), Edric (deceased; historical subject), Cassian (Q020, Q028–031; captured alive), Sorn (Q030). See individual character cards and dialogue for other scene/service contacts. No new personal names assigned.
