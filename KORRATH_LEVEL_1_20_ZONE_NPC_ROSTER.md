@@ -27,7 +27,7 @@ Creator-confirmed Covenant Terrain & Zone Atlas (planning revision 4; supplied 2
   - **Shepherd [TBD]** — optional K1-S02.
   - **Memorial keeper [TBD]** — optional K1-S03.
   - **Mine craftsperson [TBD]** — optional K1-S04.
-  - **Village provisioner [TBD]** — optional K1-S01.
+  - **Vorun** (village provisioner) — optional K1-S01.
   - **Ridge Stalker** — optional elite K1-S05.
 - **Services / ambience:** Innkeeper, vendor, trainer, stable hand, guards, families and craftspeople; names and counts TBD.
 
