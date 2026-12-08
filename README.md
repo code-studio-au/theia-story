@@ -132,3 +132,8 @@ implementation commitments.
 See the [shared Covenant level 20–40 campaign](Theia/Campaigns/Covenant_20_40_Shared_Campaign.md). The approved structure reuses regional quest chains with racial introductions and transitions, preserves the canonical Human route, and introduces Valecrown's shared non-Human investigation. Detailed authoring and runtime implementation remain separately scoped.
 
 The [detailed 20–40 authoring pass](Theia/Campaigns/Covenant_20_40_Authoring_Pass.md) provides racial transitions, dialogue, route prerequisites, pacing and static consistency checks. The [shared NPC and zone register](Theia/Characters/Covenant_20_40_Zone_NPC_Register.md) extends all four homeland registers. Working authoring is not runtime certification.
+
+
+## Complete racial campaign reading order
+
+Four racial route indexes now cover levels 1–80; shared quest definitions remain in one authoritative source. Levels 40–80 use the identical quest progression, with a racial homeland variant for Q184. [Human](Theia/Campaigns/Human_1_80_Canonical_Campaign.md) · [Dwarven](Theia/Campaigns/Dwarven_1_80_Campaign_Outline.md) · [Aelari](Theia/Campaigns/Aelari_1_80_Campaign_Outline.md) · [Korrath](Theia/Campaigns/Korrath_1_80_Campaign_Outline.md).
