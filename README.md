@@ -137,3 +137,7 @@ The [detailed 20–40 authoring pass](Theia/Campaigns/Covenant_20_40_Authoring_P
 ## Complete racial campaign reading order
 
 Four racial route indexes now cover levels 1–80; shared quest definitions remain in one authoritative source. Levels 40–80 use the identical quest progression, with a racial homeland variant for Q184. [Human](Theia/Campaigns/Human_1_80_Canonical_Campaign.md) · [Dwarven](Theia/Campaigns/Dwarven_1_80_Campaign_Outline.md) · [Aelari](Theia/Campaigns/Aelari_1_80_Campaign_Outline.md) · [Korrath](Theia/Campaigns/Korrath_1_80_Campaign_Outline.md).
+
+## Covenant dialogue and NPC navigation
+
+[Dialogue review and conditional supplement](Theia/Campaigns/Covenant_1_80_Dialogue_Review.md) · [Consolidated NPC index](Theia/Characters/Covenant_1_80_NPC_Index.md) · [Shared finale and racial homecomings](Theia/Campaigns/Human_80_Finale_NPC_Dialogue_Scripts.md). First-pass dialogue coverage is distinct from production readiness.
