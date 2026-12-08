@@ -82,3 +82,7 @@ See [shared register](../Characters/Covenant_20_40_Zone_NPC_Register.md). This e
 ## Review
 
 Static route dependency check passed all four routes. Human canonical text unchanged; shared encounters retain all locked outcomes. No premature Guardians disclosure, no friendly Dominion authority, no repeated Cassian arrest, no judgment on Vorrath exile, no magical Deepsteel, no bypass of Kel'vari consent. New lines and contact proposals require editorial review; per-stage prerequisite reconciliation against the existing manifest, full dialogue line audit, exact geography and XP playtesting remain open. No executable quest content or game assets changed.
+
+## Dialogue and NPC review supplement
+
+See [conditional dialogue review](Covenant_1_80_Dialogue_Review.md) and [consolidated NPC index](../Characters/Covenant_1_80_NPC_Index.md). The original optional classifications remain authoritative: Q046, Q048, Q051, Q055, Q083, Q087, Q090 never gate mandatory progression. Human Q048 remains an optional homecoming rather than a prerequisite for Q049.
