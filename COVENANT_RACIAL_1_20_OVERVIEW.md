@@ -23,6 +23,11 @@
 
 **Geography:** Existing Covenant atlas boundaries remain unchanged. Campaign bands and settlement names follow current race-specific sources and later decisions, not obsolete labels on the earlier atlas. Korrath uses the creator-confirmed 2 December atlas ranges; Dwarven naming/bands follow the 1 December lock. Tidehold is the mixed-race Covenant capital, not an extra racial starter zone.
 
-**Shared transition:** Q035 The Covenant Calls is the common summons from Corven's office; Q036 Four Peoples, One Harbour is the Tidehold briefing. No Human-specific evidence is required of other races. Parallel 20–40 capital visits remain a design task; each race visits the other three capitals, not its own. No later encounter, reveal or runtime gate is silently approved by this overview.
+**Shared transition:** Q035 The Covenant Calls is the common summons from Corven's office; Q036 Four Peoples, One Harbour is the Tidehold briefing. No Human-specific evidence is required of other races. The shared level 20–40 campaign structure is approved as of 9 December 2026; each race visits the other three capitals, not its own. Detailed authoring and runtime gates remain separately scoped.
 
 [Decision ledger](DECISIONS.md) · [World Bible](THEIA_WORLD_BIBLE.md) · [Character index](Theia/Characters/Characters.md) · [Atlas](Theia/Atlas/Atlas.md)
+
+
+## Level 20–40 continuation
+
+See the [shared Covenant level 20–40 campaign](Theia/Campaigns/Covenant_20_40_Shared_Campaign.md). The approved structure reuses regional quest chains with racial introductions and transitions, preserves the canonical Human route, and introduces Valecrown's shared non-Human investigation. Detailed authoring and runtime implementation remain separately scoped.
