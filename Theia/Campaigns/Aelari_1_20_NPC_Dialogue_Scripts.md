@@ -369,3 +369,8 @@ Record each cub at its own shelter upon completion of AE1-03, AE1-07 and AE1-13.
 ## Covenant racial campaign documentation
 
 [Covenant racial 1–20 overview](../../COVENANT_RACIAL_1_20_OVERVIEW.md) · [Aelari level 1–20 zone/NPC register](../../Theia/Characters/Aelari_1_20_Zone_NPC_Register.md). All four Covenant homeland arcs are documented; individual source approval and implementation limits remain unchanged.
+
+
+## Level 20–40 continuation
+
+See the [shared Covenant level 20–40 campaign](Covenant_20_40_Shared_Campaign.md). The approved structure reuses regional quest chains with racial introductions and transitions, preserves the canonical Human route, and introduces Valecrown's shared non-Human investigation. Detailed authoring and runtime implementation remain separately scoped.
