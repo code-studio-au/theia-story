@@ -125,3 +125,8 @@ The active game uses the [MMO engineering architecture](../theia-mmo/docs/engine
 Narrative decisions do not silently override that architecture or create gameplay
 implementation commitments.
 
+
+
+## Level 20–40 continuation
+
+See the [shared Covenant level 20–40 campaign](Theia/Campaigns/Covenant_20_40_Shared_Campaign.md). The approved structure reuses regional quest chains with racial introductions and transitions, preserves the canonical Human route, and introduces Valecrown's shared non-Human investigation. Detailed authoring and runtime implementation remain separately scoped.
