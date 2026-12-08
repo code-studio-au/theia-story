@@ -307,3 +307,8 @@ The [Current Quest Authoring Manifest](Human_1_80_Current_Quest_Authoring_Manife
 3. Expand regional chains and validate XP availability for non-story levelling, especially 35–40 and 70–80.
 4. Specify Veilbreaker encounter, Binding dissolution, Shroud world-state presentation, and coordinated inversion without inventing an independent Binding-break mechanism.
 5. Define dialogue, enemy AI, solo encounter retries and item rewards; review for canon consistency.
+
+
+## Level 20–40 continuation
+
+See the [shared Covenant level 20–40 campaign](Covenant_20_40_Shared_Campaign.md). The approved structure reuses regional quest chains with racial introductions and transitions, preserves the canonical Human route, and introduces Valecrown's shared non-Human investigation. Detailed authoring and runtime implementation remain separately scoped.
