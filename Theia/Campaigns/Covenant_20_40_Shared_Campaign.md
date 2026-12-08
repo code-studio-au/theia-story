@@ -53,3 +53,7 @@ Before Q066, require completed Northwatch and second coastal investigations, aut
 
 ## Scope
 57 existing Q035–Q091 concepts plus 10 Valecrown concepts = 67 identified concepts; race-specific homecoming and transition authoring additional. Shared IDs wherever objectives/outcomes match. No duplicate full racial campaign registers. Narrative only; executable quest data and game assets belong outside this repository.
+
+## Detailed authoring
+
+See [racial transitions, dialogue, prerequisites and pacing](Covenant_20_40_Authoring_Pass.md) and the [shared NPC and zone register](../Characters/Covenant_20_40_Zone_NPC_Register.md). Static route checks are documented there; exact XP, placement, full stage dependency reconciliation and runtime testing remain open.
