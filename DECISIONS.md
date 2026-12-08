@@ -224,3 +224,10 @@ All four homeland campaigns now have documented narrative/catalogue baselines; [
 ## 2026-12-02 — Korrath provisioner naming correction
 
 At the creator's request, rename the K1 provisioner previously provisionally called Borin to **Vorun**. Preserve the established Dwarven Borin unchanged. Vorun's role, K1-S01 Highland Provisions association, and existing review status of quest endpoints and dialogue are unchanged. The selected replacement name is an editorial naming decision under the creator's rename instruction.
+
+
+## 2026-12-09 — Shared Covenant 20–40 campaign structure
+
+Creator approved integrating the proposed shared campaign into all four racial quest lines. Human canonical order and outcomes are retained; reuse Kar Durn, Sylvaren and Drom Kar quest chains, add six main and four optional Valecrown quests for non-Human visitors, adapt racial homecoming and transitions, retain second coastal expedition and shared convergence at Q066. Exact quest levels, dialogue, travel feasibility, runtime IDs and prerequisite implementation remain authoring work.
+
+[Campaign framework](Theia/Campaigns/Covenant_20_40_Shared_Campaign.md).
