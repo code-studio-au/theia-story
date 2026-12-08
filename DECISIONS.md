@@ -235,3 +235,8 @@ Creator approved integrating the proposed shared campaign into all four racial q
 ## 2026-12-09 — Covenant 20–40 detailed authoring instruction
 
 Creator authorised completing racial transitions, dialogue, prerequisites, levelling balance and NPC/zone documentation, followed by cross-race review. [Working authoring pass](Theia/Campaigns/Covenant_20_40_Authoring_Pass.md) and [shared register](Theia/Characters/Covenant_20_40_Zone_NPC_Register.md) record the expansion. No new plot outcomes or runtime approval implied; tuning and detailed validation remain reviewable.
+
+
+## 2026-12-09 — unified level 40–80 continuation
+
+Creator confirmed all four Covenant races share exactly the same level 40–80 questline, with occasional dialogue acknowledgments and a racial homeland variant of Q184. The distinct level 1–20 openings and approved level 20–40 routes remain unchanged. [Human](Theia/Campaigns/Human_1_80_Canonical_Campaign.md) · [Dwarven](Theia/Campaigns/Dwarven_1_80_Campaign_Outline.md) · [Aelari](Theia/Campaigns/Aelari_1_80_Campaign_Outline.md) · [Korrath](Theia/Campaigns/Korrath_1_80_Campaign_Outline.md).
