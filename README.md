@@ -130,3 +130,5 @@ implementation commitments.
 ## Level 20–40 continuation
 
 See the [shared Covenant level 20–40 campaign](Theia/Campaigns/Covenant_20_40_Shared_Campaign.md). The approved structure reuses regional quest chains with racial introductions and transitions, preserves the canonical Human route, and introduces Valecrown's shared non-Human investigation. Detailed authoring and runtime implementation remain separately scoped.
+
+The [detailed 20–40 authoring pass](Theia/Campaigns/Covenant_20_40_Authoring_Pass.md) provides racial transitions, dialogue, route prerequisites, pacing and static consistency checks. The [shared NPC and zone register](Theia/Characters/Covenant_20_40_Zone_NPC_Register.md) extends all four homeland registers. Working authoring is not runtime certification.
