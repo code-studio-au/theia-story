@@ -128,3 +128,7 @@ Roles follow the [levels 1–20 campaign draft](../Campaigns/Aelari_1_20_NPC_Dia
 - [Ilyen](Campaign%20Cast/Ilyen.md) — Walkway foreperson who finds a clinic alcove and clears the delivery-road barriers. Appears in both city side chains.
 - [Lethiel](Campaign%20Cast/Lethiel.md) — City healer who cares for the third cub and sets up the treatment station below the walks.
 - [Rennel](Campaign%20Cast/Rennel.md) — Junior watchkeeper who traces the cart detour and reopens the proper delivery road.
+
+## Consolidated campaign index
+
+[All four Covenant races, levels 1–80: contact-to-quest index](Covenant_1_80_NPC_Index.md). The original registers remain authoritative for local roles and endpoints.
