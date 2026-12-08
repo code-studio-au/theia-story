@@ -231,3 +231,7 @@ At the creator's request, rename the K1 provisioner previously provisionally cal
 Creator approved integrating the proposed shared campaign into all four racial quest lines. Human canonical order and outcomes are retained; reuse Kar Durn, Sylvaren and Drom Kar quest chains, add six main and four optional Valecrown quests for non-Human visitors, adapt racial homecoming and transitions, retain second coastal expedition and shared convergence at Q066. Exact quest levels, dialogue, travel feasibility, runtime IDs and prerequisite implementation remain authoring work.
 
 [Campaign framework](Theia/Campaigns/Covenant_20_40_Shared_Campaign.md).
+
+## 2026-12-09 — Covenant 20–40 detailed authoring instruction
+
+Creator authorised completing racial transitions, dialogue, prerequisites, levelling balance and NPC/zone documentation, followed by cross-race review. [Working authoring pass](Theia/Campaigns/Covenant_20_40_Authoring_Pass.md) and [shared register](Theia/Characters/Covenant_20_40_Zone_NPC_Register.md) record the expansion. No new plot outcomes or runtime approval implied; tuning and detailed validation remain reviewable.
