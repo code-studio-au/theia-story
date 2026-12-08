@@ -205,6 +205,42 @@
 
 **Dialogue status:** Review draft. The homecoming stays with the player’s local relationships. Confidential finale details remain private.
 
+### Dwarven variant — Torven in Orndal (WORKING)
+
+Return to the established homeland community after both Q183 reports. Proposed contact and meeting place: Torven at the reclaimed hold's public entrance. No additional quest or reward.
+
+**Torven, opening:** “You left us with a mountain to rebuild. I wondered whether you'd ever have time to see what we made of it.”
+
+**Player — reflective:** “I learned how much it costs to keep something standing.”
+
+**Torven:** “Then you know why we check every support, and why we never leave someone below.”
+
+**Player — hopeful:** “I hoped the hold would be busy again.”
+
+**Torven:** “It is. Not every problem needs a hero. Some need a good pair of hands.”
+
+**Completion:** “You're home. There'll be work tomorrow. Today, come inside.”
+
+**In progress:** “Come to Orndal when your reports are delivered.” Conversation completes Q184; any later visit to the forge is optional. No magical Deepsteel or public disclosure of restricted evidence.
+
+### Korrath variant — Urodan in First Highlands (WORKING)
+
+Proposed contact: Urodan at an established village gathering place. Return after both Q183 reports. The conversation alone completes Q184.
+
+**Urodan, opening:** “When you first left these highlands, you carried questions our elders could not agree upon. I suspect you have brought more.”
+
+**Player — reflective:** “Some answers came at a terrible cost.”
+
+**Urodan:** “Then remember the people who bore that cost. Do not let their names become merely an argument.”
+
+**Player — hopeful:** “We can choose what we pass on.”
+
+**Urodan:** “Yes. A warning may protect the next generation without binding them to every choice we made.”
+
+**Completion:** “Sit with us. There is time to listen before we ask you to speak.”
+
+**In progress:** “Return when your duties beyond our lands are concluded.” No compulsory ritual, judgment on Vorrath exile or disclosure of the restricted finale reports. Exact meeting site remains working.
+
 ## Mandatory final-scene sequencing
 
 1. Q175: preserve convergence machinery while defeating facility defenders.
