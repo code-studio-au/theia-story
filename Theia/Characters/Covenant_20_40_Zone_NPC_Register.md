@@ -1,0 +1,31 @@
+# Covenant 20–40 — shared zone and NPC register
+
+**Status: WORKING authoring supplement, 9 December 2026.** Extends the four existing homeland registers without changing their scope or counts. See [shared campaign](../Campaigns/Covenant_20_40_Shared_Campaign.md) and [detailed authoring](../Campaigns/Covenant_20_40_Authoring_Pass.md). Quest references are editorial. Locations are narrative assignments, not exact runtime placements.
+
+| Area | Quests | Contacts / roles |
+|---|---|---|
+| Homeland capitals and Tidehold | Q035–036 | Torven (Dwarven), Talan (Aelari), Dromak (Korrath), existing Human summons bearer; Corven and his office |
+| Tidehold provision depot | Q037 | Ysra |
+| Tidehold / Northwatch Landing | Q038–040 | Nessa, Darian, garrison quartermaster |
+| Hostile Dominion military store | Q041 | Mara's expedition clerk; Nemi's records |
+| Northwatch signal house | Q042–045 | Sera, Brynja (instructions), concealed adviser; Halvek (antagonist) |
+| Northwatch / Tidehold | Q046–047 | Nessa, Garrick, Mara |
+| Human Heartlands | Q048 | Anwen, Oren (Human only) |
+| Kar Durn | DW-H, Q049–053 | Mara, Garrick, Brynja Flintwake, Rurik Anvilmark, hold trade officer, High Thane Bromund |
+| Sylvaren | AE-H, Q054–058 | Mara, Caelith, ward tenders, Veylan, Queen Seralyth |
+| Valecrown | VC01–06, VC-S01–04 | Mara (VC01,05,S03), Lysa (VC02,S01), Garrick (VC03,04,S02,S04), Aldren (VC06); unnamed courier, overseer and patrol survivors are working roles |
+| Tidehold / second Dominion coast | Q059–062 | Nessa, Sera, Mara's field agent, Mara; Ilyss through recovered records, not friendly access |
+| Drom Kar / Chronicle Basin | KO-H, Q063–066 | Mara, Urodan, Tarek Oss, First Elder Dromak, Sera |
+| Freight works / mainland Chainworks | Q067–079 | Father (concealed identity), Sera, Halden, Brynja, Nessa; Oma'vira (antagonist) |
+| Drom Kar / hidden gate | Q080–085 | Sera, Guardian archivist, Tarek, consenting custodian beyond gate |
+| Lantern Redoubt / Shroud | Q086–091 | Aru'ven, Tarek, Sel'ora |
+
+Q053 receiving contact: Caelith for Human/Korrath; Mara for Aelari. Dwarf uses DW-H instead. Dwarf and Aelari undertake Q063–065 after their other foreign inquiries; Korrath use KO-H then return for Q066. All races share Q066–091. The existing Human dialogue and canonical campaign govern exact shared contacts; the area groupings above do not create new quest endpoints.
+
+## Geography references
+
+[Valecrown](../Atlas/Places/Valecrown.md), [Kar Durn](../Atlas/Places/Kar%20Durn.md), [Sylvaren](../Atlas/Places/Sylvaren.md), [Drom Kar](../Atlas/Places/Drom%20Kar.md), [Tidehold](../Atlas/Places/Tidehold.md), [Northwatch Landing](../Atlas/Places/Northwatch%20Landing.md), [Chainworks](../Atlas/Places/Chainworks.md), [Lantern Redoubt](../Atlas/Places/Lantern%20Redoubt.md), [travel rules](../Atlas/Travel_and_Transport.md). Valecrown investigation uses existing court, archive, market, garrison and approach-road functions. Warehouse exact site, courier encounter coordinates, travel hub connectivity and distances remain to be checked against atlas and game maps. Do not change zone boundaries, unlock unrestricted flight or introduce ordinary teleportation.
+
+## Homeland registers
+
+[Human](Human_1_20_Zone_NPC_Register.md) · [Dwarven](Dwarven_1_20_Zone_NPC_Register.md) · [Aelari](Aelari_1_20_Zone_NPC_Register.md) · [Korrath](Korrath_1_20_Zone_NPC_Register.md). Existing named characters retain their established spelling and roles. No new named NPCs assigned.
