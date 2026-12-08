@@ -72,3 +72,8 @@ Main quest target levels, in existing order: K1: 1, 2, 3, 4, 4–5, 5, 6, 6; K2:
 [Covenant racial 1–20 overview](COVENANT_RACIAL_1_20_OVERVIEW.md) · [Korrath level 1–20 zone/NPC register](Theia/Characters/Korrath_1_20_Zone_NPC_Register.md). All four Covenant homeland arcs are documented; individual source approval and implementation limits remain unchanged.
 
 [Working dialogue pass for all 40 quests](Theia/Campaigns/Korrath_1_20_NPC_Dialogue_Scripts.md).
+
+
+## Level 20–40 continuation
+
+See the [shared Covenant level 20–40 campaign](Theia/Campaigns/Covenant_20_40_Shared_Campaign.md). The approved structure reuses regional quest chains with racial introductions and transitions, preserves the canonical Human route, and introduces Valecrown's shared non-Human investigation. Detailed authoring and runtime implementation remain separately scoped.
