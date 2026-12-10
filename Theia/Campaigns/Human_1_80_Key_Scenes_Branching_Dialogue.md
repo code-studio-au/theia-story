@@ -197,7 +197,7 @@
 ## First-pass audit findings
 
 1. **Early foreshadowing:** Q003 and Q008 mention anomalous healing, but must not attribute it to the same six-field mechanism the Guardians have not yet characterized. Keep observation separate from theory.
-2. **Elder attribution:** Q071–Q072 dialogue speaker labels can reveal Oth'varen's name to a reader or player before Q097. In-game speaker labels must say **Elder**, even if internal metadata uses a stable character ID.
+2. **Elder attribution:** Q071–Q072 dialogue speaker labels can reveal Oth'varen's name to a reader or player before Q097. In-game private speaker labels before Q097 must use the creator-approved covert honorific **Father** (or a neutral adviser label where appropriate), even if internal metadata uses a stable character ID.
 3. **Kel'vari revelation:** Q084 custodial dialogue must not reveal the name Kel'vari before Q086 to the player. Use “custodian beyond the gate” and withhold speaker race until Q086.
 4. **Guardian disclosure:** Q081 acknowledges a gate; Q082 provides historical context. Do not present Sera's concealment as a simple misunderstanding or absolve her automatically.
 5. **Shattered Delegation:** Q107 must preserve the High Ruler's brother's anti-peace position and reluctant attendance as an official delegate; Q108 must be hostile infiltration only.
@@ -222,7 +222,7 @@
 
 **Q035–Q036:** Q035 `The Covenant Calls` is the same formal summons issued by Corven's office to every Covenant playable race after its completed independent 1–20 story. The local messenger may acknowledge race-specific prior deeds; the summons itself has identical authority. Q036 `Four Peoples, One Harbour` is the first shared Tidehold briefing. Corven recognises competent service without claiming the player is famous or enlisted, explains independent sovereignty and grants a limited provision-depot inspection permit. Cassian's human-only case and Edric's royal records must not be treated as universal prerequisite knowledge.
 
-**Q184:** The homecoming is one shared editorial quest and common completion, with the character returning to their own racial homeland and familiar local contacts. Human players revisit Elara and Millhaven; non-human contacts and dialogue require approval of their separate starting stories. Never write a non-human player as having grown up under Elara.
+**Q184:** The homecoming is one shared editorial quest and common completion, with the character returning to their own racial homeland and familiar local contacts. Human players revisit Elara and Millhaven; Aelari return to Talan in Boughstead, Dwarves to Torven in Orndal, and Korrath to Urodan in First Highlands. All four homecoming structures are approved; see the finale scripts and 11 December decision ledger.  Never write a non-human player as having grown up under Elara.
 
 **Cross-race voice rule:** NPC reactions can depend on race, prior quest history and local knowledge, but should not create friendly cross-faction diplomacy or give public NPCs knowledge of the clandestine Guardians. Do not introduce Nhal's authenticated name before Q143, or Oth'varen's identity before Q097.
 
