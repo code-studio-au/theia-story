@@ -200,11 +200,11 @@
 
 Return to the established homeland community after both Q183 reports. Proposed contact and meeting place: Torven at the reclaimed hold's public entrance. No additional quest or reward.
 
-**Torven, opening:** “You left us with a mountain to rebuild. I wondered whether you'd ever have time to see what we made of it.”
+**Torven, opening:** “When we walked those empty galleries, I thought I might leave Orndal for good. Dagna's forge is busy again, and I still have work of my own. The Shaper teaches us to value what our hands make, but it was the people here who gave me a reason to stay. I wondered when you might see the hold again.”
 
 **Player — reflective:** “I learned how much it costs to keep something standing.”
 
-**Torven:** “Then you know why we check every support, and why we never leave someone below.”
+**Torven:** “Aye. Borin and I learned that in the old galleries. A beam can be replaced; a life cannot. You needn't tell me everything that happened beyond these mountains.”
 
 **Player — hopeful:** “I hoped the hold would be busy again.”
 
@@ -212,17 +212,17 @@ Return to the established homeland community after both Q183 reports. Proposed c
 
 **Completion:** “You're home. There'll be work tomorrow. Today, come inside.”
 
-**In progress:** “Come to Orndal when your reports are delivered.” Conversation completes Q184; any later visit to the forge is optional. No magical Deepsteel or public disclosure of restricted evidence.
+**In progress (objective journal, not spoken):** Both Q183 reports must be acknowledged before this conversation. Conversation completes Q184; any later visit to the forge is optional. No magical Deepsteel or public disclosure of restricted evidence.
 
 ### Korrath variant — Urodan in First Highlands (WORKING)
 
 Proposed contact: Urodan at an established village gathering place. Return after both Q183 reports. The conversation alone completes Q184.
 
-**Urodan, opening:** “When you first left these highlands, you carried questions our elders could not agree upon. I suspect you have brought more.”
+**Urodan, opening:** “When we kept the old warning in Drom Kar, we did not settle every argument among our people. Tarek taught us the worth of asking what a record can actually prove. The Keeper's traditions ask us to remember, not to pretend that every elder has the same answer. I wonder what questions the road has left you.”
 
 **Player — reflective:** “Some answers came at a terrible cost.”
 
-**Urodan:** “Then remember the people who bore that cost. Do not let their names become merely an argument.”
+**Urodan:** “Then remember the people who bore that cost. Do not let their names become merely an argument. You may tell us what you are free to share, or keep your counsel tonight.”
 
 **Player — hopeful:** “We can choose what we pass on.”
 
@@ -230,7 +230,7 @@ Proposed contact: Urodan at an established village gathering place. Return after
 
 **Completion:** “Sit with us. There is time to listen before we ask you to speak.”
 
-**In progress:** “Return when your duties beyond our lands are concluded.” No compulsory ritual, judgment on Vorrath exile or disclosure of the restricted finale reports. Exact meeting site remains working.
+**In progress (objective journal, not spoken):** Both Q183 reports must be acknowledged before this conversation. No compulsory ritual, judgment on Vorrath exile or disclosure of the restricted finale reports. Exact meeting site remains working.
 
 ## Mandatory final-scene sequencing
 
