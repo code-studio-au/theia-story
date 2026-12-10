@@ -19,7 +19,7 @@ A1 Boughstead 1–6; A2 Ridgewatch 7–13; A3 Sylvaren 14–20. Campaign bands f
 | AE1-B01 The Missing Press Frame | Optional | Maerin | Maerin | Cooper |
 | AE1-B02 The Orchard Ledger | Optional | Maerin | Maerin | Grower |
 | AE1-B03 A Path for the Healer | Optional | Nivelle | Nivelle | Resident |
-| AE1-B04 The Loose Flock | Optional | Elarin | Shepherd | Elarin |
+| AE1-B04 The Loose Flock | Optional | Elarin | Elarin | Elarin |
 | AE1-B05 Along the Old Ward Line | Optional | Neris | Neris | Neris |
 
 ## A2 — Ridgewatch
@@ -35,7 +35,7 @@ A1 Boughstead 1–6; A2 Ridgewatch 7–13; A3 Sylvaren 14–20. Campaign bands f
 | AE1-R02 The Unmarked Spur | Optional | Veyrien | Thiriel | Veyrien |
 | AE1-R03 What the Forest Provides | Optional | Liora | Fenel | Liora |
 | AE1-R04 Under the Slate Shelf | Optional | Aereth | Aereth | Worker |
-| AE1-R05 The Ridgewatch Night Watch | Optional | Seryn | Watchkeeper | Seryn |
+| AE1-R05 The Ridgewatch Night Watch | Optional | Seryn | Seryn | Seryn |
 | AE1-R06 The Healer’s Round | Optional | Thaelis | Thaelis | Thaelis |
 
 ## A3 — Sylvaren
@@ -53,7 +53,7 @@ A1 Boughstead 1–6; A2 Ridgewatch 7–13; A3 Sylvaren 14–20. Campaign bands f
 | AE1-S02 A Table Below | Optional | Lethiel | Lethiel | Ilyen |
 | AE1-S03 Carts in the Footlane | Optional | Edrin | Rennel | Carter |
 | AE1-S04 The Proper Road | Optional | Rennel | Edrin | Ilyen |
-| AE1-S05 The Water Gate | Optional | Nelari | Nelari | Cultivator |
+| AE1-S05 The Water Gate | Optional | Nelari | Nelari | Nelari |
 
 ## Contact-to-quest index (dialogue aliases)
 
