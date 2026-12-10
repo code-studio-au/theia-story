@@ -83,3 +83,9 @@ The four route block sequences and the conditional supplement were cross-checked
 ### Further continuity verification — 11 December
 
 Q067–068 corrected recovered diagram acknowledgement; Q094/Q096 canonical lore summaries now defer identity disclosure until Q097; Q183 distinguishes neither report, each individual report, and both delivered. Key-scene branching guide reconciled with Father honorific and all four approved Q184 homecomings. These are targeted editorial checks; comprehensive branch execution and every optional-state combination have not been verified. No new quest outcomes or dependencies introduced.
+
+### Optional progression verification — 11 December 2026
+
+Recomputed the transitive prerequisite graph directly from Human_1_80_Quest_Dependencies.json on this date: 184 entries, 160 prerequisite edges, 28 regional optional entries, zero unresolved references, zero cycles, and zero main-story quests transitively dependent on any regional optional completion. This supersedes older edge-count checkpoints for this derived reference only. Skipping all 28 optional entries is structurally safe in the Human reference graph. Non-Human route-specific executable graphs are not represented by this result.
+
+Conditional editorial controls: Q032–034 acknowledge Q031 only and never gate Q035; Q046/048/051/055 do not grant foreign authority or substitute for mandatory evidence; Q083/087/090/093/100/101 do not grant access independently of local permission or unlock mandatory revelations through optional completion; Q159/168/169 require Q156 and their respective local access constraints. Q169 cannot start after Q181 death; the previously unresolved post-conversation custody edge remains open. Only acknowledge optional deeds if their completion evidence exists; otherwise select neutral mandatory-path dialogue. These are required selection rules, not proof of runtime enforcement or exhaustive review of all written lines.
