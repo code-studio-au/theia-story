@@ -142,9 +142,9 @@ These proposed bindings supplement the source registers; they do not change ques
 | K3-S03 | Quartermaster Keldra | New working name; Drom Kar caravan logistics, offer/turn-in. |
 | K3-S04 | Korin and Vessa | Existing relatives; proposed Korin offer, Vessa completion after both heard, pending script review. |
 | K3-S05 | Commander Varka | Existing highland commander; offer/turn-in. |
-| K3-07 | Varokh | New working name for militant ritual leader; antagonist only, distinct from peaceful Sela. |
+| K3-07 | Varokh | Approved name for militant ritual leader; antagonist only, distinct from peaceful Sela. |
 
-Varokh believes inherited restrictions must be overturned and has embraced coercion; he does not speak for peaceful reformers and must not identify the Conclave. No new revelation or encounter outcome is introduced. Rathen, Dovra, Mavra and Keldra have narrative home hubs in the existing watch outpost, expedition camp, lower terraces and caravan hub respectively; exact placements remain open.
+**Approved 11 December 2026:** Varokh's name and core former-Keeper arc are ratified; see the Korrath approved arc. Other working candidates remain pending. Varokh believes inherited restrictions must be overturned and has embraced coercion; he does not speak for peaceful reformers and must not identify the Conclave. No new revelation or encounter outcome is introduced. Rathen, Dovra, Mavra and Keldra have narrative home hubs in the existing watch outpost, expedition camp, lower terraces and caravan hub respectively; exact placements remain open.
 
 | Aelari quest | New working identity | Role |
 |---|---|---|
