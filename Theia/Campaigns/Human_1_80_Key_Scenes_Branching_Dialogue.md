@@ -38,7 +38,7 @@
 
 **Player C:** “How do I know the gate is safe?” → **Custodian:** “You do not. We will show you what we have measured and what remains uncertain.”
 
-**Q085:** Tarek verifies capacity, return sequence and consent. The player crosses with a small approved group.
+**Q085:** Tarek verifies capacity, return sequence and consent. Choices B and C in Q084 are questions, not consent: after the reply, explicitly offer acceptance of the same limited civilian visit or defer entry. Refusal or deferral leaves Q084 incomplete and the audience available for retry; no crossing or completion credit until affirmative consent and permission are recorded. The player crosses with a small approved group only after those conditions are met.
 
 **Q086, Lantern Redoubt:** First camera reveal of living Kel'vari custodians performing everyday work, not standing in a ceremonial line waiting for the player. Aru'ven steps forward.
 
@@ -54,23 +54,23 @@
 
 ## SCENE H40-097 — The Elder is Oth'varen
 
-**Prerequisites:** Q094–Q096 verifier evidence collected. **Location:** Oth'irun private research chamber. **Participants:** Elder, Sel'ora, player.
+**Prerequisites:** Q094–Q096 verifier evidence collected. **Location:** Oth'irun private research chamber. **Participants:** Father, Sel'ora, player.
 
 **Player:** “The verifier's mark on the original project is yours.”
 
-**Elder:** “I hoped that would remain a question longer.”
+**Father:** “I hoped that would remain a question longer.”
 
-**Player A — accusation:** “You watched us search for you.” → **Surveyor:** “I did. I was afraid of what my answer would make you ask next.”
+**Player A — accusation:** “You watched us search for you.” → **Father:** “I did. I was afraid of what my answer would make you ask next.”
 
-**Player B — curiosity:** “How are you still alive?” → **Surveyor:** “Not unchanged. Survival is not the same as escaping what happened.”
+**Player B — curiosity:** “How are you still alive?” → **Father:** “Not unchanged. Survival is not the same as escaping what happened.”
 
-**Player C — trust:** “Why not tell us?” → **Surveyor:** “Because I wanted my work judged before my history.”
+**Player C — trust:** “Why not tell us?” → **Father:** “Because I wanted my work judged before my history.”
 
 **Shared reveal:** “My name is Oth'varen. I was the sixth scholar. The others accepted what I refused.”
 
 **Sel'ora:** “His mark is independently verified. His account still requires scrutiny.”
 
-**Flags:** `OTHVAREN_REVEAL_TONE=ACCUSATION|CURIOSITY|TRUST`. Player-facing speaker label changes from **Elder** to **Oth'varen** only after the shared reveal.
+**Flags:** `OTHVAREN_REVEAL_TONE=ACCUSATION|CURIOSITY|TRUST`. Player-facing speaker label changes from **Father** to **Oth'varen** only after the shared reveal.
 
 ## SCENE H60-140 — Vaer'uun's invitation
 
@@ -154,7 +154,7 @@
 
 **Q179, farewell choices**
 
-**Player A — protest:** “There has to be another way.” → **Oth'varen:** “We searched for it. If you find one, use it. We have no time left to search.”
+**Player A — protest:** “There has to be another way.” → **Oth'varen:** “We searched for it. We tested the alternatives. None can hold the alignment. I will make the correction; I need you to protect the teams.”
 
 **Player B — grief:** “I don't want you to die.” → **Oth'varen:** “Neither do I. That is why this is a choice, not a destiny.”
 
@@ -168,7 +168,7 @@
 
 ## Scene acceptance criteria
 
-- All branches converge to the canonical quest completion flag; reaction choices never create false alternative outcomes.
+- All emotional reaction branches converge to the canonical quest completion flag once required objectives are satisfied; permission refusal, deferral and incomplete evidence never grant completion or access.
 - Player-facing labels, subtitles, journals and quest logs must respect reveal gates.
 - Scene skipping and disconnect recovery grant exactly the same required completion flags and evidence copies.
 - Camera and dialogue are text-accessible, with no information available only through audio.
@@ -182,8 +182,8 @@
 | Quest interval | Player may know | Player must not yet know | Mandatory reaction |
 |---|---|---|---|
 | Q001–Q034 | Caravan theft, administrative corruption, Cassian's betrayal | Kel'vari, Nhal, Binding, Conclave | Elara and Mara treat evidence seriously; Cassian credible before exposure |
-| Q035–Q062 | Resonators, suspicious alterations, Guardians' technical role | Guardians' surviving Passage, Oth'varen identity, Nhal | Sera is careful; allied authorities remain independent |
-| Q063–Q079 | First inversion, Oma'vira, destroyed Shroud Passage | Living Kel'vari, hidden Guardian gate, Sixth Scholar identity | Elder remains unidentified |
+| Q035–Q062 | Resonators, suspicious alterations, Sera's technical role (order remains unnamed until Q066) | Guardians' surviving Passage, Oth'varen identity, Nhal | Sera is careful; allied authorities remain independent |
+| Q063–Q079 | Guardians privately named at Q066; first inversion, Oma'vira, destroyed Shroud Passage | Living Kel'vari, hidden Guardian gate, Sixth Scholar identity | Elder remains unidentified |
 | Q080–Q091 | Guardians' secret restricted gate, living Kel'vari at Q086 | Oth'varen's true identity before Q097 | Sera accepts criticism; Kel'vari consent required |
 | Q092–Q103 | Six scholars; Oth'varen identity at Q097; ancient project sabotage | Full Keeper/Binding history; Nhal's name | Oth'varen acknowledges limited knowledge |
 | Q104–Q118 | Su'vareth sabotaged peace; Veilbreaker recovered in Q118 | Veilbreaker's complete mechanism, Nhal name | No friendly Dominion authority; Oth'varen learns modern operation from recovered orders |
