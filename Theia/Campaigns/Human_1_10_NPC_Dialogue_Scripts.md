@@ -12,7 +12,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q001 — Before the Next Caravan
 
-**Elara, offer:** “Looking for work? Start by learning the place. Darian keeps the road watch, Anwen runs the healing house, and Brenna handles the caravans. Speak to all three. Then come back and tell me what you found.”
+**Elara, offer:** “Looking for work? Millhaven has stood on these plains longer than anyone at my watch post can remember. A village survives because people know what their neighbours need. Darian keeps the road watch, Anwen runs the healing house, and Brenna handles the caravans. Speak to all three; you'll learn more about us from them than from any proclamation in Valecrown.”
 
 **Player choice A:** “I'll speak to them.” → **Elara:** “Good. Ask questions before you make promises.”
 
@@ -50,7 +50,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q003 — What the Healing House Needs
 
-**Anwen, offer:** “The medical parcel was left at the roadside store. Please bring it back sealed. I've got patients waiting and no spare hands.”
+**Anwen, offer:** “The medical parcel was left at the roadside store. I've got patients waiting and no spare hands. People here ask the Guardian to watch over their families, but a prayer is no substitute for clean dressings. Keep the parcel sealed until we know it has arrived safely.”
 
 **Player choice A:** “I'll collect it.” → **Anwen:** “Thank you. Ask the storekeeper before opening anything.”
 
@@ -68,7 +68,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q004 — The Missing Wheels
 
-**Brenna, offer:** “The teamster should have checked in at the western marker. Follow the road and look for the wagon. If you find anyone alive, listen before you act.”
+**Brenna, offer:** “The teamster should have checked in at the western marker. Nell can mind my shelves, but no one can tell me what happened to the people who carried that load. Follow the road and look for the wagon. If you find anyone alive, listen before you act.”
 
 **Player choice A:** “I'll find out what happened.” → **Brenna:** “Bring back details. We can do something with details.”
 
@@ -84,7 +84,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q005 — The Fence at Dawn (optional)
 
-**Steward Martin Hale, offer:** “The fence went down overnight. Animals got in and the livestock scattered. Could you clear the pasture while we repair it?”
+**Steward Martin Hale, offer:** “The fence went down overnight. Tomas warned me that the posts were soft, and I thought they'd last another season. I should have listened. Animals got in and the livestock scattered. Clear the pasture while we repair it, would you?”
 
 **Player choice:** “I'll help.” → **Steward Martin Hale:** “Good. Keep the animals away from the workers.”
 
@@ -110,7 +110,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q007 — A Cart That Can Move (optional)
 
-**Heddan, offer:** “See that cart? It's useful as a bench and not much else. I need ordinary iron for the axle and someone to hold it steady while I fit the wheel.”
+**Heddan, offer:** “See that cart? It's useful as a bench and not much else. Brenna will be needing it before the next delivery. I've salvaged enough of the old fittings, but I need ordinary iron for the axle and someone to hold it steady while I fit the wheel.”
 
 **Player choice:** “Where can I find iron?” → **Heddan:** “There's scrap by the old worksite. Don't take anything still holding a roof up.”
 
@@ -170,7 +170,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q012 — Three Books
 
-**Clerk Rowan Beck, offer:** “Stock book, courier docket, warehouse tally. One shipment appears in all three, but the dates and quantities don't agree. Find the contradiction.”
+**Clerk Rowan Beck, offer:** “Stock book, courier docket, warehouse tally. Three people kept these records for different reasons, and one shipment appears in all of them. Nera Holt knows what crossed the warehouse threshold; the courier knows what was dispatched. Find where the dates and quantities disagree before deciding whose account is wrong.”
 
 **Player choice A:** “Could be a copying mistake.” → **Clerk Rowan Beck:** “Could be. That's why we compare all three.”
 
@@ -223,7 +223,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q015 — One Bridge, Two Claims (optional)
 
-**Reeve Agnes Holt, offer:** “The crossing's damaged. The miller needs grain moved; the merchant needs supplies across. Each has a fair claim and neither can cross an unsafe bridge.”
+**Reeve Agnes Holt, offer:** “The crossing's damaged. The miller needs grain moved; the merchant needs supplies across. You may hear people invoke the Judge when they argue about what is fair. I have to turn fairness into a decision that keeps both households fed and the bridge safe. Hear both claims before we choose the work order.”
 
 **Miller:** “If we wait, the flour waits with us. Families won't thank us for a tidy ledger.”
 
