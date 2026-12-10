@@ -54,7 +54,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
-## Q108 — Field agent
+## Q108 — Agent Julian Rook (working identity)
 
 **Opening:** “Their military archive contains the original security orders. No one inside will welcome a Covenant investigator.”
 
