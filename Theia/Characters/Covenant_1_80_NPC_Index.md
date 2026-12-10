@@ -120,3 +120,46 @@
 - Father is an author-only alias of Oth'varen; his identity is disclosed at Q097, not before. No public Guardian identity or affiliation before Q066.
 - Role-only contacts and proposed names must not be assigned stable IDs or merged solely because their labels match. Verify offer and turn-in separately from encounters, testimony and recorded references.
 - This reverse index covers primary contacts; supporting cast, unnamed roles, service NPCs, exact placements, movement schedules, models, dialogue localization IDs and encounter actor bindings remain in their respective source records or require runtime authoring. No invented approvals.
+
+
+## NPC identity resolution — working authoring pass (11 December 2026)
+
+These proposed bindings supplement the source registers; they do not change quest objectives, prerequisites, approved canon or runtime IDs. Reuse established working cast before introducing new names. Named candidates require creator ratification. Offer and turn-in below are proposed unless already explicit in the source.
+
+| Quest | Working identity | Role / proposed endpoints |
+|---|---|---|
+| K1-S01–04 | Vorun; Miren; Eran; Dema Stonehand respectively | Existing village contacts; each offers and receives their own optional quest. |
+| K1-S05 | Captain Raska | Existing village watch captain; offers and receives Ridge Stalker. |
+| K2-05 | Tarek Oss | Proposed expedition intermediary for Urodan; Tarek receives, Sela remains peaceful teacher. |
+| K2-S01 | Marek | Existing scout; offers and receives. |
+| K2-S02 | Marek | Scout assigns mountain predator work and receives report. |
+| K2-S03 | Engineer Rathen | New working name; watch restoration specialist, offer/turn-in. |
+| K2-S04 | Dovra | New working name; descendant seeking ancestral relic, offer/turn-in. |
+| K2-S05 | Jorin | Existing bridge foreman, offer/turn-in. |
+| K2-S06 | Olan Vey | Existing field scholar; proposed expedition contact, offer/turn-in. |
+| K3-S01 | Mavra | New working name; civilian evacuation organiser, offer/turn-in. |
+| K3-S02 | Trial Keeper Ordan | Existing contact, offer/turn-in. |
+| K3-S03 | Quartermaster Keldra | New working name; Drom Kar caravan logistics, offer/turn-in. |
+| K3-S04 | Korin and Vessa | Existing relatives; proposed Korin offer, Vessa completion after both heard, pending script review. |
+| K3-S05 | Commander Varka | Existing highland commander; offer/turn-in. |
+| K3-07 | Varokh | New working name for militant ritual leader; antagonist only, distinct from peaceful Sela. |
+
+Varokh believes inherited restrictions must be overturned and has embraced coercion; he does not speak for peaceful reformers and must not identify the Conclave. No new revelation or encounter outcome is introduced. Rathen, Dovra, Mavra and Keldra have narrative home hubs in the existing watch outpost, expedition camp, lower terraces and caravan hub respectively; exact placements remain open.
+
+| Aelari quest | New working identity | Role |
+|---|---|---|
+| AE1-B04 | Elarin | Boughstead shepherd; offer/turn-in. |
+| AE1-R02 | Thiriel | Ridgewatch packer; turn-in, Veyrien remains giver. |
+| AE1-R03 | Liora; Fenel | Herbalist giver and novice recipient respectively. |
+| AE1-R04 | Aereth | Quarry foreworker; offer/turn-in (same role). |
+| AE1-R05 | Seryn | Ridgewatch watchkeeper; offer/turn-in. |
+| AE1-S05 | Nelari | Sylvaren nursery cultivator; offer/turn-in (same role). |
+
+| Human quest | New working identity | Role |
+|---|---|---|
+| Q005 | Steward Martin Hale | Farm steward; local offer/completion in dialogue, preserve Elara report. |
+| Q012–013 | Clerk Rowan Beck | Proposed name for Mara's local correspondent; preserve Perrin interview and Elara completion in Q013. |
+| Q015 | Reeve Agnes Holt | Stoneford reeve, proposed offer/turn-in; surname does not imply relationship to Brenna. |
+| Q024 | Quartermaster Edwin Shaw | Valecrown city quartermaster, proposed offer/turn-in. |
+
+Dwarven primary homeland contacts are already named; retain them unchanged. Remaining work: validate new names against the full cast, resolve shared-campaign role labels and unnamed supporting/rescue actors, reconcile dialogue and manifest endpoints (notably Human Q005/Q010/Q013), then propagate approved names into source registers and scripts. Do not treat this supplement as completed runtime authoring.
