@@ -4,7 +4,7 @@
 
 ## Q175 — Nessa
 
-**Opening:** “The controls we need are inside Thes'var's facility. Disable his defenses, but don't destroy the convergence machinery. We may need it to save the world.”
+**Opening:** “The controls we need are inside Thes'var's facility. Brynja and Sera have both made clear that destroying the convergence machinery would remove the very means by which we hope to interrupt it. Disable his defenses, secure the approaches and preserve the apparatus the specialists need.”
 
 **Player:** “We have to preserve his work?”
 
@@ -17,7 +17,7 @@
 
 **Turn-in contact: Sera (LOCKED).** Turn in only after all objectives in the [canonical campaign](Human_1_80_Canonical_Campaign.md) are complete. The dialogue wording below remains WORKING.
 
-**Opening:** “You have spent years undoing our work, yet you stand inside the only system capable of shaping what comes next. You should understand its value by now.”
+**Opening:** “You have spent your journey undoing our work, yet you stand inside the only system capable of shaping what comes next. The others mistook devotion, deception and force for the means to secure our purpose. I built something that could endure beyond any one of them. You should understand its value by now.”
 
 **Player:** “You are giving Nhal a form.”
 
@@ -28,7 +28,7 @@
 
 ## Q177 — Sera
 
-**Opening:** “The alignment has shifted. Thes'var changed the control sequence during the fight. The safe corrections aren't holding.”
+**Opening:** “The alignment has shifted. These readings do not match the sequence we prepared. Thes'var changed the controls during the fight, and the safe corrections are not holding. Oth'varen, I need you to examine the new pattern with me. We cannot treat this as the fault we rehearsed for.”
 
 **Player:** “Can we restore it?”
 
@@ -39,7 +39,7 @@
 
 ## Q178 — Oth'varen and Sera
 
-**Opening:** “Oth'varen: There is a correction. It must be made inside the convergence, not from these controls. Sera: The exposure would kill whoever entered.”
+**Opening:** “Oth'varen: There is a correction, but it must be made inside the convergence, not from these controls. Sera: The exposure would kill whoever entered. Before we accept that, we need to establish whether the other stations can compensate. Oth'varen: Yes. Let us examine every alternative before we decide.”
 
 **Player:** “Is there another way?”
 
@@ -61,7 +61,7 @@
 
 ## Q180 — Sera and the Guardian teams
 
-**Opening:** “The Seven are responding. Each is acting freely; none is being bound again. Keep the mortal stations intact while Oth'varen reaches the junction.”
+**Opening:** “The Seven are responding. Each is acting freely; none is being bound again. Our teams must keep the separate stations intact while Oth'varen reaches the junction. This is cooperation, not a repetition of the Binding. Every station has its own responsibility.”
 
 **Player:** “What happens if a station falls?”
 
@@ -74,7 +74,7 @@
 
 **Turn-in contact: Sera (LOCKED).** Turn in only after all objectives in the [canonical campaign](Human_1_80_Canonical_Campaign.md) are complete. The dialogue wording below remains WORKING.
 
-**Opening:** “Oth'varen: The correction is taking. Hold the stations. Sera: The alignment is stabilizing. Stay with us.”
+**Opening:** “Oth'varen: The correction is taking. Hold the stations. Sera, the readings are beginning to agree. Sera: The alignment is stabilizing. Stay with us. The teams are holding their fields.”
 
 **Player:** “Oth'varen, can you hear us?”
 
@@ -167,7 +167,7 @@
 
 ### Human variant — Elara in Millhaven
 
-**Opening:** “When you first came here, I sent you to speak to three people and learn what the village needed. I never imagined where that road would take you.”
+**Opening:** “When you first came here, I sent you to speak to three people and learn what the village needed. Darian was finding his feet on the watch, Anwen had patients waiting, and Brenna had a caravan overdue. I never imagined where that road would take you. But those people are still here, and whatever the world has become, this is still a place you can call home.”
 
 **Player:** “It brought me home.”
 
