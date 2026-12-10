@@ -4,7 +4,7 @@
 
 ## Coverage
 
-All Q001–Q184 have quest headings in the nine Human dialogue files. Human Q001–034 are homeland-only; Q035 onward is shared subject to route variants. Aelari 34, Dwarven 40 and Korrath 40 homeland concepts have first-pass sources; Valecrown has ten and the three non-Human homecomings have working dialogue in the authoring pass. Q184 now has all four racial variants in [finale scripts](Human_80_Finale_NPC_Dialogue_Scripts.md). Heading coverage is not a claim of complete stage, ambient, cinematic or localization coverage.
+All Q001–Q184 have quest headings in the nine Human dialogue files. Human Q001–034 are homeland-only; Q035 onward is shared subject to route variants. Aelari 34, Dwarven 40 and Korrath 40 homeland concepts have first-pass sources; Valecrown has ten and the three non-Human mid-campaign homecoming assignments have working dialogue in the authoring pass. Q184 now has all four racial variants in [finale scripts](Human_80_Finale_NPC_Dialogue_Scripts.md). Heading coverage is not a claim of complete stage, ambient, cinematic or localization coverage.
 
 ## Shared conditional dialogue
 
@@ -44,7 +44,7 @@ Use objective-specific text below only when the corresponding state applies. Res
 | Q169 after Oth'varen's death | Journal only | “This audience is no longer available.” Do not offer from a resurrected or replacement speaker. |
 | Q171 consent outstanding | Corven | “One agreement cannot stand in for the others.” |
 | Q179 grief / resolve | Sera | “We have checked the alternatives.” / “He has chosen freely. We will honour that choice without pretending it is easy.” |
-| Q183 either report absent | Existing Q183 branches | Preserve both independent acknowledgements; no Q184 until both reports complete. |
+| Q183 neither or either report absent | Existing Q183 branches | Preserve both independent acknowledgements; no Q184 until both reports complete. |
 | Q184 return home | Existing racial finale variant | Use the player's race, not a Human default. |
 
 ## Homeland conditional acknowledgements
@@ -79,3 +79,7 @@ Editorial continuity controls for all four routes (apply before dialogue selecti
 The four route block sequences and the conditional supplement were cross-checked against the shared authoring pass, finale script and existing NPC audit. Dwarven and Korrath epilogues have been polished with established homeland relationships and cultural language; creator approved both revised homecomings on 11 December 2026; exact placement and performance remain implementation work. Generic return instructions in these scenes belong to objective tracking, not spoken dialogue; retain meaningful in-character travel instructions and failure-state information.
 
 **Baseline status:** Covenant narrative structure and enriched quest introductions are suitable as a reference for Dominion drafting; this is an editorial checkpoint, not blanket final approval. A complete line-by-line character-knowledge and style review of every dialogue branch has not yet been established. Remaining gates: full branch/optional-state verification, per-stage dependency reconciliation and performance/localization work. Runtime integration, actor bindings, XP, travel and playtesting are separate. No quest IDs, objectives, approved outcomes or runtime data changed in this checkpoint.
+
+### Further continuity verification — 11 December
+
+Q067–068 corrected recovered diagram acknowledgement; Q094/Q096 canonical lore summaries now defer identity disclosure until Q097; Q183 distinguishes neither report, each individual report, and both delivered. Key-scene branching guide reconciled with Father honorific and all four approved Q184 homecomings. These are targeted editorial checks; comprehensive branch execution and every optional-state combination have not been verified. No new quest outcomes or dependencies introduced.
