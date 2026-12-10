@@ -29,3 +29,20 @@ Q053 receiving contact: Caelith for Human/Korrath; Mara for Aelari. Dwarf uses D
 ## Homeland registers
 
 [Human](Human_1_20_Zone_NPC_Register.md) · [Dwarven](Dwarven_1_20_Zone_NPC_Register.md) · [Aelari](Aelari_1_20_Zone_NPC_Register.md) · [Korrath](Korrath_1_20_Zone_NPC_Register.md). Existing named characters retain their established spelling and roles. No new named NPCs assigned.
+
+## Shared contact identity pass — 11 December 2026 (working)
+
+| Quest / area | Identity | Narrative assignment |
+|---|---|---|
+| Q035 | Registrar Amabel Cross | Tidehold registration, not summons issuer; Corven retains authority. Racial bearers remain as authored. |
+| Q038–040 | Lieutenant Corra Baines | Existing provisional Northwatch deputy; supporting garrison continuity, not replacement for Nessa or Darian. |
+| Q041 | Clerk Ellis Fenner | Mara's expedition clerk; offer and completion at existing friendly staging contact. |
+| Q052 | Trade Officer Brokka Stoneledger | Kar Durn trade officer; offer and completion, Brynja retains engineering authority. |
+| Q061, Q108 | Agent Julian Rook | Recurring Covenant field agent; offer and completion outside hostile Dominion sites. |
+| Q082 | Archivist Mereth Vale | Guardian archivist; appears only after the order is revealed. |
+| Q084 | Custodian Thal'oren | Kel'vari consenting representative beyond gate; independent permission, not Sera's subordinate. |
+| VC03 | Courier Elin Marsh | Protected witness; Garrick remains giver and recipient. |
+| VC05 | Overseer Roderic Dane | Hostile warehouse overseer; Mara remains giver and recipient; no new fate established. |
+| VC-S02 | Patrol corporal Harlan Finch | Survivor representative, not sole survivor or quest giver; Garrick retains endpoints. |
+
+All names are working proposals except existing source names which retain their prior approval status. Q150 testimony archive is a record, Q180 Guardian teams are collective actors, not new named quest NPCs. Keep their identities collective unless scene authoring needs individuals. Q084 does not expose Kel'vari appearance before the established reveal at Q086. No friendly Dominion access, new quest gates, or runtime bindings.
