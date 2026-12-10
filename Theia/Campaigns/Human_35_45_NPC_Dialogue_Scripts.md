@@ -19,7 +19,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q081 — Sera
 
-**Offer / opening:** “Yes. The Guardians maintain a Passage gate. It is old, limited and not ours alone to open.”
+**Offer / opening:** “Yes. The Guardians maintain a Passage gate. It is old, limited and not ours alone to open. I know what that admission means after the work you have done beside us. I cannot undo the secrecy by pretending the route is mine to offer; the people beyond it must have their own say.”
 
 **Player:** “Why conceal it?”
 
@@ -52,7 +52,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q084 — Sera and Custodian Thal'oren (working identity; beyond gate)
 
-**Offer / opening:** “Sera: We have asked for an audience, not demanded passage. Custodian: You have exposed a route our people kept hidden for generations.”
+**Offer / opening:** “Sera: We have asked for an audience, not demanded passage. The records justify a request, not a claim upon the people who preserved this route. Custodian: You have exposed a crossing our people kept hidden for generations. Before we decide what may be permitted, understand that our safety is not yours to bargain away.”
 
 **Player:** “What would earn your trust?”
 
@@ -63,7 +63,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q085 — Tarek
 
-**Offer / opening:** “Stay with the group. This is not a public transport route, and we cannot promise the gate will tolerate repeated crossings today.”
+**Offer / opening:** “Stay with the group. Mereth's records describe crossings made under conditions that were carefully agreed. This is not a public transport route, and we cannot promise repeated crossings today. Our party must respect the limits set by the custodians and leave a safe way back.”
 
 **Player:** “What lies beyond?”
 
@@ -85,7 +85,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q087 — Aru'ven
 
-**Offer / opening:** “A work party has not returned from the old route. If you wish to help, help them—not our reputation in the outside world.”
+**Offer / opening:** “A work party has not returned from the old route. Sael'eth has provisions prepared for those expected back, but the delay has become worrying. If you wish to help, help the workers because they are people in danger, not because their rescue might improve our standing in the outside world.”
 
 **Player:** “I'll bring them back.”
 
@@ -96,7 +96,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q088 — Aru'ven
 
-**Offer / opening:** “There are places you may study and places you may not enter. The records belong to our people, and permission is specific.”
+**Offer / opening:** “There are places you may study and places you may not enter. Sel'ora can explain the scope of your access, and I expect our guests to respect it. The records belong to our people. Permission to examine one part of our history is not permission to claim the rest.”
 
 **Player:** “Will the Guardians speak for you?”
 
@@ -107,7 +107,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q089 — Tarek
 
-**Offer / opening:** “Oma'vira's passage left traces here. Don't disturb the old frame; a ruined gate can still hold dangerous charge.”
+**Offer / opening:** “Oma'vira's Passage left traces here. After the work at the Chainworks, we know a damaged apparatus may remain dangerous long after its visible operation stops. We need to examine those traces without disturbing the old frame. A ruined gate can still hold a dangerous charge.”
 
 **Player:** “Could she have reached deeper into the Shroud?”
 
@@ -129,7 +129,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q091 — Sel'ora
 
-**Offer / opening:** “You are asking for an audience with someone our records seldom name plainly. Why?”
+**Offer / opening:** “You are asking for an audience with someone our records seldom name plainly. I understand that your investigation has brought you to questions the records alone cannot answer. Before I consider such an audience, tell me what you hope to learn and why you believe this person is the one who can explain it.”
 
 **Player:** “Because the warning points to a surviving witness.”
 
@@ -140,7 +140,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q092 — Sel'ora
 
-**Offer / opening:** “The archive has rules because knowledge can be misused, not because we enjoy refusing visitors.”
+**Offer / opening:** “The archive has rules because knowledge can be misused, not because we enjoy refusing visitors. Aru'ven has explained the terms under which you came here. I will explain the narrower terms that apply to these records. If you disagree with a restriction, ask about it rather than assuming it does not matter.”
 
 **Player:** “I'll follow them.”
 
@@ -151,7 +151,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q093 — Sel'ora
 
-**Offer / opening:** “A store of records is at risk. Its contents may matter to your investigation, but that isn't why they deserve protection.”
+**Offer / opening:** “A store of records is at risk. Its contents may matter to your investigation, but that isn't why they deserve protection. People who never knew your kingdoms spent their lives preserving these accounts. Help secure them as records of their lives, not merely as clues in your case.”
 
 **Player:** “I'll help preserve them.”
 
@@ -162,7 +162,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q094 — Sel'ora
 
-**Offer / opening:** “Six names appear in the original project register. Five recur in later accounts. The sixth is often omitted.”
+**Offer / opening:** “Six names appear in the original project register. Five recur in later accounts, and the sixth is often omitted. I have compared enough copied records to know an absence can have several explanations. We must establish whether the omission is meaningful before we attach a living identity to it.”
 
 **Player:** “Was the sixth killed?”
 
@@ -173,7 +173,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q095 — Leth'ari
 
-**Offer / opening:** “The Surveyor corrected your measurements before seeing the complete instrument design. That should not be possible by ordinary study alone.”
+**Offer / opening:** “Your adviser corrected the measurements before seeing the complete instrument design. That is a remarkable detail, especially beside what Sel'ora found in the older records. It should not be possible by ordinary study alone. We have grounds to investigate the resemblance, not yet to declare what it means.”
 
 **Player:** “You suspect he was there?”
 
@@ -184,7 +184,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q096 — Leth'ari
 
-**Offer / opening:** “Here is the old verifier's mark, and here is the one the Surveyor left on your report.”
+**Offer / opening:** “Here is the old verifier's mark, and here is the one your adviser left on your report. Compare the details rather than simply the shape. If the resemblance is significant, we should be able to explain why without relying upon a story we already want to believe.”
 
 **Player:** “They are identical.”
 
@@ -206,7 +206,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q098 — Oth'varen
 
-**Offer / opening:** “We began by studying what we thought we could measure. When the work changed, some of us called it progress.”
+**Offer / opening:** “We began by studying what we thought we could measure. Vaer'uun and the others were colleagues before their work became what you now know. When the nature of the investigation changed, some of us called it progress. I want you to understand the decisions we made, not imagine that the outcome was inevitable from the beginning.”
 
 **Player:** “Who changed it?”
 
@@ -217,7 +217,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q099 — Sel'ora
 
-**Offer / opening:** “This reconstruction is a record, not the past itself. It may show what was said. It cannot show every thought behind the words.”
+**Offer / opening:** “This reconstruction is a record, not the past itself. Oth'varen's account can help us recognise its context, but memory and a preserved scene have different limitations. It may show what was said. It cannot show every thought behind the words, or settle every question about why they were spoken.”
 
 **Player:** “Can we trust it?”
 
@@ -228,7 +228,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q100 — Sera
 
-**Offer / opening:** “The custodians have protected this knowledge for generations. Their secrecy has a cost, but so would exposing every archive to the world.”
+**Offer / opening:** “The custodians have protected this knowledge for generations. I have seen secrecy preserve people's safety, and I have seen it damage their trust in those who claim to protect them. Urodan's experience in Drom Kar should remind us that neither unrestricted disclosure nor unexplained silence is a simple answer.”
 
 **Player:** “What should we do?”
 
@@ -239,7 +239,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q101 — Sel'ora
 
-**Offer / opening:** “Two histories describe the same years after the Sundering, but they disagree about who left and why.”
+**Offer / opening:** “Two histories describe the same years after the Sundering, but they disagree about who left and why. Your peoples have inherited their own versions of that age. We must compare these accounts without treating a familiar tradition as evidence that every unfamiliar one is false.”
 
 **Player:** “Which is true?”
 
@@ -261,7 +261,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q103 — Oth'varen
 
-**Offer / opening:** “I have watched people inherit this war as though it were a law of nature. If someone deliberately kept it alive, the evidence may still exist.”
+**Offer / opening:** “I have watched people inherit this war as though it were a law of nature. Children hear accounts of losses their grandparents suffered, and those accounts become the reasons for fresh losses. Mara's investigation offers us a chance to ask whether someone deliberately kept that cycle alive. The evidence may still exist.”
 
 **Player:** “You want me to investigate the Delegation?”
 
