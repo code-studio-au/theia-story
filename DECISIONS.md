@@ -240,3 +240,7 @@ Creator authorised completing racial transitions, dialogue, prerequisites, level
 ## 2026-12-09 — unified level 40–80 continuation
 
 Creator confirmed all four Covenant races share exactly the same level 40–80 questline, with occasional dialogue acknowledgments and a racial homeland variant of Q184. The distinct level 1–20 openings and approved level 20–40 routes remain unchanged. [Human](Theia/Campaigns/Human_1_80_Canonical_Campaign.md) · [Dwarven](Theia/Campaigns/Dwarven_1_80_Campaign_Outline.md) · [Aelari](Theia/Campaigns/Aelari_1_80_Campaign_Outline.md) · [Korrath](Theia/Campaigns/Korrath_1_80_Campaign_Outline.md).
+
+## 2026-12-11 — Dwarven and Korrath Q184 homecomings (LOCKED)
+
+Creator explicitly approved both revised homecomings as presented: Torven at the reclaimed hold entrance in Orndal, with references to Borin, Dagna, the Shaper and community rebuilding; Urodan at a village gathering place in First Highlands, with references to Tarek, the Keeper, remembrance and freedom to question. The dialogue variants in the [finale scripts](Theia/Campaigns/Human_80_Finale_NPC_Dialogue_Scripts.md#q184--the-road-home-race-specific-shared-epilogue) are approved. Both Q183 reports remain required; the conversation completes Q184 using the shared reward structure. No compulsory subsequent activity, disclosure of confidential finale evidence or new story outcomes. Exact coordinates, performance and runtime implementation remain separate.
