@@ -2,7 +2,7 @@
 
 Creator-confirmed Covenant Terrain & Zone Atlas (planning revision 4; supplied 2026-12-02): **K1 First Highlands (levels 1–6, 3.65 km²), K2 Wardstone Uplands (levels 6–12, 4.77 km²), K3 Drom Kar / Chronicle Basin (levels 12–20, 4.39 km²)**. Shared transition levels 6 and 12 are intentional. Existing boundaries, terrain and land areas are unchanged. Chapter titles are narrative labels, not zone names. The approved 24 main and 16 optional quests retain their order and objectives; individual quest level tuning is editorial, not executable content.
 
-**Status:** Proposed worldbuilding extension, not locked canon. Companion to [approved narrative](KORRATH_LEVEL_1_20_APPROVED_ARC.md) and [zone/NPC roster](KORRATH_LEVEL_1_20_ZONE_NPC_ROSTER.md). Preserve all established story beats and quest counts. All new names below are **working names**.
+**Status:** Proposed worldbuilding extension, not locked canon. Companion to [approved narrative](KORRATH_LEVEL_1_20_APPROVED_ARC.md) and [zone/NPC roster](KORRATH_LEVEL_1_20_ZONE_NPC_ROSTER.md). Preserve all established story beats and quest counts. Names below are working names unless expressly marked approved; Varokh's name and core arc are approved.
 
 ## Design pillars
 1. **A lived-in society:** Agriculture, herding, stonecraft, trade, family, festivals and disagreements exist independently of the religious conflict.
@@ -98,7 +98,7 @@ Creator-confirmed Covenant Terrain & Zone Atlas (planning revision 4; supplied 2
 | **Sela** (provisional) | Civilian reform voice; rejects armed coercion | Challenges both council secrecy and militants | Public square, refugee assistance | K3-01,08 |
 | **Korin and Vessa** (provisional) | Relatives divided over Unbound beliefs | Family disagreement, not combat opponents | Shared home and market | K3-S04 |
 | **Trial Keeper Ordan** (provisional) | Traditional endurance instructor | Respects competence more than status | Training terraces | K3-S02 |
-| **Unbound Path leader** (name TBD) | Sincere conviction hardening into dangerous absolutism | May be introduced through early dialogue or letters | Final ritual antagonist | K3-07 |
+| **Varokh** (approved 2026-12-11) | Former respected Keeper; sincere reform convictions hardened into coercion | Shares Sela's original questions but rejects her peaceful methods; ideological foil to Urodan; unknowingly exploited by an outside patron | Foreshadowed K1-05; followers and records K2; direct confrontation K3-07; final ritual antagonist | K3-07 |
 
 **Key relationship scene:** Dromak listens to a grieving guard and a peaceful Unbound parent at the same hearing. He refuses to equate dissent with violence, while insisting the militant attacks must stop.
 
