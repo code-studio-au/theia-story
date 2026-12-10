@@ -52,7 +52,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 ## Q067 — Elder
 
-**Offer / opening scene:** “The shutdown order refers to a diagram that isn't here. Someone has mistaken a partial instruction for a complete one.”
+**Offer / opening scene:** “The shutdown order refers to a diagram that isn't here. I have seen knowledgeable people place their confidence in an incomplete instruction because the missing part appeared unimportant. Find the diagram before anyone follows this order. A partial account of a dangerous machine is not a safe account of it.”
 
 **Player:** “Can we simply destroy the device?”
 
@@ -63,7 +63,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 ## Q068 — Sera
 
-**Offer / opening scene:** “Halden is preparing the charge now. He believes severance is safer. Without the missing diagram, he cannot know that.”
+**Offer / opening scene:** “Halden is preparing the charge now. His concern is understandable: severing the connection looks like the most direct way to end the disturbance. But the diagram we are missing may tell us what else that connection supports. Without it, he cannot know whether severance is safer.”
 
 **Player:** “I'll stop him.”
 
@@ -85,7 +85,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 ## Q070 — Elder
 
-**Offer / opening scene:** “Those who work near these installations deserve the full safety instructions, not a shortened version that makes the experts look clever.”
+**Offer / opening scene:** “Those who work near these installations deserve the full safety instructions. Tarek and Brynja have both insisted that a procedure be understandable to the people carrying it out. There is no virtue in shortening an explanation until only the experts can recognise what has been omitted.”
 
 **Player:** “Why insist on copies?”
 
@@ -96,7 +96,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 ## Q071 — Sera
 
-**Offer / opening scene:** “Before we attempt inversion, we make the test small. Isolated apparatus, independent instruments, and a cutoff anyone on the team can reach.”
+**Offer / opening scene:** “Before we attempt inversion, we make the test small. Brynja's experience with workshop trials is useful here: establish what the apparatus can bear before increasing the demand upon it. We need isolated equipment, independent instruments and a cutoff anyone on the team can reach.”
 
 **Player:** “What are we trying to prove?”
 
@@ -107,7 +107,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 ## Q072 — Elder
 
-**Offer / opening scene:** “Start the trial. Watch the readings, not the spectacle. End it at the agreed threshold even if it seems stable.”
+**Offer / opening scene:** “Start the trial. Sera has made sure the measurements are independent, so we need not rely on one instrument's reassuring answer. Watch the readings rather than the spectacle. End it at the agreed threshold even if everything appears stable.”
 
 **Player:** “The polarity changed.”
 
@@ -129,7 +129,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 ## Q074 — Sera
 
-**Offer / opening scene:** “One disturbance could be a fault. Six, in different regions, changing at the same moment? That suggests direction.”
+**Offer / opening scene:** “One disturbance could be a fault. Six in different regions, changing at the same moment, suggest something more deliberate. Tarek's records let us compare their behaviour instead of treating each report as an isolated curiosity. Establish whether the changes truly belong to one pattern.”
 
 **Player:** “Who's directing them?”
 
@@ -140,7 +140,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 ## Q075 — Nessa
 
-**Offer / opening scene:** “The Chainworks are guarded like a military depot, but the equipment inside isn't ordinary war machinery. Find the orders before we commit an assault.”
+**Offer / opening scene:** “The Chainworks are guarded like a military depot, but the equipment inside isn't ordinary war machinery. Halden and Sera will need more than my assessment of the defenses to prepare for it. Find the orders before we commit an assault; I want us to know what we are entering.”
 
 **Player:** “Should we attack now?”
 
@@ -151,7 +151,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 ## Q076 — Sera
 
-**Offer / opening scene:** “Oma'vira. The name appears in records far older than any living kingdom. And this schematic describes a Passage route into the Shroud.”
+**Offer / opening scene:** “Oma'vira. The name appears in records far older than any living kingdom. I had expected a local organiser, not a connection to something so old. This schematic describes a Passage route into the Shroud. We must distinguish what it proves about this installation from what it leaves unanswered.”
 
 **Player:** “Can we follow her through it?”
 
@@ -162,7 +162,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 ## Q077 — Oma'vira
 
-**Offer / opening scene:** “You mistake interruption for victory. I have spent longer preparing this work than your kingdoms have stood.”
+**Offer / opening scene:** “You mistake interruption for victory. I have spent longer preparing this work than your kingdoms have stood. Your engineers admire their precautions, your rulers defend their borders, and each believes the boundaries of their experience are the boundaries of possibility. You have scarcely begun to understand what you are opposing.”
 
 **Player:** “Why are you doing this?”
 
@@ -184,7 +184,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 ## Q079 — Sera
 
-**Offer / opening scene:** “The destination is clear. Oma'vira's Passage connected to the Shroud, and the gate was destroyed during the inversion.”
+**Offer / opening scene:** “The destination is clear. Oma'vira's Passage connected to the Shroud, and the gate was destroyed during the inversion. Tarek's records will preserve what we learned about its route, but knowing where it led does not give us a way to follow it. We must account for that loss before proceeding.”
 
 **Player:** “Then how did she get there?”
 
