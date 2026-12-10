@@ -8,7 +8,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 ## Q080 — Sera
 
-**Offer / opening:** “The gate records survived. I had hoped they wouldn't force this conversation before we understood the danger.”
+**Offer / opening:** “The gate records survived. I had hoped they wouldn't force this conversation before we understood the danger. You have trusted me with evidence that could have been misused, and I have not been equally open with you. There are reasons for that, but I won't pretend the reasons make it easier to hear.”
 
 **Player:** “You knew a route existed.”
 
@@ -16,7 +16,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “Then help me understand what you haven't told us.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q081 — Sera
 
@@ -28,11 +27,10 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “You have every reason to question my judgment. I will not pretend otherwise.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q082 — Archivist Mereth Vale (working identity)
 
-**Offer / opening:** “These crossings were rare, recorded and approved by custodians beyond the gate. They were never an open road.”
+**Offer / opening:** “These crossings were rare, recorded and approved by custodians beyond the gate. Each entry represents a decision made by people on both sides, not just a measurement taken by our order. Read the consent alongside the maintenance record. They were never an open road.”
 
 **Player:** “Were people traveling through all this time?”
 
@@ -40,11 +38,10 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “The logs explain the secrecy. They do not demand that you forgive it.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q083 — Tarek
 
-**Offer / opening:** “The gate still functions, but it cannot carry an expedition of hundreds. A small party, measured carefully, and a clear route back.”
+**Offer / opening:** “The gate still functions, but it cannot carry an expedition of hundreds. Think of the old crossings in the highlands: a bridge that stands is not necessarily a bridge that will bear a caravan. We need a small party, measured carefully, and a clear route back.”
 
 **Player:** “Can we increase its power?”
 
@@ -52,7 +49,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “The return sequence is verified. Permission is the next obstacle, not engineering.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q084 — Sera and Custodian Thal'oren (working identity; beyond gate)
 
@@ -64,7 +60,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “Custodian: Your crossing is permitted. It may be withdrawn if those terms are broken.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q085 — Tarek
 
@@ -76,11 +71,10 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “The crossing is complete. Report to the outpost custodian before you go farther.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q086 — Aru'ven
 
-**Offer / opening:** “You have crossed into a land your histories barely remember. We are Kel'vari. We did not vanish when the world believed we had.”
+**Offer / opening:** “You have crossed into a land your histories barely remember. We are Kel'vari. We did not vanish when the world believed we had. Look around you before asking what secrets we kept. People have made homes here, raised families and cared for places their ancestors knew. You are meeting a living people, not uncovering a relic.”
 
 **Player:** “I thought your people were lost.”
 
@@ -88,7 +82,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “This is Lantern Redoubt, a place of careful contact. You are a visitor, not a conqueror.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q087 — Aru'ven
 
@@ -100,7 +93,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “The workers are home. That is a better beginning than speeches about friendship.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q088 — Aru'ven
 
@@ -112,7 +104,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “Your boundaries are registered. You may remain under those conditions.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q089 — Tarek
 
@@ -124,11 +115,10 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “These marks are hers. Someone here may know what she sought.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q090 — Sel'ora
 
-**Offer / opening:** “This warning survived because generations of custodians protected it. The damage is recent enough to trouble me.”
+**Offer / opening:** “This warning survived because generations of custodians protected it. Imagine spending your life copying a record whose importance you might never see demonstrated. That was the work of many who came before us. The damage is recent enough to trouble me.”
 
 **Player:** “What does it say?”
 
@@ -136,7 +126,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “A reference to the Sixth remains. Whether it names a person or a role, we must verify.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q091 — Sel'ora
 
@@ -148,7 +137,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “Your request will be considered. Do not mistake that for permission to search every chamber.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q092 — Sel'ora
 
@@ -160,7 +148,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “You have earned supervised access. The oldest testimony remains protected.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q093 — Sel'ora
 
@@ -172,7 +159,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “The records are safe. Our custodians will remember the help.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q094 — Sel'ora
 
@@ -184,7 +170,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “The verifier's mark survived. Compare it before drawing any further inference.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q095 — Leth'ari
 
@@ -196,7 +181,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “The corrections match an ancient method. We need the original signature.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q096 — Leth'ari
 
@@ -208,11 +192,10 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “The comparison is authenticated. Whatever he tells you next, you need not rely on his word alone.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q097 — Father (identity revealed during scene)
 
-**Offer / opening:** “I hoped to remain useful without becoming the story myself. You have made that impossible.”
+**Offer / opening:** “I hoped to remain useful without becoming the story myself. You have made that impossible. I have watched Sera insist upon evidence even when it called her own judgment into question. I cannot ask less of myself now. You deserve an account that can be tested, not another appeal to trust.”
 
 **Player:** “You were the sixth scholar?”
 
@@ -220,7 +203,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “I will answer what I can. But understand that living through history does not mean understanding all of it.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q098 — Oth'varen
 
@@ -232,7 +214,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “The first project was redirected. That much the evidence can establish.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q099 — Sel'ora
 
@@ -244,7 +225,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “You have seen the six together. Do not mistake one argument for the whole history.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q100 — Sera
 
@@ -256,7 +236,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “The people are safe. The question of what to reveal remains.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q101 — Sel'ora
 
@@ -268,11 +247,10 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “You have recorded the contradictions. History is not always a single surviving voice.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q102 — Mara
 
-**Offer / opening:** “These accounts of the Shattered Delegation disagree in ways that matter. A date changed here, a route omitted there.”
+**Offer / opening:** “These accounts of the Shattered Delegation disagree in ways that matter. Edric's name appears in the records, but familiar names do not make our version more reliable. A date changed here, a route omitted there. Before we ask whose story to believe, we should establish what each witness could actually have known.”
 
 **Player:** “Could someone have altered both sides?”
 
@@ -280,7 +258,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “The discrepancies justify a proper investigation. They do not yet identify the culprit.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Q103 — Oth'varen
 
@@ -292,7 +269,6 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **Completion:** “Take the records to Mara. Seek corroboration, not vindication.”
 
-**In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
 ## Scene-specific direction
 
