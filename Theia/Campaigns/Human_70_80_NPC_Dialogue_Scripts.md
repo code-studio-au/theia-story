@@ -12,7 +12,6 @@
 
 **Completion / aftermath:** “The readings are preserved. We must understand what is arriving before we decide how to resist it.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q159 — Aru'ven
 
@@ -24,7 +23,6 @@
 
 **Completion / aftermath:** “The families are sheltered. The world can see us now, but it does not own us.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q160 — Mara
 
@@ -36,7 +34,6 @@
 
 **Completion / aftermath:** “The orders are authentic. The Architect is building toward a stable manifestation.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q161 — Sera and Oth'varen
 
@@ -48,11 +45,10 @@
 
 **Completion / aftermath:** “The result changes our question. We may not need to erase Nhal's essence to end Nhal as a unified will.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q162 — Oth'varen
 
-**Opening:** “Divine essence cannot be annihilated. That is true of the Seven, and it is true of Nhal. But essence and identity are not the same thing.”
+**Opening:** “Divine essence cannot be annihilated. That is true of the Seven, and it is true of Nhal. But essence and identity are not the same thing. Consider how much of a person is held together by memory, recognition and intention. The evidence suggests we must distinguish what persists from the will that gives it direction.”
 
 **Player:** “What happens to the fragments?”
 
@@ -60,7 +56,6 @@
 
 **Completion / aftermath:** “We have a hypothesis: inversion may break continuity. We have not yet proved it can affect Nhal as a whole.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q163 — Thes'var
 
@@ -72,7 +67,6 @@
 
 **Completion / aftermath:** “Sera, afterward: He has offered us a way to inspect his design. That doesn't mean he has offered us safety.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q164 — Brynja and Sera
 
@@ -84,7 +78,6 @@
 
 **Completion / aftermath:** “The tests support coordinated inversion. Whether it can shatter Nhal remains a risk we cannot fully eliminate.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q165 — Sera
 
@@ -96,7 +89,6 @@
 
 **Completion / aftermath:** “The council has agreed. We prepare the operation; we do not yet activate it.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q166 — Nessa
 
@@ -108,11 +100,10 @@
 
 **Completion / aftermath:** “The routes are mapped. We'll prepare before entering his design.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q167 — Brynja
 
-**Opening:** “These supports were never meant to carry a synchronized reversal at this scale. I can reinforce them, but I won't call a guess an engineering calculation.”
+**Opening:** “These supports were never meant to carry a synchronized reversal at this scale. When I compare the original drawings with what has been built, I can almost hear the old workshop arguments in Kar Durn about loads and tolerances. The Shaper is no excuse for neglecting a calculation. I can reinforce these supports, but I won't promise what the measurements cannot justify.”
 
 **Player:** “What do you need?”
 
@@ -120,11 +111,10 @@
 
 **Completion / aftermath:** “The supports are sound within our tested limits. The remaining risk belongs in the report.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q168 — Caelith
 
-**Opening:** “The land is already changing as the Shroud withdraws. Before we redirect more mana, we must understand what the living wards can tolerate.”
+**Opening:** “The land is already changing as the Shroud withdraws. The Guardian's teachings speak to the responsibility of protecting life, not to our right to bend it to our convenience. Before we redirect more mana, we must understand what the living wards can tolerate. A solution that leaves the land unable to sustain its people would be no solution at all.”
 
 **Player:** “Could the inversion harm them?”
 
@@ -132,7 +122,6 @@
 
 **Completion / aftermath:** “The mitigations are in place. Our agreement covers only what we've tested.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q169 — What the Shroud Concealed (replacement dialogue; WORKING wording, LOCKED story beats)
 
@@ -166,11 +155,10 @@
 
 **Completion / aftermath:** “The routes are confirmed. Every team knows its own way in and out.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q170 — Oth'varen
 
-**Opening:** “I have kept too much knowledge in one mind for too long. If this works, others must understand the system without needing me beside them.”
+**Opening:** “I have kept too much knowledge in one mind for too long. Sera has challenged my conclusions, Brynja has corrected my calculations, and Tarek has made me explain assumptions I scarcely noticed I was making. If this works, others must understand the system without needing me beside them.”
 
 **Player:** “Are you expecting not to return?”
 
@@ -178,11 +166,10 @@
 
 **Completion / aftermath:** “The teams have independent procedures. No one should be forced to trust a single scholar again.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q171 — Corven and Aru'ven
 
-**Opening:** “Corven: The Covenant can provide transport and protection. Aru'ven: And the Kel'vari will decide what is permitted on our land.”
+**Opening:** “Corven: The Covenant can provide transport and protection. It cannot grant itself a right that belongs to another people. Aru'ven: Then we understand each other. The Kel'vari will decide what is permitted on our land, and our custodians must be able to explain those terms to everyone whose home is affected.”
 
 **Player:** “What if time runs out?”
 
@@ -190,7 +177,6 @@
 
 **Completion / aftermath:** “The agreements are recorded separately. No one has surrendered sovereignty to the expedition.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q172 — Tarek
 
@@ -202,7 +188,6 @@
 
 **Completion / aftermath:** “The emergency route is mapped. The risk remains on the record.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q173 — Sera
 
@@ -214,7 +199,6 @@
 
 **Completion / aftermath:** “The trial held. The council can authorize the final operation when the teams are ready.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q174 — Nessa
 
@@ -226,7 +210,6 @@
 
 **Completion / aftermath:** “The final operation is authorized. We move when you're ready.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Narrative direction
 
