@@ -30,7 +30,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
-## Q082 — Guardian archivist
+## Q082 — Archivist Mereth Vale (working identity)
 
 **Offer / opening:** “These crossings were rare, recorded and approved by custodians beyond the gate. They were never an open road.”
 
@@ -54,7 +54,7 @@ Sera has knowingly concealed a restricted Guardian gate, but she is not a secret
 
 **In progress:** “Finish the agreed work and bring back what you can verify. Our permission and safety limits still apply.”
 
-## Q084 — Sera and custodian beyond the gate
+## Q084 — Sera and Custodian Thal'oren (working identity; beyond gate)
 
 **Offer / opening:** “Sera: We have asked for an audience, not demanded passage. Custodian: You have exposed a route our people kept hidden for generations.”
 
