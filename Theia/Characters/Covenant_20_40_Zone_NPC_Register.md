@@ -7,17 +7,17 @@
 | Homeland capitals and Tidehold | Q035–036 | Torven (Dwarven), Talan (Aelari), Dromak (Korrath), existing Human summons bearer; Corven and his office |
 | Tidehold provision depot | Q037 | Ysra |
 | Tidehold / Northwatch Landing | Q038–040 | Nessa, Darian, garrison quartermaster |
-| Hostile Dominion military store | Q041 | Mara's expedition clerk; Nemi's records |
+| Hostile Dominion military store | Q041 | Ellis Fenner (friendly staging); Nemi's records |
 | Northwatch signal house | Q042–045 | Sera, Brynja (instructions), concealed adviser; Halvek (antagonist) |
 | Northwatch / Tidehold | Q046–047 | Nessa, Garrick, Mara |
 | Human Heartlands | Q048 | Anwen, Oren (Human only) |
-| Kar Durn | DW-H, Q049–053 | Mara, Garrick, Brynja Flintwake, Rurik Anvilmark, hold trade officer, High Thane Bromund |
+| Kar Durn | DW-H, Q049–053 | Mara, Garrick, Brynja Flintwake, Rurik Anvilmark, Brokka Stoneledger, High Thane Bromund |
 | Sylvaren | AE-H, Q054–058 | Mara, Caelith, ward tenders, Veylan, Queen Seralyth |
 | Valecrown | VC01–06, VC-S01–04 | Mara (VC01,05,S03), Lysa (VC02,S01), Garrick (VC03,04,S02,S04), Aldren (VC06); unnamed courier, overseer and patrol survivors are working roles |
-| Tidehold / second Dominion coast | Q059–062 | Nessa, Sera, Mara's field agent, Mara; Ilyss through recovered records, not friendly access |
+| Tidehold / second Dominion coast | Q059–062 | Nessa, Sera, Julian Rook, Mara; Ilyss through recovered records, not friendly access |
 | Drom Kar / Chronicle Basin | KO-H, Q063–066 | Mara, Urodan, Tarek Oss, First Elder Dromak, Sera |
 | Freight works / mainland Chainworks | Q067–079 | Father (concealed identity), Sera, Halden, Brynja, Nessa; Oma'vira (antagonist) |
-| Drom Kar / hidden gate | Q080–085 | Sera, Guardian archivist, Tarek, consenting custodian beyond gate |
+| Drom Kar / hidden gate | Q080–085 | Sera, Mereth Vale, Tarek, Thal'oren (consenting custodian beyond gate) |
 | Lantern Redoubt / Shroud | Q086–091 | Aru'ven, Tarek, Sel'ora |
 
 Q053 receiving contact: Caelith for Human/Korrath; Mara for Aelari. Dwarf uses DW-H instead. Dwarf and Aelari undertake Q063–065 after their other foreign inquiries; Korrath use KO-H then return for Q066. All races share Q066–091. The existing Human dialogue and canonical campaign govern exact shared contacts; the area groupings above do not create new quest endpoints.
@@ -28,7 +28,7 @@ Q053 receiving contact: Caelith for Human/Korrath; Mara for Aelari. Dwarf uses D
 
 ## Homeland registers
 
-[Human](Human_1_20_Zone_NPC_Register.md) · [Dwarven](Dwarven_1_20_Zone_NPC_Register.md) · [Aelari](Aelari_1_20_Zone_NPC_Register.md) · [Korrath](Korrath_1_20_Zone_NPC_Register.md). Existing named characters retain their established spelling and roles. No new named NPCs assigned.
+[Human](Human_1_20_Zone_NPC_Register.md) · [Dwarven](Dwarven_1_20_Zone_NPC_Register.md) · [Aelari](Aelari_1_20_Zone_NPC_Register.md) · [Korrath](Korrath_1_20_Zone_NPC_Register.md). Existing named characters retain their established spelling and roles. See the working identity pass below for subsequent assignments.
 
 ## Shared contact identity pass — 11 December 2026 (working)
 
