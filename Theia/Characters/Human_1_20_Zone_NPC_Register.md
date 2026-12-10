@@ -13,7 +13,7 @@ H1 Millhaven (1–5), H2 Stoneford (5–10; includes Greyfall Quarry and Millhav
 | Q002 The Road Patrol | Main | Darian | Darian | Manifest contact; exact endpoint review remains open. |
 | Q003 What the Healing House Needs | Main | Anwen | Anwen | Manifest contact; exact endpoint review remains open. |
 | Q004 The Missing Wheels | Main | Brenna | Brenna | Manifest contact; exact endpoint review remains open. |
-| Q005 The Fence at Dawn | Optional | Elara | Elara | Dialogue uses farm steward for offer/completion; Elara report. Reconcile before runtime. |
+| Q005 The Fence at Dawn | Optional | Steward Martin Hale | Steward Martin Hale | Elara receives report; working endpoint reconciliation. |
 | Q006 Seed Before Winter | Optional | Tomas | Tomas | Manifest contact; exact endpoint review remains open. |
 | Q007 A Cart That Can Move | Optional | Heddan | Heddan | Manifest contact; exact endpoint review remains open. |
 | Q008 The Healer's Ledger | Optional | Anwen | Anwen | Manifest contact; exact endpoint review remains open. |
@@ -23,12 +23,12 @@ H1 Millhaven (1–5), H2 Stoneford (5–10; includes Greyfall Quarry and Millhav
 | Quest | Type | Offer / primary contact | Turn-in | Supporting / notes |
 |---|---|---|---|---|
 | Q009 An Unusual Buyer | Main | Elara | Elara | Manifest contact; exact endpoint review remains open. |
-| Q010 A Seal Without a Name | Main | Elara / Heddan | Elara / Heddan | Dialogue uses Heddan; manifest lists Elara / Heddan. |
+| Q010 A Seal Without a Name | Main | Heddan | Heddan | Elara contextual contact; manifest reconciliation pending. |
 | Q011 At the River Crossing | Main | Brenna | Brenna | Manifest contact; exact endpoint review remains open. |
-| Q012 Three Books | Main | Mara's local correspondent | Mara's local correspondent | Manifest contact; exact endpoint review remains open. |
-| Q013 The Office After Edric | Main | Elara | Elara | Dialogue starts with correspondent, completes with Elara after authorized Perrin interview. |
+| Q012 Three Books | Main | Clerk Rowan Beck | Clerk Rowan Beck | Manifest contact; exact endpoint review remains open. |
+| Q013 The Office After Edric | Main | Clerk Rowan Beck | Elara | Authorized Perrin interview; referral is not completion. |
 | Q014 The Quarry Bell | Optional | Joss | Joss | Manifest contact; exact endpoint review remains open. |
-| Q015 One Bridge, Two Claims | Optional | Stoneford reeve | Stoneford reeve | Manifest contact; exact endpoint review remains open. |
+| Q015 One Bridge, Two Claims | Optional | Reeve Agnes Holt | Reeve Agnes Holt | Manifest contact; exact endpoint review remains open. |
 | Q016 The Warehouse Night Watch | Optional | Brenna | Brenna | Manifest contact; exact endpoint review remains open. |
 | Q017 The Long Way Home | Optional | Elara | Elara | Manifest contact; exact endpoint review remains open. |
 
@@ -42,7 +42,7 @@ H1 Millhaven (1–5), H2 Stoneford (5–10; includes Greyfall Quarry and Millhav
 | Q021 A Convenient Suspect | Main | Garrick | Garrick | Manifest contact; exact endpoint review remains open. |
 | Q022 Before the Request | Main | Mara | Mara | Manifest contact; exact endpoint review remains open. |
 | Q023 The Clerk's Queue | Optional | Lysa | Lysa | Manifest contact; exact endpoint review remains open. |
-| Q024 Bread and Barracks | Optional | City quartermaster | City quartermaster | Manifest contact; exact endpoint review remains open. |
+| Q024 Bread and Barracks | Optional | Quartermaster Edwin Shaw | Quartermaster Edwin Shaw | Manifest contact; exact endpoint review remains open. |
 | Q025 A Witness's Own Words | Optional | Mara | Mara | Manifest contact; exact endpoint review remains open. |
 | Q026 The Walls Outside Court | Optional | Garrick | Garrick | Manifest contact; exact endpoint review remains open. |
 
@@ -61,21 +61,22 @@ H1 Millhaven (1–5), H2 Stoneford (5–10; includes Greyfall Quarry and Millhav
 
 ## Contact-to-quest index (manifest aliases)
 
-- **Elara:** Q001, Q005, Q009, Q013, Q017, Q031, Q032
+- **Elara:** Q001, Q009, Q013, Q017, Q031, Q032
 - **Darian:** Q002, Q033
 - **Anwen:** Q003, Q008
 - **Brenna:** Q004, Q011, Q016, Q034
 - **Tomas:** Q006
 - **Heddan:** Q007
-- **Elara / Heddan:** Q010
-- **Mara's local correspondent:** Q012
+- **Heddan (Q010):** Q010
+- **Steward Martin Hale:** Q005
+- **Clerk Rowan Beck:** Q012, Q013
 - **Joss:** Q014
-- **Stoneford reeve:** Q015
+- **Reeve Agnes Holt:** Q015
 - **Mara:** Q018, Q022, Q025, Q027, Q029, Q030
 - **Lysa:** Q019, Q023
 - **Aldren / Cassian:** Q020
 - **Garrick:** Q021, Q026
-- **City quartermaster:** Q024
+- **Quartermaster Edwin Shaw:** Q024
 - **Aldren:** Q028, Q031
 
-**Scene cast:** Iven Rusk (Q009), Perrin (Q012–013), Edric (deceased; historical subject), Cassian (Q020, Q028–031; captured alive), Sorn (Q030). See individual character cards and dialogue for other scene/service contacts. No new personal names assigned.
+**Scene cast:** Iven Rusk (Q009), Perrin (Q012–013), Edric (deceased; historical subject), Cassian (Q020, Q028–031; captured alive), Sorn (Q030). See individual character cards and dialogue for other scene/service contacts. Working names assigned to four contacts; pending final canon review.
