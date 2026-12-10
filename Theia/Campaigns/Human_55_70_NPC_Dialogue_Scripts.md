@@ -8,7 +8,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q129 — Nessa
 
-**Offer / opening:** “These orders carry Khor'vun's seal. We finally have a name for the Warden directing the relays.”
+**Offer / opening:** “These orders carry Khor'vun's seal. We finally have a name for the Warden directing the relays. Until now, we've been fighting the machinery and the people guarding it without knowing who coordinated their work. Keep the orders intact; Sera and Tarek need to establish which installations answer to him.”
 
 **Player:** “Does that mean we know his plan?”
 
@@ -19,7 +19,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q130 — Tarek
 
-**Offer / opening:** “Three relays, three separate installations, and one pulse moving through all of them.”
+**Offer / opening:** “Three relays, three separate installations, and one pulse moving through all of them. When we investigated the wardstones of Drom Kar, we learned how misleading a single damaged component could be. Here the relationship between the sites matters more than any one reading. Compare all three before we decide how to interrupt the network.”
 
 **Player:** “Could we shut them down one by one?”
 
@@ -41,7 +41,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q132 — Sera
 
-**Offer / opening:** “We've found a relay whose loss might interrupt the network without tearing the surrounding field apart.”
+**Offer / opening:** “We've found a relay whose loss might interrupt the network without tearing the surrounding field apart. Brynja's earlier work gives us a way to assess the physical risks, but the effect on neighbouring stations is still uncertain. Establish the limits before we commit to an interruption.”
 
 **Player:** “Then we attack it?”
 
@@ -52,7 +52,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q133 — Nessa
 
-**Offer / opening:** “The Forge is guarded, but the controls are within reach. Fight your way through; don't destroy the relay until Sera has what she needs.”
+**Offer / opening:** “The Forge is guarded, but the controls are within reach. The researchers have spent too long preparing this operation for us to undo it with an indiscriminate assault. Fight your way through the defenders, and leave the relay intact until Sera has the information she needs.”
 
 **Player:** “What if the defenders overwhelm us?”
 
@@ -63,7 +63,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q134 — Sera
 
-**Offer / opening:** “The branch is isolated. Disengage it now, then watch the other readings.”
+**Offer / opening:** “The branch is isolated. Tarek has the independent readings and the team is ready to observe the other stations. Disengage the branch now. What happens elsewhere will tell us whether we have interrupted the network or simply forced it to redistribute the load.”
 
 **Player:** “The signal has stopped.”
 
@@ -74,7 +74,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q135 — Sera
 
-**Offer / opening:** “The remaining Anchors are still converging. Khor'vun designed the network to survive local losses.”
+**Offer / opening:** “The remaining Anchors are still converging. Khor'vun designed the network to survive local losses. We have learned something important, even if it isn't the result we hoped for: destroying one part cannot be our entire plan. Compare the new readings with those we recorded before the interruption.”
 
 **Player:** “Was the assault pointless?”
 
@@ -85,7 +85,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q136 — Mara
 
-**Offer / opening:** “The Warden's archive refers to a First Voice. The wording predates our kingdoms.”
+**Offer / opening:** “The Warden's archive refers to a First Voice. The wording predates our kingdoms, which makes it unlikely to be an ordinary military title. Sel'ora may recognise the language from the records her people have preserved. Establish what the archive actually says before we decide who that title belongs to.”
 
 **Player:** “Could it be a title?”
 
@@ -107,7 +107,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q138 — Oth'varen
 
-**Offer / opening:** “We were trying to understand a disturbance that did not fit our instruments. Vaer'uun heard an answer where I saw a warning.”
+**Offer / opening:** “We were trying to understand a disturbance that did not fit our instruments. Vaer'uun was a colleague whose conclusions I once valued, even when I disagreed with him. He began to hear an answer where I saw a warning. It was not a difference we could settle by taking more measurements alone.”
 
 **Player:** “Did you know what was reaching you?”
 
@@ -118,7 +118,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q139 — Sel'ora
 
-**Offer / opening:** “Someone removed these pages with care. The gaps concern the origin of the disturbance and the response of the gods.”
+**Offer / opening:** “Someone removed these pages with care. The gaps concern the origin of the disturbance and the response of the gods. I cannot tell you whether the missing passages support Vaer'uun's account or contradict it. Recover what remains; the absence itself tells us only that the record is incomplete.”
 
 **Player:** “Was it Oth'varen?”
 
@@ -129,7 +129,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q140 — Vaer'uun
 
-**Offer / opening:** “You have walked beside the last scholar who refused us. Has he told you why the gods were bound? Or only why you should trust him?”
+**Offer / opening:** “You have walked beside the last scholar who refused us. Has he told you why the gods were bound? Or only why you should trust him? Your peoples have built traditions around inherited accounts of that age. Consider how much of what you defend rests upon the explanations others chose to preserve.”
 
 **Player:** “Why should I trust you instead?”
 
@@ -140,7 +140,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q141 — Sera
 
-**Offer / opening:** “The site contains genuine records, just as Vaer'uun promised. It also contains machinery that reacts to our investigation.”
+**Offer / opening:** “The site contains genuine records, just as Vaer'uun promised. That makes his invitation more dangerous, not less. We need to distinguish the information he wanted us to find from the machinery responding to our presence. Oth'varen can help interpret the records, but no interpretation makes the apparatus safe.”
 
 **Player:** “He wanted us here.”
 
@@ -162,7 +162,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q143 — Sel'ora
 
-**Offer / opening:** “The name appears in several independently preserved sources: Nhal. The spelling differs; the referent does not.”
+**Offer / opening:** “The name appears in several independently preserved sources: Nhal. The spelling differs; the referent does not. We must now compare the contexts in which those accounts use it. Establishing a name is not the same as establishing everything that was done in its name.”
 
 **Player:** “What was Nhal?”
 
@@ -173,7 +173,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q144 — Sera
 
-**Offer / opening:** “Vaer'uun used the access we gained to feed his apparatus. His invitation was designed to make us open a path for him.”
+**Offer / opening:** “Vaer'uun used the access we gained to feed his apparatus. The records were genuine, but his reason for showing them to us was not what he claimed. We have opened a path he intended to exploit. We must interrupt that process without discarding the knowledge we have recovered.”
 
 **Player:** “Then his evidence was false?”
 
@@ -184,7 +184,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q145 — Vaer'uun
 
-**Offer / opening:** “You have seen what Keeper concealed. You still cling to the judgment of gods who deceived their own.”
+**Offer / opening:** “You have seen what Keeper concealed. You still cling to the judgment of gods who deceived their own. Is loyalty so precious to you that even evidence cannot disturb it? I once stood beside scholars who believed inquiry could change the world. Now their last survivor would have you fear the consequences of learning what we discovered.”
 
 **Player:** “You serve Nhal knowingly.”
 
@@ -195,7 +195,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q146 — Oth'varen
 
-**Offer / opening:** “Keeper knew more about the Binding than the others. I suspected that for a long time. Suspicion is not the whole account.”
+**Offer / opening:** “Keeper knew more about the Binding than the others. I suspected that for a long time, and there were things I was afraid to ask. But suspicion is not the whole account. Sel'ora's surviving records give us grounds to investigate what was concealed without accepting Vaer'uun's interpretation as our own.”
 
 **Player:** “Why didn't you tell us sooner?”
 
@@ -206,7 +206,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q147 — Sera
 
-**Offer / opening:** “We've killed the First Voice, but his evidence exposed a history we cannot leave unresolved. Oth'varen must tell us what he knows.”
+**Offer / opening:** “We've killed the First Voice, but his evidence has exposed a history we cannot leave unresolved. His death does not make his claims false, any more than a genuine record makes his actions justifiable. Oth'varen must help us understand what he knows, and where his knowledge ends.”
 
 **Player:** “Will he?”
 
@@ -228,7 +228,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q149 — Sel'ora
 
-**Offer / opening:** “Keeper's account was removed from the public sequence. The surviving fragments indicate he knew what the others did not.”
+**Offer / opening:** “Keeper's account was removed from the public sequence. The surviving fragments indicate he knew something the others did not. Read them beside the independent accounts of the Divine War. We need to distinguish what was concealed from what later generations merely assumed had been concealed.”
 
 **Player:** “Did he intend to deceive them?”
 
@@ -239,7 +239,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q150 — Guardian's recorded testimony
 
-**Offer / opening:** “I consented to what I believed we were doing. Only afterward did I learn what Keeper had concealed.”
+**Offer / opening:** “I consented to what I believed we were doing. Only afterward did I learn what Keeper had concealed. I have had time to consider the difference between protecting others and deciding what they may know. The consent I gave then was not informed by the whole truth.”
 
 **Player:** “Were you part of the deception?”
 
@@ -250,7 +250,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q151 — Oth'varen
 
-**Offer / opening:** “The Seven bound the Veil. The Shroud is how that Binding is seen in our world. Keeper deceived the others about its cost.”
+**Offer / opening:** “The Binding is the prison established by the Seven. The Shroud is the manifestation of that prison in our world, not a separate prison. Keeper concealed its true cost from the others. The records we have examined finally allow us to distinguish their shared purpose from the deception that accompanied it.”
 
 **Player:** “And the Anchors?”
 
@@ -261,7 +261,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q152 — Sera
 
-**Offer / opening:** “Inversion has reversed a bounded disturbance. That may give us a way to interfere with Khor'vun's convergence.”
+**Offer / opening:** “Inversion has reversed a bounded disturbance. We cannot assume that repeating the same procedure at a greater scale will have the same result. Brynja's work and the independent measurements give us a basis for examining whether we can interfere with Khor'vun's convergence without making the situation worse.”
 
 **Player:** “Could it defeat Nhal?”
 
@@ -272,7 +272,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q153 — Tarek
 
-**Offer / opening:** “The signals are reaching their final sequence. Each site is reinforcing the tear the others have widened.”
+**Offer / opening:** “The signals are reaching their final sequence. Each site is reinforcing the tear the others have widened. The isolated trials taught us how to measure a reversal, but this operation requires us to understand the whole pattern. Compare the timing of the remaining stations before the assault begins.”
 
 **Player:** “Can we still interrupt it?”
 
@@ -283,7 +283,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q154 — Nessa
 
-**Offer / opening:** “The assault team has its route. The researchers have their instruments. We have evacuation plans if the worst happens.”
+**Offer / opening:** “The assault team has its route. The researchers have their instruments, and the evacuation arrangements are prepared. We've learned from Northwatch and the Chainworks what an operation costs when its supporting teams are overlooked. Everyone needs to know their responsibility before we move.”
 
 **Player:** “Do you think we'll stop it?”
 
@@ -294,7 +294,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q155 — Nessa
 
-**Offer / opening:** “The outer defenses are falling. Keep moving toward the chamber.”
+**Offer / opening:** “The outer defenses are falling. Keep moving toward the chamber, but don't let the pace of the assault separate us from the people we need inside. Sera's team cannot do its work if we secure the entrance and leave the approach unsafe.”
 
 **Player:** “We've reached the controls.”
 
@@ -305,7 +305,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 ## Q156 — Khor'vun
 
-**Offer / opening:** “You came to stop a process that has already finished choosing its course.”
+**Offer / opening:** “You came to stop a process that has already finished choosing its course. You have broken relays and interrupted branches, and still the network has endured. Your commanders mistake the loss of an installation for the defeat of an intention. Look upon what remains of your certainty.”
 
 **Player:** “I'll stop you.”
 
