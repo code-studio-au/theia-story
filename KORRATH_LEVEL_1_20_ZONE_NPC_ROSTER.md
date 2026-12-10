@@ -62,7 +62,7 @@ Creator-confirmed Covenant Terrain & Zone Atlas (planning revision 4; supplied 2
   - **Tarek Oss** — research witness and archive interpretation; supports K3-02 and K3-05.
   - **Highland Commander [TBD]** — Stonewatch defence and sanctuary expedition; K3-04 and K3-07 giver, K3-04 and K3-06 turn-in.
   - **Council members [TBD]** — debate the evidence and safeguards; political roles and names TBD.
-  - **Unbound Path leader [TBD]** — ideological antagonist and K3-07 final confrontation; ideally foreshadowed earlier.
+  - **Varokh (approved 2026-12-11)** — former respected Keeper and militant ideological antagonist; foreshadowed K1-05 and K2 records, first direct confrontation K3-07. Peaceful Sela is distinct.
   - **Unbound civilian representative [TBD]** — non-hostile reform perspective in K3-01.
   - **Divided household [TBD]** — K3-S04 family story; neither side automatically villainous.
   - **Evacuation organiser [TBD]** — K3-S01 civilian rescues.
