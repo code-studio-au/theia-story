@@ -7,6 +7,18 @@ Status: **Approved narrative and quest-catalogue baseline (2026-12-01)**. This l
 ## Premise
 A young Korrath protects their highland community as the Unbound Path, a sincere religious reform movement, challenges ancestral restrictions. Some militants sabotage protective stones. An expedition discovers that the movement possesses authentic but selectively altered accounts of an ancestral divine-amplification catastrophe associated with the Korrath–Vorrath schism. In Drom Kar the player prevents a reconstructed ritual from repeating that disaster. The council retains necessary safeguards while committing to teach the knowledge behind them. An unidentified outside manipulator remains a later-story thread; the Conclave is not identified in-game during this arc.
 
+## Varokh — approved antagonist arc (11 December 2026)
+
+Varokh is the former respected Keeper who leads the militant wing of the Unbound Path and confronts the player in K3-07. He once sincerely protected his people and traditions, but frustration with withheld ancestral knowledge hardened into the conviction that the Keepers would never relinquish control willingly. Sela shares his original demand for transparency but rejects coercion. Urodan learns to question inherited secrecy while Varokh becomes unwilling to question his own interpretation.
+
+- K1-05: Sela introduces Varokh by name and recalls their shared questions; early ward damage remains evidence under investigation, not proof of his personal involvement.
+- K2-05–08: his followers' seal-breaking, genuine but selectively altered accounts and the rescued scholars establish his ideology and its consequences. The player learns of his influence without meeting him directly.
+- K3-01–06: the civic conflict, intercepted correspondence and founders' warning expose the consequences of his choices. Neither Varokh nor the player learns the outside patron's identity.
+- K3-07: first direct confrontation with Varokh in the existing ritual encounter. The player stops the rite; the exact fate of Varokh beyond defeat is not newly established here.
+- K3-08: Urodan and Dromak answer the legitimate demand for knowledge by retaining necessary safeguards and explaining them publicly. Peaceful reformers remain distinct from militants.
+
+Author-only: the Conclave exploits Varokh through selectively altered historical information; Varokh does not know its identity. No early Conclave reveal, new quests, altered objectives or compulsory dungeon matchmaking.
+
 ## Structure
 40 drafted quests: 24 main and 16 optional. Religious quests are important but a minority; most gameplay is combat, rescue, exploration, defence and expeditions. Ordinary Unbound Path believers are not automatically enemies.
 
@@ -44,7 +56,7 @@ Main:
 4. The Siege of Stonewatch — defend strategic fortification.
 5. The Founders' Warning — recover archive account explaining safeguards.
 6. The Road to Unbinding — break through militant territory to sanctuary.
-7. The Rite Reborn — final sanctuary encounter: confront leader, disable conduits, stabilise resonance.
+7. The Rite Reborn — final sanctuary encounter: confront Varokh, disable conduits, stabilise resonance.
 8. The Weight of the Ancestors — return records; council resolves to preserve protections and explain them openly.
 
 Optional: The Families Left Behind; The Elder's Trial; Supplies for the Watch; The Divided Household; Sentinel of the Heights.
@@ -58,7 +70,7 @@ Optional: The Families Left Behind; The Elder's Trial; Supplies for the Watch; T
 - Urodan learns preservation requires explanation; Tarek provides investigative counterweight; Dromak balances safety and reform.
 - The level-20 storyline resolves locally. The wider mystery remains for later campaigns.
 - Main story completion must not require group dungeon matchmaking; group dungeon remains rewarding.
-- Stonewatch, First Sanctuary, ritual titles and unnamed NPCs are provisional.
+- Stonewatch, First Sanctuary, ritual titles and other unnamed NPCs are provisional; Varokh and his core character arc are approved.
 - 40 is a first-pass catalogue, not a permanent production cap.
 
 ## Implementation boundary
