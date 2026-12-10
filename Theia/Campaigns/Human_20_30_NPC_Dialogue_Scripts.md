@@ -14,7 +14,7 @@
 
 **Local representative:** “The summons doesn't say. It bears Corven's authority. You can ask his office when you arrive.”
 
-**Completion, Tidehold registration:** “Your summons has been received. The High Ruler's office will direct you to the briefing.”
+**Registrar Amabel Cross, completion (working identity):** “Your summons has been received. The High Ruler's office will direct you to the briefing.”
 
 ## Q036 — Four Peoples, One Harbour (creator-locked shared briefing)
 
@@ -78,11 +78,11 @@
 
 ## Q041
 
-**Expedition clerk, offer:** “The depot reports losses before the attack that supposedly caused them. We need a copy from inside, not another rumor.”
+**Clerk Ellis Fenner, offer:** “The depot reports losses before the attack that supposedly caused them. We need a copy from inside, not another rumor.”
 
 **Player:** “You want me to enter their depot?”
 
-**Expedition clerk, response:** “Quietly, if possible. Their guards will treat you as an enemy. No one there is expecting a friendly visitor.”
+**Clerk Ellis Fenner, response:** “Quietly, if possible. Their guards will treat you as an enemy. No one there is expecting a friendly visitor.”
 
 **Completion:** “The dates are real. Someone took the cargo before either army could blame the other.”
 
@@ -210,11 +210,11 @@
 
 ## Q052
 
-**Hold trade officer, offer:** “Grain went missing between two legitimate orders. Brynja says you can read a ledger without blaming the nearest porter.”
+**Trade Officer Brokka Stoneledger, offer:** “Grain went missing between two legitimate orders. Brynja says you can read a ledger without blaming the nearest porter.”
 
 **Player:** “I'll compare the dockets.”
 
-**Hold trade officer, response:** “Good. Trade disputes don't improve when everyone reaches for a sword.”
+**Trade Officer Brokka Stoneledger, response:** “Good. Trade disputes don't improve when everyone reaches for a sword.”
 
 **Completion:** “The deliveries are reconciled. The hold can release the engineering report.”
 
@@ -328,11 +328,11 @@
 
 ## Q061
 
-**Field agent, offer:** “The courier is destroying the cached instructions. Intercept them before the archive burns. We have already lodged a duplicate; recover what additional evidence you can.”
+**Agent Julian Rook, offer:** “The courier is destroying the cached instructions. Intercept them before the archive burns. We have already lodged a duplicate; recover what additional evidence you can.”
 
 **Player:** “Do we need the courier alive?”
 
-**Field agent, response:** “If it can be done safely, yes. But the record is essential; don't let it burn.”
+**Agent Julian Rook, response:** “If it can be done safely, yes. But the record is essential; don't let it burn.”
 
 **Completion:** “The fragment is enough to establish the route. The rest must be corroborated.”
 
