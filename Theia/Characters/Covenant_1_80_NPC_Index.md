@@ -163,3 +163,6 @@ These proposed bindings supplement the source registers; they do not change ques
 | Q024 | Quartermaster Edwin Shaw | Valecrown city quartermaster, proposed offer/turn-in. |
 
 Dwarven primary homeland contacts are already named; retain them unchanged. Remaining work: validate new names against the full cast, resolve shared-campaign role labels and unnamed supporting/rescue actors, reconcile dialogue and manifest endpoints (notably Human Q005/Q010/Q013), then propagate approved names into source registers and scripts. Do not treat this supplement as completed runtime authoring.
+
+### Homeland endpoint reconciliation (11 December 2026)
+The working assignments above are now propagated into the Human, Aelari and Korrath zone registers and dialogue scripts. Those registers supersede the older reverse-lookup role labels above for affected quests. All 16 Korrath optional quests now have explicit proposed offer and completion contacts. Human Q005 local completion is Martin Hale with Elara report; Q010 Heddan offers and completes; Q013 Rowan Beck offers and Elara completes after the authorised interview. Aelari distinct herbalist/novice endpoints retained. New minor names remain working pending full cast collision review and final creator ratification; no runtime manifest changes. Shared and supporting cast still open.
