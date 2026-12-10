@@ -161,7 +161,7 @@ After completion, stop cleanup cycles and maintain the established sources rathe
 - [x] Q169 is correctly titled `What the Shroud Concealed`, has a post-Q156 journal investigation and Oth'varen conversation, and its authoring metadata explicitly records the Q181 death-event availability cutoff. The derived dependency reference records expiry for accepted quests that have not completed the conversation; exact runtime handling remains pending.
 - [x] Q181's authoring objectives preserve Oth'varen's physical death **after** verifying alignment and **before** final inversion. Nhal's unified will and memory are shattered; divine essence is not annihilated.
 - [x] Q183 has both the Sel'ora/Aru'ven Kel'vari response and separate Mara/Corven Covenant report in canonical and structured authoring content.
-- [ ] Q169 post-conversation but pre-custody completion remains an explicitly open edge case; do not silently decide it.
+- [x] Q169 post-conversation but pre-custody completion resolved 11 December: preserve recorded conversation and finish remaining custody with existing authorised custodians; runtime enforcement pending.
 - [ ] The runtime still needs to implement Q169 expiration, Q159/Q168 regional permissions and Q183 dual-report evidence. JSON authoring notes are not proof of engine support.
 
 ### Optional journal and homecoming dialogue pass — 12 November 2026
