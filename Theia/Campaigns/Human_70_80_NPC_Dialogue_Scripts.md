@@ -141,7 +141,11 @@
 
 **Completion:** “The record is authenticated, the original is in proper custody, and Oth'varen's bounded recollection has been recorded. We have recovered history, not a verdict.”
 
-**Availability (LOCKED):** This optional quest opens after Q156 with normal regional access and restricted-site permission as needed; it does not require Q157 or Q181. Once Q181 records Oth'varen's death, new acceptance is unavailable. Accepted quests lacking the Oth'varen conversation expire with a clear explanation, while completed quests remain completed. Handling of a player who has spoken to him but not finished custody is still OPEN; do not invent an automatic outcome.
+**Availability (LOCKED):** This optional quest opens after Q156 with normal regional access and restricted-site permission as needed; it does not require Q157 or Q181. Once Q181 records Oth'varen's death, new acceptance is unavailable. Accepted quests lacking the Oth'varen conversation expire with a clear explanation, while completed quests remain completed. If his authenticated conversation was completed before death, the remaining custody and record-preservation objectives remain available with existing authorised custodians. No further audience or replacement interpretation is permitted. Completion requires actual custody and recorded evidence; never grant it automatically.
+
+**After death, conversation recorded but custody outstanding (journal):** “Oth'varen's recollection is preserved. Entrust the original journal to its authorised custodians and complete the record.”
+
+**After death, conversation unfinished (expiry journal):** “Oth'varen died before he could complete his account of the journal. This inquiry can no longer be completed; the evidence you recovered remains recorded.”
 
 ## Q169 — Tarek
 
