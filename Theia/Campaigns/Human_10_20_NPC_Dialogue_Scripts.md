@@ -19,7 +19,7 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 ## Q019 — Dates in the Register
 
-**Lysa, offer / scene:** “These registers survived a change of office and three different clerks. If you want the dates, copy the entries as written. Don't tidy them to fit a theory.”
+**Lysa, offer / scene:** “These registers survived a change of office and three different clerks. The dates were recorded by people with different habits, and I can usually recognise their work. Mara needs the entries as written, not as we wish they had been written. Copy them accurately; even an inconvenient date deserves its place.”
 
 **Player:** “Why were the offices reorganized?”
 
@@ -41,7 +41,7 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 ## Q021 — A Convenient Suspect
 
-**Garrick, offer / scene:** “Cassian thinks my opposition to the talks makes me a suspect. I opposed them in council. I did not murder Edric.”
+**Garrick, offer / scene:** “Cassian thinks my opposition to the talks makes me a suspect. I opposed them in council because I doubted the security of the delegation. Edric disagreed with me, openly and often. That did not make him my enemy. Examine the logs for yourself; I will answer for my position, but I will not confess to a murder I did not commit.”
 
 **Player:** “Can your records prove that?”
 
@@ -52,7 +52,7 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 ## Q022 — Before the Request
 
-**Mara, offer / scene:** “The request was approved before the office says it received it. Someone has the order of events wrong—or wants us to.”
+**Mara, offer / scene:** “The request was approved before the office says it received it. Lysa has authenticated the dates, so we can no longer dismiss the discrepancy as untidy handwriting. Someone has the order of events wrong—or wants us to. Establish the sequence before we decide which explanation fits.”
 
 **Player:** “Could Cassian explain it?”
 
@@ -85,7 +85,7 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 ## Q025 — A Witness's Own Words
 
-**Mara, offer / scene:** “I want the witness's words, not yours. Ask what happened before you ask who was responsible.”
+**Mara, offer / scene:** “I want the witness's words, not yours. People often try to give an investigator the answer they think she expects, especially when a royal office is involved. Ask what happened before you ask who was responsible. If they cannot remember something, record that too.”
 
 **Player:** “How do I avoid leading them?”
 
@@ -96,7 +96,7 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 ## Q026 — The Walls Outside Court
 
-**Garrick, offer / scene:** “The western approach is poorly watched. Raiders know it. Whatever you think of my politics, those roads still need protecting.”
+**Garrick, offer / scene:** “The western approach is poorly watched. Raiders know it, and Edwin's supplies have to cross those roads just like any merchant's goods. Whatever you think of my politics, the people using that approach deserve protection. Clear the danger so the ordinary traffic can move again.”
 
 **Player:** “I'll take a patrol.”
 
@@ -107,7 +107,7 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 ## Q027 — The Price of an Office
 
-**Mara, offer / scene:** “We've found payments that should never have passed through that office. The intermediary is alive. We need the person and the records together.”
+**Mara, offer / scene:** “We've found payments that should never have passed through that office. Rowan's records gave us the first discrepancy, and now we have an intermediary who may explain it. We need the person and the records together. A statement without the documents, or documents without their context, will leave too much room for doubt.”
 
 **Player:** “Are you saying Cassian ordered it?”
 
@@ -118,7 +118,7 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 ## Q028 — A Warrant, Not a Challenge
 
-**Aldren, offer / scene:** “Cassian, these orders bear your authority. Mara has brought independent testimony. I am ordering your detention until this can be heard properly.”
+**Aldren, offer / scene:** “Cassian, these orders bear your authority. Mara has brought independent testimony, and I have heard it. Edric was my friend, but this court must answer to more than my grief. I am ordering your detention until the evidence can be heard properly. You will have the opportunity to answer it.”
 
 **Player:** “He may try to run.”
 
@@ -129,7 +129,7 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 ## Q029 — Before the Hidden Passage
 
-**Mara, offer / scene:** “Cassian knows the underground routes. Before we follow, clear the civilian exits and copy the evidence. If the pursuit goes badly, the truth must survive us.”
+**Mara, offer / scene:** “Cassian knows the underground routes. Before we follow, clear the civilian exits and copy the evidence. Garrick can secure the approaches, but no guard can recover a document we have allowed to disappear. If the pursuit goes badly, the truth must survive us.”
 
 **Player:** “I'll secure the exits.”
 
@@ -140,7 +140,7 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 ## Q030 — The Hidden Passage
 
-**Mara, offer / scene:** “Sorn commands the passage guards. Defeat him, secure the dispatches, and leave Cassian alive. He has questions to answer in court.”
+**Mara, offer / scene:** “Sorn commands the passage guards. Defeat him, secure the dispatches, and leave Cassian alive. Aldren has issued a warrant, not a sentence. Cassian has questions to answer in court, and neither the danger of this passage nor the anger of those pursuing him changes that.”
 
 **Player:** “What if he fights?”
 
@@ -174,7 +174,7 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 ## Q032 — After the Arrest
 
-**Elara, offer / scene:** “The families have waited long enough to know what happened to their goods. Give them what can be returned. Keep protected witnesses out of the gossip.”
+**Elara, offer / scene:** “The families have waited long enough to know what happened to their goods. Brenna and Nell can help account for what remains, but some losses cannot simply be replaced from a shelf. Give people what can be returned, and keep protected witnesses out of the gossip. They have already done their part.”
 
 **Player:** “I'll speak to them myself.”
 
@@ -185,7 +185,7 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 ## Q033 — The Watch Restored
 
-**Darian, offer / scene:** “The old road's open again, but that doesn't mean it stays safe by itself. Come on patrol. I think I can handle the route better this time.”
+**Darian, offer / scene:** “The old road's open again, but that doesn't mean it stays safe by itself. I remember how nervous I was the first time Elara sent me along this route. I've learned a little since then, and I'd like to see whether I can put it to use. Come on patrol; let's make sure the people travelling home have no reason to turn back.”
 
 **Player:** “You've learned a lot.”
 
