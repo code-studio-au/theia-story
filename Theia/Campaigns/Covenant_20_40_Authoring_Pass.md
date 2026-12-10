@@ -48,12 +48,12 @@ Shared by Dwarf, Aelari and Korrath. All contact assignments below are working a
 |---|---|---|---|
 | VC01 A Royal Invitation | Mara → Mara / investigative office | Present Covenant credentials, Northwatch report and route introduction; limited inquiry permit | “Cassian is in custody, but some contracts continued after his arrest.” / “Present your credentials before inspecting records.” / “You may examine the specified royal orders.” |
 | VC02 The Broken Seal | Lysa → Lysa / scholarly archives | Compare genuine seals, dated authorisations and shipment copies; identify missing courier | “A copied seal cannot make a false order lawful.” / “Check the dates against the originals.” / “These orders were forged. Find the courier who handled them.” |
-| VC03 The Missing Witness | Garrick → Garrick / royal road | Locate courier, repel attackers, escort to safety or secure safe rendezvous; record testimony | “Bring the witness back alive.” / “Keep the courier clear of danger.” / “The testimony identifies a diverted consignment.” |
+| VC03 The Missing Witness | Garrick → Garrick / royal road | Locate courier Elin Marsh (working name), repel attackers, escort to safety or secure safe rendezvous; record testimony | “Bring the witness back alive.” / “Keep the courier clear of danger.” / “The testimony identifies a diverted consignment.” |
 | VC04 Cargo Without a Destination | Garrick → Garrick / road freight stop | Intercept diverted shipment; recover manifest and compare with legitimate orders | “Secure the records, not every merchant's goods.” / “Distinguish the authorised cargo from the diverted load.” / “The documents point to a concealed warehouse.” |
-| VC05 The Broker's Ledger | Mara → Mara / distribution warehouse | Enter under permit, defeat overseer, recover and copy ledger; corroborate with witness and Northwatch records | “We need the original ledger and a verifiable copy.” / “Do not lose the record in the fight.” / “The serial references match Northwatch. This is the supply network behind the same device.” |
+| VC05 The Broker's Ledger | Mara → Mara / distribution warehouse | Enter under permit, defeat overseer Roderic Dane (working name), recover and copy ledger; corroborate with witness and Northwatch records | “We need the original ledger and a verifiable copy.” / “Do not lose the record in the fight.” / “The serial references match Northwatch. This is the supply network behind the same device.” |
 | VC06 The King's Warrant | Aldren → Aldren / royal court | Present verified case; obtain authenticated procurement report and route-specific introduction | “Show me what you can prove.” / “The testimony and ledger must agree.” / “The crown recognises these findings. Pursue the remaining inquiry within your commission.” |
 | VC-S01 The Empty Granary | Lysa → Lysa / market stores | Recover diverted household supplies and deliver to listed households | “These families paid for grain that never arrived.” / “Deliver against the list.” / “Every household is accounted for.” |
-| VC-S02 The Forgotten Patrol | Garrick → Garrick / royal road | Locate missing patrol and escort survivors to safety | “The patrol missed its report.” / “Find the soldiers before pursuing their attackers.” / “The survivors are safe.” |
+| VC-S02 The Forgotten Patrol | Garrick → Garrick / royal road | Locate missing patrol (Corporal Harlan Finch is a working survivor representative) and escort survivors to safety | “The patrol missed its report.” / “Find the soldiers before pursuing their attackers.” / “The survivors are safe.” |
 | VC-S03 A Merchant's Honour | Mara → Mara / market, archives | Compare merchant receipts and official copy; clear false allegation | “A name on an order is not proof of guilt.” / “Find the independent receipt.” / “The evidence clears this merchant.” |
 | VC-S04 The Royal Road | Garrick → Garrick / approach road | Clear bandit obstruction and verify passage for a supply cart | “The road must serve ordinary travellers again.” / “Check the crossing is clear.” / “The route is open.” |
 
@@ -77,7 +77,7 @@ Preserve existing Human chapter bands. Non-Human target: Q035–047 levels 20–
 
 ## Cross-race NPC and zone register
 
-See [shared register](../Characters/Covenant_20_40_Zone_NPC_Register.md). This extends, not replaces, homeland registers and preserves their level 1–20 counts. No new named NPCs or zone boundaries.
+See [shared register](../Characters/Covenant_20_40_Zone_NPC_Register.md). This extends, not replaces, homeland registers and preserves their level 1–20 counts. See shared register for the subsequent working identity supplement; no new zone boundaries.
 
 ## Review
 
