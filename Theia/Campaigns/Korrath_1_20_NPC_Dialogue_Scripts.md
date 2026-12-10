@@ -6,19 +6,19 @@
 
 ### K1-01 A Keeper's Duty
 
-**Urodan, offer (working):** “The Keeper asks us to guard what we inherit. Start with the ridge predators beyond the farms.”
+**Urodan, offer (working):** “The Keeper asks us to guard what we inherit. Some of us tend the memorial stones; Miren tends a flock, and Raska keeps the roads safe. None of those duties is lesser than another. The ridge predators have moved close to the farms, and that is where your work begins.”
 
 **Urodan, completion (working):** “The farms are safer. That is a duty worth remembering.”
 
 ### K1-02 The Missing Hunters
 
-**Captain Raska, offer (working):** “Three hunters missed their return. Follow the trail and bring back whoever you find.”
+**Captain Raska, offer (working):** “Three hunters missed their return. Their families have been asking at the watch post since morning. I have enough people to guard the village or search the slopes, not both. Follow their trail and bring whoever you find to safety.”
 
 **Captain Raska, completion (working):** “You brought our people home. The animals are moving closer than usual.”
 
 ### K1-03 The Vigil of Stones
 
-**Urodan, offer (working):** “Help prepare the offerings and tend the old markers. Tonight we remember those who kept this valley safe.”
+**Urodan, offer (working):** “Help prepare the offerings and tend the old markers. Eran has spent years keeping the names on our memorials legible. Our people honour the Keeper, but memory is work we do with our own hands. Tonight we remember those who kept this valley safe, including those whose names few now recognise.”
 
 **Urodan, completion (working):** “We keep the stones for the living as much as for the dead.”
 
@@ -30,7 +30,7 @@
 
 ### K1-05 Voices of the Unbound
 
-**Urodan, offer (working):** “Listen to the Unbound speakers before you judge their claims. Tell me what they actually say.”
+**Urodan, offer (working):** “Listen to the Unbound speakers before you judge their claims. The Keeper's traditions have guided us through difficult ages, but repeating an oath is not the same as understanding it. Sela has asked questions that deserve an answer, whether I agree with her or not.”
 
 **Sela, discussion (working):** “Varokh and I once asked the same question: why are we trusted to keep the stones, but not to know their history? He was a Keeper then. Now he says asking is pointless. I cannot agree with what he proposes.”
 
@@ -68,7 +68,7 @@
 
 ### K1-S03 Names in Stone
 
-**Eran, offer (working):** “Some names are fading from the memorial stones. Help me restore them.”
+**Eran, offer (working):** “Some names are fading from the memorial stones. Urodan speaks of the ancestors at the ceremony, but I know their names from families who still live here. Help restore the worn inscriptions. A memorial should remember ordinary lives as well as great deeds.”
 
 **Eran (proposed), completion (working):** “They will be remembered.”
 
@@ -106,7 +106,7 @@
 
 ### K2-04 The Sanctuary Below
 
-**Tarek Oss, offer (working):** “The sanctuary may hold older accounts. Clear the approach and recover what remains of its inscriptions.”
+**Tarek Oss, offer (working):** “The sanctuary may hold older accounts than those Urodan learned from his teachers. Olan Vey can help compare the inscriptions when they're recovered, but first we must secure the approach. Preserve what remains; a fragment can be valuable even when it doesn't answer the question we brought with us.”
 
 **Tarek Oss, completion (working):** “These fragments describe practices our people no longer permit.”
 
@@ -126,7 +126,7 @@
 
 ### K2-07 Echoes of the Schism
 
-**Tarek Oss, offer (working):** “The deeper chambers are unstable. Recover the account without ignoring the old warnings.”
+**Tarek Oss, offer (working):** “The deeper chambers are unstable. The schism with the Vorrath belongs to our ancestors' history, and we have inherited competing explanations for it. I want the account in these chambers, not a version that merely makes our own people look wise. Recover it without ignoring the warnings that kept others away.”
 
 **Tarek Oss, completion (working):** “The damage agrees with the warning. We still need the rest of the record.”
 
@@ -176,7 +176,7 @@
 
 ### K3-01 A City Divided
 
-**First Elder Dromak, offer (working):** “I have heard the reports. Help the watch protect our people while we consider the evidence.”
+**First Elder Dromak, offer (working):** “I have heard the reports from Urodan and Tarek. Drom Kar endured the Divine War; it must also endure disagreement among its own people. Sela's followers have a right to speak, and the militants have no right to harm their neighbours. Help Varka's watch protect the civilians while the council considers the evidence.”
 
 **First Elder Dromak, completion (working):** “Our people may disagree. No one has the right to make civilians pay for it.”
 
@@ -200,7 +200,7 @@
 
 ### K3-05 The Founders' Warning
 
-**Urodan, offer (working):** “The council has granted access to the old archive. Recover the founders’ warning safely.”
+**Urodan, offer (working):** “The council has granted access to the old archive. Nera has cared for records that few outside the custodians have read. I once believed keeping such knowledge safe was enough. Varokh's choices have shown me how dangerous an unexplained restriction can become. Recover the founders’ warning safely.”
 
 **First Elder Dromak, completion (working):** “The restrictions were safeguards. Varokh was right to ask why they existed, but wrong to cast them aside. We must preserve the explanation as well as the rule.”
 
@@ -214,11 +214,11 @@
 
 **Commander Varka, offer (working):** “Reach the ritual chamber, defeat its armed defenders and stop the failing conduits.”
 
-**Varokh, confrontation (working):** “I kept their stones. I carried their oaths. And whenever I asked what we had lost, they told me to trust them. No more.”
+**Varokh, confrontation (working):** “I kept their stones. I carried their oaths. I honoured the Keeper as faithfully as Urodan ever did, and whenever I asked what our ancestors had lost, they told me to trust them. Sela still believes they will answer if she asks politely enough. I will not wait another generation for permission to know what was taken from us.”
 
 **Varokh, response to the founders' warning (working):** “Another warning, another reason to deny us what was ours.”
 
-**Urodan, completion (working):** “The rite is ended. Bring the account home; our people need to understand what happened.”
+**Urodan, completion (working):** “The rite is ended. I wish Varokh had listened when we found the warning; I wish I had listened sooner when he first asked his questions. Those are different failures, and neither excuses what happened here. Our people deserve an account that tells them both.”
 
 ### K3-08 The Weight of the Ancestors
 
@@ -234,7 +234,7 @@
 
 ### K3-S02 The Elder's Trial
 
-**Trial Keeper Ordan, offer (working):** “The old trial tests endurance, judgement and respect for the mountain. Walk it and return.”
+**Trial Keeper Ordan, offer (working):** “The old trial tests endurance, judgement and respect for the mountain. Some think strength means refusing to stop. I have watched enough young people exhaust themselves to know better. Walk the trial with care; the Keeper's traditions value what survives, not merely what impresses.”
 
 **Trial Keeper Ordan (proposed), completion (working):** “You finished the trial with care.”
 
