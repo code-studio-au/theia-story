@@ -8,7 +8,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 ## Q063 — Urodan
 
-**Offer / opening scene:** “Drom Kar has outlasted collapses, floods and promises of easy repairs. If you want our archives, first help us keep the water moving.”
+**Offer / opening scene:** “Drom Kar has outlasted collapses, floods and promises of easy repairs. The Keeper teaches us to preserve what sustains the living, not simply to guard old words. Our archives can wait until the water channels are clear; families depend on them every day.”
 
 **Player:** “You want work before questions?”
 
@@ -16,11 +16,10 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “Your water-route assignment is recorded. The maintenance work comes next.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q064 — Tarek
 
-**Offer / opening scene:** “The warning was stored beyond a maintenance tunnel that hasn't been inspected in years. We can reach it, but we bring the crew home first.”
+**Offer / opening scene:** “The warning was stored beyond a maintenance tunnel that hasn't been inspected in years. Urodan would tell us that the record is worth preserving, and I agree. But a warning recovered at the cost of the people it was meant to protect would be a poor achievement. We bring the crew home first.”
 
 **Player:** “What does it warn about?”
 
@@ -28,11 +27,10 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “The record survived. So did the workers. Both matter.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q065 — Dromak
 
-**Offer / opening scene:** “This margin was cut away, not worn away. But an omission is not proof of who made it.”
+**Offer / opening scene:** “This margin was cut away, not worn away. Our people know the cost of inheriting an incomplete account; disagreement over the old teachings helped divide us from the Vorrath. That history is reason for caution, not permission to blame them or anyone else for this omission.”
 
 **Player:** “May I compare the restricted copy?”
 
@@ -40,11 +38,10 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “The missing section is genuine. Now we need someone who can read the measurements.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q066 — Sera
 
-**Offer / opening scene:** “We're called the Guardians. We study disturbances that cross borders and outlast kingdoms. That doesn't give us authority over the people whose lands we enter.”
+**Offer / opening scene:** “We're called the Guardians. We study disturbances that cross borders and outlast kingdoms. You've seen how differently Brynja, Caelith and the custodians of Drom Kar approach a problem. We need that knowledge, not their obedience. Our name gives us no authority over the people whose lands we enter.”
 
 **Player:** “Do I have to join?”
 
@@ -52,7 +49,6 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “You have associate access. There are things we still cannot share, but you will see the evidence for the work we ask you to do.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q067 — Elder
 
@@ -64,7 +60,6 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “You found the missing safeguard. We may still have time to prevent a worse mistake.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q068 — Sera
 
@@ -76,11 +71,10 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “The charge is isolated. Halden will have to hear the full evidence before trying again.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q069 — Halden
 
-**Offer / opening scene:** “I was trying to stop the danger. If the supports fail now, it will be my mistake as much as anyone's.”
+**Offer / opening scene:** “I was trying to stop the danger. Brynja would ask me which assumptions I tested before I prepared that charge, and I don't have an answer I'd be proud to give her. If the supports fail now, it will be my mistake as much as anyone's. The people still inside matter more than my reputation.”
 
 **Player:** “Can you help us correct it?”
 
@@ -88,7 +82,6 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “The cell is safe and the core is isolated. I was wrong to act before the measurements were complete.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q070 — Elder
 
@@ -100,7 +93,6 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “The team has what it needs. Keep a copy yourself.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q071 — Sera
 
@@ -112,7 +104,6 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “The safeguards are ready. We can begin when the team agrees.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q072 — Elder
 
@@ -124,11 +115,10 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “We have evidence of reversal. We do not yet have evidence that it is safe on a larger scale.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q073 — Halden and Sera
 
-**Offer / opening scene:** “Halden: Sever the damaged connection and remove the risk. Sera: Or learn to reverse the manipulation without destroying what the network supports.”
+**Offer / opening scene:** “Halden: Sever the damaged connection and remove the risk. I have seen what a collapsing installation does to the people working inside it. Sera: So have I. But Brynja's measurements suggest there may be a way to reverse the manipulation without destroying what the network supports. We owe those people a test, not a wager.”
 
 **Player:** “Which approach is safer?”
 
@@ -136,7 +126,6 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “Your preference is recorded, not binding. The final decision must follow the measurements.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q074 — Sera
 
@@ -148,7 +137,6 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “The timing aligns. Someone is coordinating the network.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q075 — Nessa
 
@@ -160,7 +148,6 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “The orders mention a Harbinger. Sera needs to see them.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q076 — Sera
 
@@ -172,7 +159,6 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “We have a name, a route and a threat. We do not yet know why she wants access.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q077 — Oma'vira
 
@@ -184,11 +170,10 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “Sera, after the encounter: Oma'vira is dead. Her captives are free. The records may tell us what she intended to do next.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q078 — Sera and Brynja
 
-**Offer / opening scene:** “Brynja: The supports are fitted. Sera: Then we proceed only while the readings stay inside our agreed limits.”
+**Offer / opening scene:** “Brynja: The supports are fitted. In Kar Durn we don't ask a beam to bear more than we've calculated, however badly we need the bridge. Sera: Then we proceed only while the readings stay inside our agreed limits.”
 
 **Player:** “Can this reverse everything?”
 
@@ -196,7 +181,6 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “The inversion held. It will need maintenance, but we have proved a controlled reversal can work.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Q079 — Sera
 
@@ -208,7 +192,6 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 **Completion / aftermath:** “The evidence is preserved. Bring it to the sanctuary. We need a conversation we've avoided for too long.”
 
-**In-progress:** “Finish the agreed work and bring back what you can verify. Don't take risks for a guess.”
 
 ## Performance and branching notes
 
