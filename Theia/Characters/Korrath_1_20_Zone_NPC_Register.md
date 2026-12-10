@@ -53,7 +53,7 @@ K1 First Highlands 1–6; K2 Wardstone Uplands 6–12; K3 Drom Kar / Chronicle B
 | K3-04 The Siege of Stonewatch | Main | Commander Varka | Commander Varka | — |
 | K3-05 The Founders' Warning | Main | Urodan | First Elder Dromak | — |
 | K3-06 The Road to Unbinding | Main | First Elder Dromak | Commander Varka | — |
-| K3-07 The Rite Reborn | Main | Commander Varka | Urodan | Sect leader (unnamed) |
+| K3-07 The Rite Reborn | Main | Commander Varka | Urodan | Varokh (approved militant antagonist) |
 | K3-08 The Weight of the Ancestors | Main | Urodan | First Elder Dromak | — |
 | K3-S01 The Families Left Behind | Optional | Evacuation organiser (TBD) | TBD / same contact proposed | Supporting assignment, not locked |
 | K3-S02 The Elder's Trial | Optional | Trial Keeper Ordan | TBD / same contact proposed | Supporting assignment, not locked |
@@ -86,6 +86,6 @@ K1 First Highlands 1–6; K2 Wardstone Uplands 6–12; K3 Drom Kar / Chronicle B
 - **Korin / Vessa:** K3-S04
 - **Highland commander (proposed):** K3-S05
 
-**Open:** sect leader name and biography, unnamed rescues/commanders, service NPCs, precise locations and dialogue approval. Vorun is the Korrath provisioner; the Dwarven Borin is a separate character. Sela remains non-hostile and separate from the militant leader. Optional assignments require review. No new zone boundaries.
+**Open:** remaining minor NPC identities, unnamed rescues/commanders, service NPCs, precise locations and dialogue approval. Vorun is the Korrath provisioner; the Dwarven Borin is a separate character. Sela remains non-hostile and separate from Varokh. Varokh's former-Keeper biography and core arc are approved in the narrative baseline (11 December 2026). Optional assignments require review. No new zone boundaries.
 
 [Working dialogue pass](../Campaigns/Korrath_1_20_NPC_Dialogue_Scripts.md).
