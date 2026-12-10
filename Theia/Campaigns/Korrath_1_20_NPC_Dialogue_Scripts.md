@@ -32,7 +32,9 @@
 
 **Urodan, offer (working):** “Listen to the Unbound speakers before you judge their claims. Tell me what they actually say.”
 
-**Urodan, completion (working):** “They ask questions I cannot answer from memory alone.”
+**Sela, discussion (working):** “Varokh and I once asked the same question: why are we trusted to keep the stones, but not to know their history? He was a Keeper then. Now he says asking is pointless. I cannot agree with what he proposes.”
+
+**Urodan, completion (working):** “Varokh once understood why we guarded these places. Sela asks questions I cannot answer from memory alone. I owe her better than silence.”
 
 ### K1-06 The Missing Custodians
 
@@ -112,13 +114,15 @@
 
 **Urodan via expedition contact, offer (working):** “Hear the other teaching without starting a fight. Bring back a copy so we can compare it.”
 
-**Tarek Oss, completion (working):** “Some of these words are genuinely old. That does not make their interpretation complete.”
+**Tarek Oss, completion (working):** “Some of these words are genuinely old. Varokh's interpretation leaves much unanswered.”
+
+**Sela, discussion (working):** “I still want the truth. I will not endanger our neighbours to obtain it.”
 
 ### K2-06 The Broken Seal
 
 **Tarek Oss, offer (working):** “Armed followers are dismantling a seal. Stop the rite before they put anyone else at risk.”
 
-**Tarek Oss, completion (working):** “The devices are silent. What happened here was not the awakening they promised.”
+**Tarek Oss, completion (working):** “The devices are silent. Varokh's followers promised an awakening. Look at what their experiment nearly cost us.”
 
 ### K2-07 Echoes of the Schism
 
@@ -130,7 +134,7 @@
 
 **Tarek Oss, offer (working):** “The scholars are being held at the outpost. Free them and recover the altered accounts.”
 
-**Urodan, completion (working):** “Someone has removed the consequences from the story. We must take this to the council.”
+**Urodan, completion (working):** “Someone has removed the consequences from the story. Varokh has built his argument upon an incomplete account. We must take this to the council.”
 
 ### K2-S01 The Lost Surveyors
 
@@ -198,7 +202,7 @@
 
 **Urodan, offer (working):** “The council has granted access to the old archive. Recover the founders’ warning safely.”
 
-**First Elder Dromak, completion (working):** “The restrictions were safeguards. We must preserve the explanation as well as the rule.”
+**First Elder Dromak, completion (working):** “The restrictions were safeguards. Varokh was right to ask why they existed, but wrong to cast them aside. We must preserve the explanation as well as the rule.”
 
 ### K3-06 The Road to Unbinding
 
@@ -210,13 +214,17 @@
 
 **Commander Varka, offer (working):** “Reach the ritual chamber, defeat its armed defenders and stop the failing conduits.”
 
+**Varokh, confrontation (working):** “I kept their stones. I carried their oaths. And whenever I asked what we had lost, they told me to trust them. No more.”
+
+**Varokh, response to the founders' warning (working):** “Another warning, another reason to deny us what was ours.”
+
 **Urodan, completion (working):** “The rite is ended. Bring the account home; our people need to understand what happened.”
 
 ### K3-08 The Weight of the Ancestors
 
 **Urodan, offer (working):** “Present the records to Dromak. Let the council hear what we have learned.”
 
-**First Elder Dromak, completion (working):** “We will keep the protections that are needed, and teach our children why we keep them.”
+**First Elder Dromak, completion (working):** “We will keep the protections that are needed, and teach our children why we keep them. No one should have to break a stone to learn why it stands.”
 
 ### K3-S01 The Families Left Behind
 
