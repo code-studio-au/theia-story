@@ -36,3 +36,8 @@ See the [shared Covenant level 20–40 campaign](Theia/Campaigns/Covenant_20_40_
 ## Complete racial campaign reading order
 
 Four racial route indexes now cover levels 1–80; shared quest definitions remain in one authoritative source. Levels 40–80 use the identical quest progression, with a racial homeland variant for Q184. [Human](Theia/Campaigns/Human_1_80_Canonical_Campaign.md) · [Dwarven](Theia/Campaigns/Dwarven_1_80_Campaign_Outline.md) · [Aelari](Theia/Campaigns/Aelari_1_80_Campaign_Outline.md) · [Korrath](Theia/Campaigns/Korrath_1_80_Campaign_Outline.md).
+
+
+## Consolidated editorial baseline
+
+See [Covenant narrative sign-off, 11 December 2026](Theia/Campaigns/Covenant_Narrative_Signoff.md) for verified authoring checks, approved homecomings and remaining production gates. The baseline is suitable for Dominion drafting, not exhaustive dialogue or runtime certification.
