@@ -1,12 +1,12 @@
 # Covenant settlement population and service register
 
-**Status: working design, 11 December 2026.** Covers the twelve racial homeland zones and Tidehold, plus initial shared staging hubs. Existing approved characters retain only their approved roles; all added names, service assignments, backups and population targets are proposals. No new quest, class, profession, transport route, settlement boundary or runtime spawn is approved by this document.
+**Status: creator-approved settlement NPC identities and narrative service roles for the 73 marked names (11 December 2026).** Covers the twelve racial homeland zones and Tidehold, plus initial shared staging hubs. Existing approved characters retain only their approved roles; the 73 marked identities and their scoped narrative occupations are confirmed; other legacy assignments, technical service implementations, backups and population targets retain their prior status. No new quest, class, profession, transport route, settlement boundary or runtime spawn is approved by this document.
 
 Sources: [Human services](../../THEIA_HUMAN_HEARTLANDS_SETTLEMENT_REGISTER.md), [Aelari services](../../THEIA_AELARI_HOMELAND_SETTLEMENT_REGISTER.md), [Korrath settlements](../../KORRATH_LEVEL_1_20_SETTLEMENTS_AND_CHARACTERS.md), [Dwarven quest register](Dwarven_1_20_Zone_NPC_Register.md), [population framework](../../THEIA_ZONE_POPULATION_FRAMEWORK.md), [cast and historical service cards](Characters.md), [locked travel](../Atlas/Travel_and_Transport.md).
 
 ## Service anchors by zone
 
-Names marked *new* are working proposals. All other names come from current or legacy cast; reuse does not ratify legacy proposals. Each row gives anchor roles, not all residents or a commitment to a particular trainer mechanic.
+Italicised names in the service table are the 73 creator-confirmed settlement characters. All other names come from current or legacy cast; reuse does not ratify legacy proposals. Each row gives anchor roles, not all residents or a commitment to a particular trainer mechanic.
 
 | Zone / hub | Supplies and rest | Craft / equipment / repair | Training and healing | Civic, travel and other services |
 |---|---|---|---|---|
@@ -49,4 +49,8 @@ Proposed starting authoring targets per settlement: 6–10 service anchors in a 
 - Review names against full cast and legacy aliases, assign durable IDs after approval, map positions, backups and service tables; then test service accessibility and population density. No game data changed.
 
 ### Audit follow-up
-Capital service categories remain conceptual; Sylvaren and Drom Kar storage anchors are proposed banking contacts only if banking is supported. Kar Durn requires a dedicated local martial instructor (role open); all hubs require explicit permanent backups for essential services where travelling quest contacts are used. Nell Barrow is a new working candidate, not an approved identity. Exact trainer mechanics and schedules remain open.
+Capital service categories remain conceptual; Sylvaren and Drom Kar storage anchors are proposed banking contacts only if banking is supported. Kar Durn requires a dedicated local martial instructor (role open); all hubs require explicit permanent backups for essential services where travelling quest contacts are used. Nell Barrow is a confirmed settlement identity and shop deputy; implementation remains open. Exact trainer mechanics and schedules remain open.
+
+
+## Creator confirmation — 11 December 2026
+The creator confirmed the 73 settlement NPC identities and requested that their short character profiles be treated as confirmed narrative material rather than working drafts. This does not approve unrelated quest contacts, exact spawn coordinates, inventories, class mechanics, transport routes, or population counts. Conditional roles (including Voren Skyward) do not grant access to an unapproved service. Existing canon overrides any conflicting profile detail.
