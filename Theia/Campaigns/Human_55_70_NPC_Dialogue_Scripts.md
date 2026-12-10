@@ -16,7 +16,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “The command is genuine. Now we find out how far his reach extends.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q130 — Tarek
 
@@ -28,11 +27,10 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “The readings match. Whoever designed this expected us to attack individual sites.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q131 — Aru'ven
 
-**Offer / opening:** “Lantern Redoubt was built for careful contact, not siege. There are families and custodians here, not just guards.”
+**Offer / opening:** “Lantern Redoubt was built for careful contact, not siege. Sel'ora's records and the work of our custodians matter, but this place is not an archive with people attached to it. There are families here. If we must choose what to protect first, remember who made the records worth keeping.”
 
 **Player:** “We'll hold the gate.”
 
@@ -40,7 +38,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “The people are safe. Do not mistake their survival for permission to turn this place into a fortress.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q132 — Sera
 
@@ -52,7 +49,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “The branch can be severed safely. We have a real opportunity.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q133 — Nessa
 
@@ -64,7 +60,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “The controls are ours. Sera can make the cutoff.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q134 — Sera
 
@@ -76,7 +71,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “We interrupted Khor'vun's operation. We haven't ended it.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q135 — Sera
 
@@ -88,7 +82,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “Another authority appears in the recovered instructions. The First Voice.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q136 — Mara
 
@@ -100,11 +93,10 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “Sel'ora's archives may contain the original records. Take these authenticated copies.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q137 — Sel'ora
 
-**Offer / opening:** “Vaer'uun was once a scholar whose work others respected. The oldest records don't begin with a monster.”
+**Offer / opening:** “Vaer'uun was once a scholar whose work others respected. The oldest records don't begin with a monster. That is part of what makes them difficult to read: a learned person can make a terrible choice without every good thing they once did having been a lie.”
 
 **Player:** “What changed?”
 
@@ -112,7 +104,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “The papers show a gifted researcher. They do not excuse what he later became.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q138 — Oth'varen
 
@@ -124,7 +115,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “The recording is genuine. Listen to the uncertainty in our voices before judging what followed.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q139 — Sel'ora
 
@@ -136,7 +126,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “The missing text is restored. Some questions now belong to Oth'varen.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q140 — Vaer'uun
 
@@ -148,7 +137,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “Sera, after the transmission: He gave us a real destination. That doesn't make his invitation honest.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q141 — Sera
 
@@ -160,11 +148,10 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “We've disabled his mechanism. We still have to face what the records say.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q142 — Oth'varen
 
-**Offer / opening:** “I withheld part of the account because I feared what the knowledge would enable. That does not make the omission right.”
+**Offer / opening:** “I withheld part of the account because I feared what the knowledge would enable. I have watched the cost of secrecy become an argument for further secrecy, and I have used that argument myself. That does not make the omission right. Nor does it relieve us of responsibility for what we do with the truth now.”
 
 **Player:** “Did you lie to us?”
 
@@ -172,7 +159,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “I will help authenticate the missing records. Do not take my shame as proof that Vaer'uun is trustworthy.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q143 — Sel'ora
 
@@ -184,7 +170,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “You have the name. Now we need to understand what its return would mean.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q144 — Sera
 
@@ -196,7 +181,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “The machinery is disabled. His influence on the investigation ends when we confront him.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q145 — Vaer'uun
 
@@ -208,7 +192,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “Sera, afterward: Vaer'uun is dead. Some of what he showed us remains true, and we must face it without him.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q146 — Oth'varen
 
@@ -220,7 +203,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “We need the Seven's testimony, not another argument between survivors.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q147 — Sera
 
@@ -232,11 +214,10 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “We have access. This time the records must speak before any of us does.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q148 — Sel'ora
 
-**Offer / opening:** “These accounts were preserved separately during the Divine War. None of their authors saw the whole conflict.”
+**Offer / opening:** “These accounts were preserved separately during the Divine War. The stories your peoples inherited carry different memories of the gods, but none of these authors saw the whole conflict. Read each account for what its witness could know, not for whether it flatters the tradition you grew up with.”
 
 **Player:** “Why keep them sealed?”
 
@@ -244,7 +225,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “The testimonies agree that the Seven did not all understand the Binding's consequences.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q149 — Sel'ora
 
@@ -256,7 +236,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “The evidence supports deliberate concealment. We cannot soften that because Keeper acted under pressure.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q150 — Guardian's recorded testimony
 
@@ -268,7 +247,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “Sera, afterward: Guardian knew the truth only after the Binding. The record is clear on the order of events.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q151 — Oth'varen
 
@@ -280,7 +258,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “Now you know why Veilbreaker threatens more than the network. If the Veil is destroyed, the Binding has nothing left to contain.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q152 — Sera
 
@@ -292,7 +269,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “The countermeasure remains a hypothesis. We cannot wait for certainty that will arrive too late.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q153 — Tarek
 
@@ -304,7 +280,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “The pattern is verified. The expedition must move.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q154 — Nessa
 
@@ -316,7 +291,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “Everyone knows their task. We leave now.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q155 — Nessa
 
@@ -328,7 +302,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “Sera, over the relay: Continue. Defeat Khor'vun and save whoever you can. But the sequence may no longer be reversible.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q156 — Khor'vun
 
@@ -340,11 +313,10 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “Sera, after Khor'vun falls: The Veil is gone. The Binding has dissolved. The Seven are free—and the Shroud is beginning to disappear.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Q157 — Aru'ven
 
-**Offer / opening:** “The boundary is receding. Paths that were hidden are opening, and our people are standing where the outside world can see them.”
+**Offer / opening:** “The boundary is receding. Paths that were hidden are opening, and our people are standing where the outside world can see them. Some will welcome the sight; some will wonder what protection they have lost. Do not mistake the disappearance of the Shroud for an invitation to decide our future for us.”
 
 **Player:** “What is coming through?”
 
@@ -352,7 +324,6 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Completion / aftermath:** “The evacuation is complete. The Shroud is still fading, and it will not return simply because we wish it.”
 
-**In-progress fallback:** “Complete the agreed work and return with verified evidence. We cannot afford an assumption.”
 
 ## Mandatory cinematic dialogue sequencing
 
