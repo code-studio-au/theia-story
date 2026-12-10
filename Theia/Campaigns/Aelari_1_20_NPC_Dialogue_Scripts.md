@@ -12,7 +12,7 @@
 
 **Scene and objectives:** Village trailhead to Maerin’s orchard. Lift the broken fence rail, free the loaded cart, examine the damaged rows and question a farmhand.
 
-**Talan, offer:** “Bring your bow. Maerin needs a hand before we head into the woods.”
+**Talan, offer:** “Bring your bow, but don't mistake the First Hunt for a lesson in killing. The Guardian's protection means paying attention to the life around you. Maerin needs a hand in the orchard before we head into the woods; what happens there matters just as much as what we find on the trail.”
 
 **Maerin, scene:** “Ripe enough to fall, and they ran right over it.”
 
@@ -32,7 +32,7 @@
 
 **Scene and objectives:** Reset the shifted marker, trace small prints to the storehouse, clear the yard and open the rear door. Nivelle takes the first cub into care. Copy Maerin’s ledger entry about the ward extension and last season’s boar drive.
 
-**Neris, offer:** “Hold the stone upright. Look at the scrape along the base while I clear its seat.”
+**Neris, offer:** “Hold the stone upright. Maerin asked me to keep this boundary sound, but a ward must protect the people who live beside it, not simply follow a drawing. Look at the scrape along the base while I clear its seat.”
 
 **Farmhand, scene:** “We closed the gap at dawn. Thought the noise inside was the cat.”
 
@@ -64,7 +64,7 @@
 
 **Scene and objectives:** Escort the family through the glades to the game hall. Give the sketch to Rhael and compare two witness accounts.
 
-**Talan, offer:** “Take the sketch to Rhael. Walk in with the family. They’ve had enough people talking over them from horseback.”
+**Talan, offer:** “Take the sketch to Rhael. He knows the approaches to Ridgewatch better than I do. Walk in with Faerun's family, and listen if they tell you the path is difficult. They’ve had enough people talking over them from horseback.”
 
 **Witness, scene:** “I heard a cub above the path.”
 
@@ -140,7 +140,7 @@
 
 **Scene and objectives:** Speak to Saela at her cot. Hear Talan’s response and record where she stood and where the bear was trying to go. Bring the marked route to Rhael.
 
-**Thaelis, offer:** “Saela heard you found a cub. She wants to tell you where the mother was heading.”
+**Thaelis, offer:** “Saela heard you found a cub. Talan will be relieved to know his daughter is awake, though she'd rather talk about what happened on the trail than her own injuries. Listen to her while she has the strength; she wants you to know where the mother was heading.”
 
 **Saela, scene:** “She passed two people. I stepped across the lower track and she struck.”
 
@@ -202,7 +202,7 @@
 
 **Scene and objectives:** Accompany a novice, identify similar plants by habitat, gather from a mature patch and leave its young growth in place.
 
-**Liora, offer:** “Take the novice with you. I want them to remember where the plants grow.”
+**Liora, offer:** “Take Fenel with you. Thaelis needs people who know more than the names of remedies. I want the novice to remember where the plants grow and what must be left for another season. Taking care of the forest is part of taking care of its people.”
 
 **Liora, scene:** “Tell me where you found it before you tell me what it is.”
 
@@ -270,13 +270,13 @@
 
 **Maerin, scene:** “I signed off on it. We’d just planted the outer rows.”
 
-**Maerin, completion:** “I knew exactly where my ward ended. I should have walked farther.”
+**Maerin, completion:** “I knew exactly where my ward ended. I measured the orchard and thought I understood what needed protecting. Saela has shown me the crossing from the other side. I should have walked farther before I asked Neris to set those stones.”
 
 ### AE1-15 — The Houses Below the Crossing
 
 **Scene and objectives:** Walk the proposed route with Avariel. Identify the branch leading to household doors, mark an uphill alternative and take the report to Neris.
 
-**Saela, offer:** “Ask Avariel to show you the path from the houses. We’ve only walked it from the orchard.”
+**Saela, offer:** “Ask Avariel to show you the path from the houses. We’ve only walked it from the orchard. Our people speak often of responsibility for the forest; I think that includes the families whose paths cross ours, even when we rarely see them.”
 
 **Avariel, scene:** “See that worn step? Children come home that way. Move the opening uphill and I’ll help clear it.”
 
@@ -306,7 +306,7 @@
 
 **Scene and objectives:** Return to the hall in Sylvaren. Speak with Faerun and Maerin, tell the apprentices what you noticed in the orchard, and take your place at Talan’s table.
 
-**Talan, offer:** “They’ve saved you a seat. Saela wants the apprentices to hear how it started.”
+**Talan, offer:** “They’ve saved you a seat. Saela wants the apprentices to hear how it started, and Maerin can tell them why we moved the ward. Let them hear the mistakes as well as the things we did right. That's a better lesson for a first hunt than a tale about a perfect hunter.”
 
 **Saela, scene:** “You’ve heard about the bear. Ask where the hunt really started.”
 
@@ -360,7 +360,7 @@
 
 **Nelari, scene:** “Open it a finger’s width. I want a drink for those roots, not a bath.”
 
-**Nelari, completion:** “That’s enough. Come back when the seedlings are ready to move.”
+**Nelari, completion:** “That’s enough. See how the water reaches both trays now? The seedlings have a chance to grow evenly.”
 
 ## Encounter and state handoffs
 
