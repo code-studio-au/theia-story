@@ -3,7 +3,7 @@
 **Status: creator-approved campaign structure, 9 December 2026.** Detailed dialogue, exact quest levels, rewards, runtime prerequisites and IDs remain authoring work. The existing [Human canonical campaign](Human_1_80_Canonical_Campaign.md) remains unchanged in quest order and outcomes. Q references below are existing editorial identifiers, not runtime IDs.
 
 ## Shared opening (20–25)
-All four races complete Q035–Q047: Covenant summons, Tidehold briefing, supply inquiry, Northwatch expedition, Sera's investigation, Halvek's defeat and Minor Resonator shutdown, authenticated device report. Q048 remains the Human homecoming; other races receive analogous local briefings linking their homeland experiences to authenticated evidence, without assuming racial expertise. No Cassian prerequisites for non-Humans.
+All four races complete Q035–Q047: Covenant summons, Tidehold briefing, supply inquiry, Northwatch expedition, Sera's investigation, Halvek's defeat and Minor Resonator shutdown, authenticated device report. Q048 remains the optional Human homecoming and never gates Q049 or Q066; other races receive analogous local briefings linking their homeland experiences to authenticated evidence, without assuming racial expertise. No Cassian prerequisites for non-Humans.
 
 ## Reusable capital chains
 ### Kar Durn (Human, Aelari, Korrath)
@@ -38,7 +38,7 @@ Optional: VC-S01 The Empty Granary (restore household supplies); VC-S02 The Forg
 Korrath obtain equivalent authenticated ancestral evidence via local custodians; shared Guardian missions in Drom Kar are not a repeated capital inquiry.
 
 ## Travel and transitions (25–35)
-- Human: Northwatch → existing Q048 → Kar Durn → Sylvaren → second coast expedition → Drom Kar → convergence.
+- Human: Northwatch → (Q048 optional) → Kar Durn → Sylvaren → second coast expedition → Drom Kar → convergence.
 - Dwarven: Northwatch → local engineering briefing → Sylvaren → second coast expedition → Valecrown → Drom Kar → convergence.
 - Aelari: Northwatch → local ward briefing → Kar Durn → Valecrown → second coast expedition → Drom Kar → convergence.
 - Korrath: Northwatch → local ancestral briefing → Valecrown → Kar Durn → Sylvaren → second coast expedition → convergence.
