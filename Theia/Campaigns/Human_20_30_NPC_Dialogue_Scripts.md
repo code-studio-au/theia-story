@@ -8,7 +8,7 @@
 
 **Universal summons, issued by Corven's office:** “Your service in your homeland has been brought to the attention of the Covenant. You are requested to present yourself at Tidehold for duties beyond the borders of your own people. Report to the High Ruler's office upon arrival.”
 
-**Local delivery (race-specific, WORKING):** A suitable familiar representative acknowledges the player's completed homeland campaign without changing the summons' authority or claiming the player is famous. Exact NPC lines for dwarf, Aelari and Korrath remain to be written once their 1–20 campaigns are approved.
+**Local delivery (race-specific, WORKING):** A suitable familiar representative acknowledges the player's completed homeland campaign without changing the summons' authority or claiming the player is famous. See Covenant_20_40_Authoring_Pass.md for drafted Torven, Talan and Dromak delivery lines; Human delivery remains as authored.
 
 **Player:** “Why has the Covenant called for me?”
 
