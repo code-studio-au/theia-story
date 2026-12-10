@@ -30,7 +30,7 @@
 
 ## Q037
 
-**Ysra, offer:** “These manifests say supplies arrived, yet the storehouses are short. Someone changed the requisitions after they were signed.”
+**Ysra, offer:** “These manifests say supplies arrived, yet the storehouses are short. Ysra has to answer to crews from four homelands, and no one benefits if we accuse the wrong supplier. Someone changed the requisitions after they were signed. Let's establish where the record and the cargo parted company.”
 
 **Player:** “Could this be an accounting error?”
 
@@ -41,7 +41,7 @@
 
 ## Q038
 
-**Nessa, offer:** “Northwatch is a military landing, not a sightseeing stop. The next ship leaves with supplies. You can travel with us if you follow orders at the shore.”
+**Nessa, offer:** “Northwatch is a military landing, not a sightseeing stop. Nolan's harbour crews have prepared the next supply ship, but once we reach the shore we're under different conditions. You may travel with us. Follow the landing orders and keep clear of the work that keeps the garrison supplied.”
 
 **Player:** “What should I expect?”
 
@@ -63,7 +63,7 @@
 
 ## Q040
 
-**Nessa, offer:** “The Dominion is defending its coast. I want their patrol routes, not a pile of bodies. Keep clear of the civilian dwellings.”
+**Nessa, offer:** “The Dominion is defending its own coast. I want their patrol routes, not a pile of bodies. Darian has already seen what an isolated supply party can suffer; I won't create another rescue by sending you into an unnecessary fight. Keep clear of civilian dwellings and observe what we need.”
 
 **Player:** “Why not attack the lookout?”
 
@@ -74,7 +74,7 @@
 
 ## Q041
 
-**Clerk Ellis Fenner, offer:** “The depot reports losses before the attack that supposedly caused them. We need a copy from inside, not another rumor.”
+**Clerk Ellis Fenner, offer:** “The depot reports losses before the attack that supposedly caused them. Back in Valecrown, Mara taught us to establish when a document was written before trusting what it says. We need a copy from inside the military store, not another rumour repeated by people who were never there.”
 
 **Player:** “You want me to enter their depot?”
 
@@ -85,7 +85,7 @@
 
 ## Q042
 
-**Sera, offer:** “You've brought equipment that doesn't belong in an ordinary supply dispute. This station has seen a similar disturbance.”
+**Sera, offer:** “You've brought equipment that doesn't belong in an ordinary supply dispute. The disturbance at this station may be related, although resemblance isn't proof. Ellis can account for the cargo records; I need to understand what the apparatus is doing. Let's begin with measurements we can compare independently.”
 
 **Player:** “What is it?”
 
@@ -96,7 +96,7 @@
 
 ## Q043
 
-**Sera, offer:** “The sample is unstable. We can preserve it under strict isolation, or destroy it after copying its readings. Neither choice is without cost.”
+**Sera, offer:** “The sample is unstable. We can preserve it under strict isolation, or destroy it after copying its readings. Brynja would insist that neither option be chosen simply because it looks decisive. Consider what can be learned, what can be protected, and what would be lost. Neither choice is without cost.”
 
 **Player:** “What would you do?”
 
@@ -107,7 +107,7 @@
 
 ## Q044
 
-**Sera, offer:** “Brynja sent a preliminary safety note from Kar Durn. It isn't permission to improvise. Fit the isolators exactly as instructed.”
+**Sera, offer:** “Brynja sent a preliminary safety note from Kar Durn. Her workshops have a reputation for careful work, and I have no intention of making that reputation bear the weight of our improvisation. Fit the isolators exactly as instructed. We need a known configuration before we attempt anything else.”
 
 **Player:** “Why hasn't she come herself?”
 
@@ -118,7 +118,7 @@
 
 ## Q045
 
-**Sera, offer:** “Halvek is using the signal apparatus to alter resonance. Stop him, then disable the Minor Resonator without destroying our measurements.”
+**Sera, offer:** “Halvek is using the signal apparatus to alter resonance. We finally have evidence connecting the machinery to the disturbance, and the people at Northwatch are still exposed to its effects. Stop him, then disable the Minor Resonator without destroying the measurements. We need to understand what we are interrupting.”
 
 **Player:** “What if the core fails?”
 
@@ -129,7 +129,7 @@
 
 ## Q046
 
-**Nessa, offer:** “Our landing is still at war. The signal station didn't change that. Help get the wounded and supplies clear.”
+**Nessa, offer:** “Our landing is still at war. The signal station didn't change that. Mira and Pella have wounded people and supplies to account for, and the garrison cannot simply abandon its duties because we found something unusual. Help get the wounded and essential supplies clear.”
 
 **Player:** “Are these attackers connected to the apparatus?”
 
@@ -140,7 +140,7 @@
 
 ## Q047
 
-**Mara, offer:** “The measurements and the cargo records point to an Aelari material reference. That's a lead, not an accusation.”
+**Mara, offer:** “The measurements and cargo records point to an Aelari material reference. We have seen how a copied seal can misrepresent the work of its maker; a reference to Sylvaren is no more proof of guilt than a signature taken from Kar Durn. This is a lead, not an accusation.”
 
 **Player:** “Where do we go next?”
 
@@ -162,7 +162,7 @@
 
 ## Q049
 
-**Garrick, offer:** “Brynja's name appears on the contract. That doesn't make her responsible for every alteration made after it left her workshop.”
+**Garrick, offer:** “Brynja's name appears on the contract. That doesn't make her responsible for every alteration made after it left her workshop. Our agreement with the holds gives us grounds to request their cooperation, not to presume it. Bring the original docket and let her examine the work herself.”
 
 **Player:** “Will she speak to an outsider?”
 
@@ -184,7 +184,7 @@
 
 ## Q051
 
-**Rurik, offer:** “A feeder gallery is blocked and my crew is trapped. I don't care whose grand investigation brought you here; those workers need help.”
+**Rurik, offer:** “A feeder gallery is blocked and my crew is trapped. Kar Durn is full of people who admire the halls above and rarely think about those maintaining them beneath. Whatever investigation brought you here can wait for a moment. Help us reach the workers before their situation worsens.”
 
 **Player:** “I'll get them out.”
 
@@ -195,7 +195,7 @@
 
 ## Q052
 
-**Trade Officer Brokka Stoneledger, offer:** “Grain went missing between two legitimate orders. Brynja says you can read a ledger without blaming the nearest porter.”
+**Trade Officer Brokka Stoneledger, offer:** “Grain went missing between two legitimate orders. Brynja says you can read a ledger without blaming the nearest porter, which is rarer than it ought to be. The holds depend on trade as much as mining. Compare the deliveries and their dates before I release the engineering commission.”
 
 **Player:** “I'll compare the dockets.”
 
@@ -206,7 +206,7 @@
 
 ## Q053
 
-**High Thane Bromund, offer:** “Brynja's evidence warrants further inquiry, but my word does not command Sylvaren. I can offer an introduction, nothing more.”
+**High Thane Bromund, offer:** “Brynja's evidence warrants further inquiry. Our people remember what cooperation with our Human neighbours has made possible, but a treaty is not a transfer of sovereignty. My word does not command Sylvaren. I can offer an authenticated report and an introduction; the receiving authority must grant its own permission.”
 
 **Player:** “That is enough.”
 
@@ -227,7 +227,7 @@
 
 ## Q054
 
-**Caelith, offer:** “The High Thane's letter is courteous. It is not a key to our archives. Explain why our ward records matter to your investigation.”
+**Caelith, offer:** “The High Thane's letter is courteous. It is not a key to our archives. Neris and the other ward tenders know how much care goes into protecting a living boundary, and I will not expose their work without understanding your purpose. Explain why these records matter to your investigation.”
 
 **Player:** “We found altered designs elsewhere.”
 
@@ -238,7 +238,7 @@
 
 ## Q055
 
-**Caelith, offer:** “A nursery route has been damaged. The ward tenders need help before their work is lost.”
+**Caelith, offer:** “A nursery route has been damaged. Nelari's work depends on more than the plants themselves; people must reach the channels and carry supplies without disturbing the wards. The Guardian's protection is something we practise in ordinary work as well as prayer. Help the ward tenders before their work is lost.”
 
 **Player:** “Is this part of the sabotage?”
 
@@ -249,7 +249,7 @@
 
 ## Q056
 
-**Caelith, offer:** “Here is the ward as it was approved. Compare it with what stands there now, and tell me what changed.”
+**Caelith, offer:** “Here is the ward as it was approved. A sketch can preserve the intentions of its maker, but it cannot describe every change made afterward. Neris would tell you to inspect the stones before trusting the line on the page. Compare this baseline with what stands there now.”
 
 **Player:** “The alterations resemble the other sites.”
 
@@ -260,7 +260,7 @@
 
 ## Q057
 
-**Mara, offer:** “Veylan's correspondence may explain who obtained restricted observations. Speak to him before you decide he sold them willingly.”
+**Mara, offer:** “Veylan's correspondence may explain who obtained restricted observations. Caelith has established which material was authorised, but we still have to account for the way it left her custody. Speak to Veylan before deciding he sold anything willingly; the circumstances matter as much as the signature.”
 
 **Player:** “What if he refuses?”
 
@@ -271,7 +271,7 @@
 
 ## Q058
 
-**Seralyth, offer:** “You have brought evidence rather than demands. I will release a limited inspection reference. It concerns a Dominion site; it does not authorize diplomacy with their officers.”
+**Seralyth, offer:** “You have brought evidence rather than demands. Our people's history has taught us that knowledge and responsibility cannot be separated simply because others would prefer unrestricted access. I will release a limited inspection reference. It concerns a Dominion site and grants no authority to conduct diplomacy with their officers.”
 
 **Player:** “We can investigate without their cooperation.”
 
@@ -282,7 +282,7 @@
 
 ## Q059
 
-**Nessa, offer:** “We're returning to Northwatch for one document. This is a hostile infiltration, not an embassy.”
+**Nessa, offer:** “We're returning to Northwatch for one document. Seralyth's permission covers the use of the reference, not access to a Dominion installation. Julian knows the intelligence we have gathered, but the coast remains hostile. Treat this as an infiltration, not an embassy.”
 
 **Player:** “What's our extraction route?”
 
@@ -293,7 +293,7 @@
 
 ## Q060
 
-**Sera, offer:** “The Vaelari inspection rejected a component before it was installed. Someone knew the alteration was dangerous.”
+**Sera, offer:** “The Vaelari inspection rejected a component before it was installed. Their traditions may differ from those of Sylvaren, but an engineering objection can still be sound. Someone knew the alteration was dangerous. Compare this rejection with Brynja's drawings and the material reference before we decide what that implies.”
 
 **Player:** “Will the engineers help us?”
 
@@ -304,7 +304,7 @@
 
 ## Q061
 
-**Agent Julian Rook, offer:** “The courier is destroying the cached instructions. Intercept them before the archive burns. We have already lodged a duplicate; recover what additional evidence you can.”
+**Agent Julian Rook, offer:** “The courier is destroying the cached instructions. Mara has already lodged a duplicate, so we are not risking the whole case on this interception. Recover what additional evidence you can before the archive burns. A document that survives without a clear record of its custody can be nearly as troublesome as one that doesn't.”
 
 **Player:** “Do we need the courier alive?”
 
@@ -315,7 +315,7 @@
 
 ## Q062
 
-**Mara, offer:** “Dwarven drawings, Aelari wards, and a Vaelari inspection. Three different peoples, one method of alteration.”
+**Mara, offer:** “Dwarven drawings, Aelari wards, and a Vaelari inspection. Different peoples, different institutions, and one recurring method of alteration. We have enough to compare their findings with the ancestral warning, but we must not mistake resemblance for a common culprit until the evidence supports it.”
 
 **Player:** “Are the Korrath responsible?”
 
