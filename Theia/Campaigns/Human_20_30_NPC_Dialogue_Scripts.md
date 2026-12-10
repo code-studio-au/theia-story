@@ -18,7 +18,7 @@
 
 ## Q036 — Four Peoples, One Harbour (creator-locked shared briefing)
 
-**Corven, offer:** “Four peoples built this Covenant, and each governs its own homeland. Your service has been noted. Here, you act under a limited Covenant commission, not the authority of any single crown.”
+**Corven, offer:** “Look out over that harbour. Ships from four peoples share these waters, but their homes are not mine to rule. Bromund answers for his holds, Seralyth for her woodland kingdom, Dromak for his council, and Aldren for the Human crown. The Covenant rests on their agreement, not their surrender. Your service has earned you a limited commission under that agreement.”
 
 **Player:** “What do you need investigated?”
 
@@ -38,7 +38,6 @@
 
 **Completion:** “The numbers were altered. Whoever did it knew which cargo to remove.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q038
 
@@ -50,11 +49,10 @@
 
 **Completion:** “You're ashore. Check in with the quartermaster before you move beyond the defenses.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q039
 
-**Darian, offer:** “A supply party missed its signal. I know what it's like to be the one who doesn't come back when expected.”
+**Darian, offer:** “A supply party missed its signal. Back in Millhaven, Elara used to make us account for every member of a patrol before we put away our gear. I thought she was being fussy until I saw what a missing name did to a family waiting by the road. I haven't forgotten that lesson. Let's find these people before their absence becomes another name on a list.”
 
 **Player:** “We'll find them.”
 
@@ -62,7 +60,6 @@
 
 **Completion:** “They're safe. I'll see that the watch learns what went wrong.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q040
 
@@ -74,7 +71,6 @@
 
 **Completion:** “Useful reconnaissance. Their defenses are disciplined; that tells us something.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q041
 
@@ -86,7 +82,6 @@
 
 **Completion:** “The dates are real. Someone took the cargo before either army could blame the other.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q042
 
@@ -96,9 +91,8 @@
 
 **Sera, response:** “A resonance anomaly. That's a description, not an explanation. We need measurements before conclusions.”
 
-**Completion:** “The readings match more closely than I expected. I want the Surveyor to see them.”
+**Completion:** “The readings match more closely than I expected. I want a colleague to examine them. For now, keep the measurements together.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q043
 
@@ -110,7 +104,6 @@
 
 **Completion:** “Your decision is recorded. We have the measurements either way, and I won't pretend the risk was simple.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q044
 
@@ -122,7 +115,6 @@
 
 **Completion:** “The cutoff is accessible and the supports are ready. We can attempt isolation.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q045
 
@@ -134,7 +126,6 @@
 
 **Completion:** “Halvek is defeated and the signal has stopped. What we recovered matters more than the machinery we broke.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q046
 
@@ -146,7 +137,6 @@
 
 **Completion:** “The evacuation is complete. We can grieve the losses without inventing a hidden hand behind them.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q047
 
@@ -158,11 +148,10 @@
 
 **Completion:** “The contract gives us a legitimate reason to seek Dwarven expertise.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q048
 
-**Anwen, offer:** “Oren has seen the same unusual recovery pattern we have. I want the observations compared, not embellished.”
+**Anwen, offer:** “Oren has seen the same unusual recovery pattern we have. Here in Millhaven, people thank the Guardian when someone gets well, and I understand why. But a grateful prayer and a reliable observation are different things. I've kept the healing-house records as carefully as I can. Oren can help us compare what has changed without frightening the people who depend on us.”
 
 **Player:** “Is it related to the signal station?”
 
@@ -170,7 +159,6 @@
 
 **Completion:** “The records are filed. Whatever this is, it deserves careful study.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q049
 
@@ -182,11 +170,10 @@
 
 **Completion:** “You've reached Kar Durn. Let the engineers speak for their own work.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q050
 
-**Brynja, offer:** “That drawing is mine. The changed measurements are not. Someone copied my seal onto a revision I never approved.”
+**Brynja, offer:** “That drawing is mine. The changed measurements are not. In Kar Durn, a workshop seal means someone has put their name behind the work. We honour the Shaper by making things that endure, not by stamping our marks on whatever a customer demands. Whoever copied my seal knew enough about our work to make the alteration look respectable. That makes me angry, but anger won't prove who did it.”
 
 **Player:** “Can you prove the difference?”
 
@@ -194,7 +181,6 @@
 
 **Completion:** “Now you have the comparison. Whoever altered it understood enough to make the change look ordinary.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q051
 
@@ -206,7 +192,6 @@
 
 **Completion:** “The crew is safe. We can argue about the cause after they've had a meal.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q052
 
@@ -218,7 +203,6 @@
 
 **Completion:** “The deliveries are reconciled. The hold can release the engineering report.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q053
 
@@ -240,7 +224,6 @@
 
 **Completion evidence:** Both the sealed introduction and authenticated engineering report are presented to Caelith. Her receipt completes Q053; supervised ward access belongs to Q054 and is not silently granted here.
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q054
 
@@ -252,7 +235,6 @@
 
 **Completion:** “You may examine the specified wards under supervision. Do not confuse permission with ownership.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q055
 
@@ -264,7 +246,6 @@
 
 **Completion:** “The tenders are safe. The nursery can recover.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q056
 
@@ -276,7 +257,6 @@
 
 **Completion:** “The changes were deliberate and unauthorized. That I can attest.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q057
 
@@ -288,7 +268,6 @@
 
 **Completion:** “His account and the letters corroborate one another. We can take this to the queen.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q058
 
@@ -300,7 +279,6 @@
 
 **Completion:** “Caelith will prepare the permitted copy. Do not expose our unrelated research.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q059
 
@@ -312,7 +290,6 @@
 
 **Completion:** “The approach is marked. Get the evidence and leave.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q060
 
@@ -324,7 +301,6 @@
 
 **Completion:** “The report confirms the same pattern. The people who rejected it may never know their evidence helped us.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q061
 
@@ -336,7 +312,6 @@
 
 **Completion:** “The fragment is enough to establish the route. The rest must be corroborated.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Q062
 
@@ -348,7 +323,6 @@
 
 **Completion:** “Drom Kar is our next stop. We'll carry sealed copies and ask the Korrath to judge the methods themselves.”
 
-**In progress:** “Finish the agreed investigation or service, then bring back what you can verify.”
 
 ## Production dialogue follow-up
 
