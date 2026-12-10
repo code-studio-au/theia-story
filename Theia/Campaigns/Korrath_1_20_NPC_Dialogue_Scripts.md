@@ -80,9 +80,9 @@
 
 ### K1-S05 The Ridge Stalker
 
-**Watch captain (proposed), offer (working):** “A ridge stalker is threatening the outer trails. Take care; bring help if needed.”
+**Captain Raska, offer (working):** “A ridge stalker is threatening the outer trails. Take care; bring help if needed.”
 
-**Watch captain (proposed) (proposed), completion (working):** “The trail is safer now.”
+**Captain Raska, completion (working):** “The trail is safer now.”
 
 ## Wardstone Uplands (K2)
 
@@ -112,7 +112,7 @@
 
 ### K2-05 The Other Teaching
 
-**Urodan via expedition contact, offer (working):** “Hear the other teaching without starting a fight. Bring back a copy so we can compare it.”
+**Urodan via Tarek Oss, offer (working):** “Hear the other teaching without starting a fight. Bring back a copy so we can compare it.”
 
 **Tarek Oss, completion (working):** “Some of these words are genuinely old. Varokh's interpretation leaves much unanswered.”
 
@@ -144,21 +144,21 @@
 
 ### K2-S02 Teeth of the Mountain
 
-**Expedition contact (TBD), offer (working):** “Predators are moving toward the camp. Thin their numbers along the cave trail.”
+**Marek, offer (working):** “Predators are moving toward the camp. Thin their numbers along the cave trail.”
 
-**Expedition contact (TBD) (proposed), completion (working):** “That gives the camp some breathing room.”
+**Marek, completion (working):** “That gives the camp some breathing room.”
 
 ### K2-S03 The Watcher's Burden
 
-**Watch engineer (TBD), offer (working):** “We need the old watch post repaired. Hold it while we finish the work.”
+**Engineer Rathen, offer (working):** “We need the old watch post repaired. Hold it while we finish the work.”
 
-**Watch engineer (TBD) (proposed), completion (working):** “The signal can be seen again.”
+**Engineer Rathen, completion (working):** “The signal can be seen again.”
 
 ### K2-S04 Relics of the First Exile
 
-**Relic descendant (TBD), offer (working):** “My family left possessions in the ruins. If you can reach them safely, bring them home.”
+**Dovra, offer (working):** “My family left possessions in the ruins. If you can reach them safely, bring them home.”
 
-**Relic descendant (TBD) (proposed), completion (working):** “These are a part of our family’s history.”
+**Dovra, completion (working):** “These are a part of our family’s history.”
 
 ### K2-S05 The Broken Bridge
 
@@ -168,9 +168,9 @@
 
 ### K2-S06 Guardian of the Deep
 
-**Expedition contact (TBD), offer (working):** “A dangerous creature has claimed the deep cavern. Do not underestimate it.”
+**Olan Vey, offer (working):** “A dangerous creature has claimed the deep cavern. Do not underestimate it.”
 
-**Expedition contact (TBD) (proposed), completion (working):** “The cavern is safe enough to survey.”
+**Olan Vey, completion (working):** “The cavern is safe enough to survey.”
 
 ## Drom Kar / Chronicle Basin (K3)
 
@@ -228,9 +228,9 @@
 
 ### K3-S01 The Families Left Behind
 
-**Evacuation organiser (TBD), offer (working):** “People are trapped between the fighting. Help them reach safety.”
+**Mavra, offer (working):** “People are trapped between the fighting. Help them reach safety.”
 
-**Evacuation organiser (TBD) (proposed), completion (working):** “They have shelter now.”
+**Mavra, completion (working):** “They have shelter now.”
 
 ### K3-S02 The Elder's Trial
 
@@ -240,18 +240,18 @@
 
 ### K3-S03 Supplies for the Watch
 
-**Caravan quartermaster (TBD), offer (working):** “The watch needs supplies. Protect the caravan on its way to the fort.”
+**Quartermaster Keldra, offer (working):** “The watch needs supplies. Protect the caravan on its way to the fort.”
 
-**Caravan quartermaster (TBD) (proposed), completion (working):** “The defenders have what they need.”
+**Quartermaster Keldra, completion (working):** “The defenders have what they need.”
 
 ### K3-S04 The Divided Household
 
-**Korin / Vessa, offer (working):** “We cannot agree about the Unbound Path. Help us speak without making the quarrel worse.”
+**Korin, offer (working):** “We cannot agree about the Unbound Path. Help us speak without making the quarrel worse.”
 
-**Korin / Vessa (proposed), completion (working):** “We still disagree, but we can sit at the same table.”
+**Vessa, completion (working):** “We still disagree, but we can sit at the same table.”
 
 ### K3-S05 Sentinel of the Heights
 
-**Highland commander (proposed), offer (working):** “A sentinel is threatening the high pass. Stop it before more travellers are hurt.”
+**Commander Varka, offer (working):** “A sentinel is threatening the high pass. Stop it before more travellers are hurt.”
 
-**Highland commander (proposed) (proposed), completion (working):** “The passage is safer for everyone.”
+**Commander Varka, completion (working):** “The passage is safer for everyone.”
