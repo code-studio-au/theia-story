@@ -2842,8 +2842,8 @@
       "mapId": null,
       "npcId": null,
       "encounterId": null,
-      "classificationNote": "Optional journal discovery after Q156. Creator-approved unavailability at Q181 Oth'varen death; expire accepted quests whose Oth'varen conversation is unfinished, explain clearly, preserve completed quests. Post-conversation unfinished custody remains a separate unresolved edge case.",
-      "turnInContact": "Oth'varen"
+      "classificationNote": "Optional journal discovery after Q156. Creator-approved unavailability at Q181 Oth'varen death; expire accepted quests whose Oth'varen conversation is unfinished, explain clearly, preserve completed quests. If the authenticated conversation was completed before the death event, preserve its evidence and permit only remaining custody with existing authorised custodians. No new acceptance, substitute interpreter or automatic completion. Runtime enforcement pending.",
+      "turnInContact": "Authorised journal custodians"
     },
     {
       "id": 170,
