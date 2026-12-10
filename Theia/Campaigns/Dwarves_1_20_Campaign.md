@@ -12,9 +12,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Clear creatures at abandoned mine entrance.
 
-**Borin, offer:** “We need that entrance back.”
+**Borin, offer:** “We need that entrance back. Look around Orndal: a glade, a few working shops, and galleries that once kept families fed. The Shaper gave us the ability to make things, not a promise that the mountain would do our work for us. Clear the creatures from the entrance so Torven can inspect what remains.”
 
-**Borin, completion:** “Now Torven can get inside.”
+**Borin, completion:** “Now Torven can get inside. For the first time in a while, that entrance is more than a reminder of what we've lost.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -24,9 +24,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Recover abandoned equipment with Torven; fight gallery creatures.
 
-**Torven, offer:** “Most of the owners have left.”
+**Torven, offer:** “Most of the owners have left. These tools once belonged to people who knew every corner of the galleries. Now some of them earn their bread in other holds. Help me recover the abandoned equipment; I'd like to see whether there's still a living to be made here.”
 
-**Torven, completion:** “I might be next.”
+**Torven, completion:** “I might be next. I have thought about leaving more often than I care to admit. But seeing these tools again makes the choice a little harder.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -36,9 +36,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Destroy nests and defeat named elite.
 
-**Borin, offer:** “Find where they breed.”
+**Borin, offer:** “Find where they breed. Durnik can mend a broken pick and Yrsa can dress a wound, but neither can keep a crew working if creatures keep coming up from below. We need to make the galleries safe, not merely quiet for an afternoon.”
 
-**Borin, completion:** “The upper galleries are safe.”
+**Borin, completion:** “The upper galleries are safe. The crews can work without looking over their shoulders at every sound.”
 
 **Reward direction:** Class-appropriate weapon.
 
@@ -48,9 +48,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Rescue trapped miners and escape through unstable tunnels.
 
-**Borin, offer:** “Get everyone out.”
+**Borin, offer:** “Get everyone out. Leave the ore and tools. I can replace a cartload of iron, but I won't explain to Bruni why someone's seat at the supper table is empty because we stopped for equipment.”
 
-**Borin, completion:** “Count them again.”
+**Borin, completion:** “Count them again. Every name matters. The mountain can wait.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -60,9 +60,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Explore forgotten galleries and extract unusual ore.
 
-**Borin, offer:** “Look at that seam.”
+**Borin, offer:** “Look at that seam. The collapse has exposed galleries that aren't on our working plan. We must tread carefully, but I want Dagna to examine a sample of that unusual ore. If there's anything worth recovering, she'll know how to test it.”
 
-**Dagna, completion:** “This is no ordinary iron.”
+**Dagna, completion:** “This is no ordinary iron. Look at how the sample takes the test. I want to understand it before anyone starts telling stories about what we've found.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -72,9 +72,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Gather ore and refining supplies; defend extraction team.
 
-**Dagna, offer:** “I need enough to test properly.”
+**Dagna, offer:** “I need enough to test properly. A pretty piece of ore tells you almost nothing about how it behaves at the forge. Gather the refining supplies and protect the extraction crew. We'll judge it by its properties, not by our hopes for it.”
 
-**Dagna, completion:** “Now we can try the forge.”
+**Dagna, completion:** “Now we can try the forge. You gave us enough material to compare results instead of gambling on one piece.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -84,9 +84,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Refine ore and test mechanical strength.
 
-**Dagna, offer:** “Keep the heat steady.”
+**Dagna, offer:** “Keep the heat steady. If Torven is going to trust this metal with his future, I want him to know exactly what it can bear. We owe the Shaper careful workmanship; there is no blessing that excuses a poor test.”
 
-**Torven, completion:** “I think I'll stay.”
+**Torven, completion:** “I think I'll stay. There is work here again, and for once I can imagine building something of my own rather than packing it all away.”
 
 **Reward direction:** Small Deepsteel item.
 
@@ -96,9 +96,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Secure deposit and prepare Karvek expedition.
 
-**Haldrek, offer:** “This could keep the hold alive.”
+**Haldrek, offer:** “This could keep the hold alive. But I will not promise every family a fortune on the strength of a single seam. Secure what we've found and prepare the expedition to Karvek. We need a reliable account of the deposit before we plan our future around it.”
 
-**Haldrek, completion:** “Meet the caravan at the pass.”
+**Haldrek, completion:** “The deposit is secured. The Karvek expedition has something real to investigate, not merely a rumour of better days.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -130,9 +130,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Escort caravan through pass; repel attacks.
 
-**Haldrek, offer:** “Stay with the wagons.”
+**Haldrek, offer:** “Stay with the wagons. The pass is no place to lose a wheel or scatter a supply crew. Brunna's trade routes keep communities connected, but our expedition must make its own passage safely.”
 
-**Haldrek, completion:** “Welcome to Karvek.”
+**Haldrek, completion:** “Welcome to Karvek. The supplies are intact, and we've arrived together. That's a sound beginning.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -142,9 +142,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Explore new ecosystem and defeat territorial elite.
 
-**Borin, offer:** “Mark a safe route.”
+**Borin, offer:** “Mark a safe route. Karvek isn't Orndal with a different name; the galleries open into a different ecosystem. Watch how the creatures use the passages before we send workers into territory they don't understand.”
 
-**Borin, completion:** “We can bring crews through.”
+**Borin, completion:** “We can bring crews through. Your route marks will help the next people understand where it is safe to work.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -154,9 +154,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Evacuate unstable platforms under falling debris; confront Haldrek over unsafe expansion.
 
-**Borin, offer:** “Get them off the platforms.”
+**Borin, offer:** “Get them off the platforms. Haldrek wants the new claims working quickly, and I understand why. But we have seen what happens when stone fails beneath a crew. We can argue about production when everyone is safely on the ground.”
 
-**Borin, completion:** “No quota is worth a life.”
+**Borin, completion:** “No quota is worth a life. Haldrek needs to hear that before another crew is sent onto those platforms.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -166,9 +166,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Track missing prospectors via discarded gear and footprints.
 
-**Captain Harek, offer:** “They missed their return.”
+**Captain Harek, offer:** “They missed their return. I've checked with the people who expected them and there's no ordinary explanation yet. Follow the discarded equipment and tracks; don't let the excitement over a new seam distract you from finding the prospectors.”
 
-**Captain Harek, completion:** “Those tracks leave our claim.”
+**Captain Harek, completion:** “Those tracks leave our claim. The prospectors did not simply fail to check in; something drew or forced them beyond the area we expected them to be.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -178,9 +178,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Observe concealed excavation, machinery and Deepsteel extraction without alerting compound.
 
-**Captain Harek, offer:** “Find out what is below.”
+**Captain Harek, offer:** “Find out what is below. Someone has been moving equipment beyond the limits of our claim. I want to know what they are doing, not a premature fight with people whose presence we cannot yet explain.”
 
-**Captain Harek, completion:** “Someone is mining our ore.”
+**Captain Harek, completion:** “Someone is mining our ore. We know the work is happening, but we still don't know whose authority stands behind it.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -190,9 +190,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Fight unidentified guards and rescue prospectors.
 
-**Borin, offer:** “We're bringing them home.”
+**Borin, offer:** “We're bringing them home. I don't care what banner those guards claim to serve. The prospectors belong with their families, not locked away because they saw something someone wanted hidden.”
 
-**Borin, completion:** “They never gave us a name.”
+**Borin, completion:** “They never gave us a name. The prospectors are safe, and their accounts tell us enough to challenge what is happening without inventing an explanation.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -202,9 +202,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Encounter Varek and his verbal claim of authorization.
 
-**Haldrek, offer:** “Hear him out first.”
+**Haldrek, offer:** “Hear him out first. Varek claims that he has authority for the work. The holds govern themselves, and such a claim has consequences. I want to know what authority he invokes before we decide what his words are worth.”
 
-**Haldrek, completion:** “Something is wrong.”
+**Haldrek, completion:** “Something is wrong. His claim does not settle the matter, and I won't pretend it does merely because I would prefer an easy answer.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -214,9 +214,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Escape compound; report unauthorized extraction after local authority rejects verbal claim.
 
-**Haldrek, offer:** “Get to Kar Durn.”
+**Haldrek, offer:** “Get to Kar Durn. I should have challenged this sooner. Bromund must hear what we saw and what Varek claimed, and I must answer for my own decisions. We cannot settle this dispute inside a compound whose guards have turned against us.”
 
-**High Thane Bromund, completion:** “We will investigate.”
+**High Thane Bromund, completion:** “We will investigate. The autonomy of our holds is not an excuse for accepting an unsupported claim. You have given us grounds to act.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -252,9 +252,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Present witness testimony; Haldrek acknowledges mistakes; obtain investigation authority.
 
-**Haldrek, offer:** “I will answer for my part.”
+**Haldrek, offer:** “I will answer for my part. A thane's responsibility is not measured by how confidently he speaks when things go well. I pushed for expansion, and people paid for decisions I should have examined more closely. Let Bromund hear the testimony without excuses.”
 
-**High Thane Bromund, completion:** “Bring me facts, not rumours.”
+**High Thane Bromund, completion:** “You have placed your testimony before me. We have grounds for a proper inquiry now, and you will have the authority required to pursue it.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -264,9 +264,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Examine anonymous components; recover samples and repel scouts.
 
-**Brynja Flintwake, offer:** “Look at these fittings.”
+**Brynja Flintwake, offer:** “Look at these fittings. They were made by someone who understands the material, but they don't carry workmanship I can place. Dagna taught you how Deepsteel behaves in the forge; now help me examine what others have been doing with it.”
 
-**Brynja Flintwake, completion:** “I cannot place the workmanship.”
+**Brynja Flintwake, completion:** “I cannot place the workmanship. That is an honest result, even if it is not the answer we wanted.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -276,9 +276,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Explore ancient galleries, fight creatures and find alternative route.
 
-**Rurik Anvilmark, offer:** “Mind the old supports.”
+**Rurik Anvilmark, offer:** “Mind the old supports. Kar Durn has stood through ages of upheaval, but age is not a guarantee of strength. Our ancestors understood that the mountain must be respected. Follow the old galleries carefully and see whether they offer another approach to the mines.”
 
-**Rurik Anvilmark, completion:** “This leads toward the mines.”
+**Rurik Anvilmark, completion:** “This leads toward the mines. The old galleries have given us another option; we should use it with the same caution that allowed us to reach it.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -288,9 +288,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Establish forward camp and repel attack; Torven volunteers and Dagna outfits expedition.
 
-**High Thane Bromund, offer:** “The holds will act together.”
+**High Thane Bromund, offer:** “The holds will act together. No single thane surrenders authority by standing beside another. Harek has the expedition to prepare, Dagna is outfitting the crews, and Torven has volunteered. We will reclaim our mines without forgetting the people whose livelihood depends on them.”
 
-**Captain Harek, completion:** “The camp is secure.”
+**Captain Harek, completion:** “The camp is secure. The crews have a place to prepare, and we can proceed without leaving our supplies exposed.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -300,9 +300,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Fight alongside soldiers, disable machinery and defeat officers.
 
-**Captain Harek, offer:** “Take back the galleries.”
+**Captain Harek, offer:** “Take back the galleries. The machinery can be stopped and the occupation ended, but keep the route to the prisoners in mind. Our work means nothing if we secure a mine and leave our own people behind.”
 
-**Captain Harek, completion:** “The way to the prisoners is open.”
+**Captain Harek, completion:** “The way to the prisoners is open. We've done what we needed to reach them; their safety comes next.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -312,9 +312,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Free prisoners; rescue trapped Borin with Torven.
 
-**Borin, offer:** “Get the prisoners clear.”
+**Borin, offer:** “Get the prisoners clear. Torven knows these galleries well enough to guide them, and I need you to make sure the way remains open. Don't let concern for the machinery delay the rescue.”
 
-**Torven, completion:** “I'm not leaving him behind.”
+**Torven, completion:** “I'm not leaving him behind. Borin stood beside me when I thought Orndal had nothing left to offer. I won't repay that by walking out without him.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -324,9 +324,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Defeat Varek in staged boss encounter with machinery, reinforcements and collapsing walkways; he dies without naming employers.
 
-**Captain Harek, offer:** “End their occupation.”
+**Captain Harek, offer:** “End their occupation. Varek has had the opportunity to explain his claim, and we have seen what his command has done to our people. Defeat him and break the control of his forces over these galleries. The mine must belong to those lawfully responsible for it.”
 
-**Captain Harek, completion:** “The mines are ours again.”
+**Captain Harek, completion:** “The mines are ours again. We have ended Varek's occupation, but we will not claim to know more about his employers than the evidence establishes.”
 
 **Reward direction:** XP and level-appropriate reward (TBD).
 
@@ -336,9 +336,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Scene and objectives:** Report victory and return to recovering Orndal; receive class-appropriate Deepsteel equipment.
 
-**High Thane Bromund, offer:** “Go see what you helped save.”
+**High Thane Bromund, offer:** “Go see what you helped save. Kar Durn can celebrate a victory, but Orndal is where this began: a community unsure whether it had a future. Torven and Dagna have done their part. Let the people there see what their own efforts have achieved.”
 
-**Torven, completion:** “Forged this myself.”
+**Torven, completion:** “Forged this myself. When we first walked those empty galleries, I thought I might leave Orndal for good. Look around now. There is work at Dagna's forge, people in the glade, and a reason to stay. I wanted you to carry something made here.”
 
 **Reward direction:** Class-appropriate Deepsteel equipment.
 
