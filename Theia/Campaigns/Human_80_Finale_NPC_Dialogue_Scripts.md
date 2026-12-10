@@ -12,7 +12,6 @@
 
 **Completion / aftermath:** “The control path is open. Thes'var is waiting beyond it.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q176 — Thes'var
 
@@ -26,7 +25,6 @@
 
 **Completion / aftermath:** “Sera, after the fight: Thes'var is dead. Don't touch the central alignment until we've checked his final commands.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q177 — Sera
 
@@ -38,7 +36,6 @@
 
 **Completion / aftermath:** “The junction is unstable. Oth'varen is examining the remaining path.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q178 — Oth'varen and Sera
 
@@ -50,11 +47,10 @@
 
 **Completion / aftermath:** “Sera: He has only just learned what it will cost. This is his decision, not something he planned from the beginning.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q179 — Oth'varen
 
-**Opening:** “Sera, listen to me. I didn't come here intending to die. I believed we could complete the alignment and walk away. Thes'var made that impossible.”
+**Opening:** “Sera, listen to me. I didn't come here intending to die. I believed we could complete the alignment and walk away. Thes'var made that impossible. You have checked my reasoning and looked for another answer, exactly as I hoped you would. I am not asking you to agree that this is fair. I am asking you to understand that the choice is mine.”
 
 **Player:** “You don't have to do this alone.”
 
@@ -62,7 +58,6 @@
 
 **Completion / aftermath:** “I have spent too long surviving what others suffered. This time I can choose what my knowledge is for.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q180 — Sera and the Guardian teams
 
@@ -74,7 +69,6 @@
 
 **Completion / aftermath:** “The fields are holding. Oth'varen has reached the convergence.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q181 — Oth'varen and Sera
 
@@ -88,11 +82,10 @@
 
 **Completion / aftermath:** “Sera, afterward: He's gone. The inversion held. Nhal's unified will is shattered. His essence remains, but the being that directed it no longer does.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q182 — Sera
 
-**Opening:** “The Seven survived. The teams are returning. Oth'varen did not. I keep thinking of what I might have said differently.”
+**Opening:** “The Seven survived. The teams are returning. Oth'varen did not. I keep thinking of what I might have said differently, though I know we examined every alternative we could. There will be reports to write and questions we cannot yet answer. For a moment, I would rather remember the colleague who taught me to ask them.”
 
 **Player:** “He knew what he was choosing.”
 
@@ -100,7 +93,6 @@
 
 **Completion / aftermath:** “We will remember what he did without pretending we know what becomes of Nhal's fragments.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ## Q183 — A World Unbound: Kel'vari and Covenant reports
 
@@ -183,7 +175,6 @@
 
 **Completion / aftermath:** “Brenna has a wagon to unload. Anwen needs supplies. Darian says the road is safe. For today, that's enough.”
 
-**In-progress:** “Complete the agreed task and return with the result. We still have work ahead.”
 
 ### Aelari variant — Talan in Boughstead
 
