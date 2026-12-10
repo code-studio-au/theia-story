@@ -132,3 +132,8 @@ Roles follow the [levels 1–20 campaign draft](../Campaigns/Aelari_1_20_NPC_Dia
 ## Consolidated campaign index
 
 [All four Covenant races, levels 1–80: contact-to-quest index](Covenant_1_80_NPC_Index.md). The original registers remain authoritative for local roles and endpoints.
+
+
+## Settlement population and services
+
+[Working Covenant settlement population register](Covenant_Settlement_Population_Register.md) — service anchors and ambient routines for all twelve racial zones, Tidehold, Northwatch Landing and Lantern Redoubt. Proposed names and service functions are not runtime assignments or canon approval.
