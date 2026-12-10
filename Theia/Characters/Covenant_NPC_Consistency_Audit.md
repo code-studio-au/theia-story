@@ -11,7 +11,7 @@ Status: first editorial audit; not full runtime validation. Scope: four homeland
 - Nell Barrow proposed as Millhaven shop backup when Brenna travels. Kar Durn martial instructor and other permanent service deputies remain open.
 
 ## Continuity rules verified in reviewed sources
-- Q184 contacts: Elara in Millhaven, Talan in Boughstead (approved structures); Torven in Orndal and Urodan in First Highlands (working variants). Both Q183 reports precede Q184.
+- Q184 contacts: Elara in Millhaven, Talan in Boughstead (approved structures); Torven in Orndal and Urodan in First Highlands (creator-approved 11 December 2026). Both Q183 reports precede Q184.
 - Father and Oth'varen are one author-side identity; reveal at Q097, no public Guardian affiliation before Q066. Do not expose Kel'vari appearance before Q086.
 - Varokh is distinct from peaceful Sela; Borin distinct from Vorun; Sela distinct from Sel'ora and Saela. Shared surnames do not establish kinship.
 - Q150 archive and Q180 teams are not single NPCs. No friendly Dominion access, coach travel, universal teleport or magical Deepsteel.
