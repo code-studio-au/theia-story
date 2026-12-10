@@ -25,7 +25,7 @@ Use objective-specific text below only when the corresponding state applies. Res
 | Q059 coastal permission absent | Nessa | “We have no authorised material reference for this inquiry yet.” |
 | Q062 Korrath | Mara | “Your custodians have authenticated the warning. We can compare it now, without repeating their earlier work.” |
 | Q065 optional local service skipped | Dromak | “The records and the required work are verified. We can discuss the warning.” |
-| Q066 required inquiry incomplete | Sera | “There are still findings to authenticate. Return when the reports are complete.” |
+| Q066 required inquiry incomplete | Sera | “The pattern is incomplete. I cannot ask you to act on findings we have not authenticated.” |
 | Q066 player hesitant | Sera | “You need not join our order. Cooperation under agreed limits is enough.” |
 | Q069 interruption | Sera | “The rescued crew and recorded measurements are safe; isolate the remaining supports before proceeding.” |
 | Q073 prefer severance / inversion | Halden / Sera | “Your caution is recorded.” / “Then we must prove it can be done within the limits.” |
@@ -59,3 +59,23 @@ Use objective-specific text below only when the corresponding state applies. Res
 Retain optional status for Q046, Q048, Q051, Q055, Q083, Q087, Q090. Q053 Aelari receipt occurs in Valecrown; Q054 Dwarf receives own-homeland engineering evidence; Q059 Aelari receives own-homeland ward permission plus engineering evidence and VC06. Q062 Korrath refers to previously authenticated warning. No early player-facing Guardian affiliation or sixth-scholar identity. Older Surveyor labels are superseded by the creator-approved covert honorific Father; do not treat either as a public office. Q169 replacement text takes precedence over older draft where both headings survive.
 
 This review adds working conditional responses for key progression and revelation states. Complete per-stage localization, ambient barks, encounter timings, actor bindings and line-by-line verification remain production work. Exact optional NPC endpoints remain provisional. No playtesting or game assets changed.
+
+## 11 December 2026 — narrative baseline checkpoint
+
+Editorial continuity controls for all four routes (apply before dialogue selection):
+
+| Boundary | Required knowledge / permitted acknowledgement |
+|---|---|
+| Q035–Q036 | Own homeland finale only; no assumption of Cassian's arrest outside Human route; Corven's limited authority applies equally. |
+| Q043 | Branch on preserved or destroyed sample; both retain readings. |
+| Q047–Q066 | Use route-specific authenticated evidence and permissions; no assumption of skipped optional work or an own-capital visitor chain. |
+| Q066 | Guardian name disclosed privately; no automatic membership or public disclosure. |
+| Q086 / Q097 | Kel'vari identity and Father's true identity respectively remain gated; distinguish actor ID from public display name. |
+| Q156 onward | Shroud begins fading only after Veilbreaker; no automatic land or archive access. |
+| Q169 / Q181 | No new Oth'varen audience after death; preserve completed conversations; unfinished post-conversation custody handling remains open. |
+| Q176–Q181 | Sabotage discovered after Thes'var dies; fatal correction discovered afterward, not foretold. Nhal's essence persists without unified will or memory. |
+| Q183–Q184 | Both independent reports required; select own race's homecoming. Local contacts may respond to volunteered information, not secret finale knowledge. |
+
+The four route block sequences and the conditional supplement were cross-checked against the shared authoring pass, finale script and existing NPC audit. Dwarven and Korrath epilogues have been polished with established homeland relationships and cultural language; retain working status until creator confirms exact staging and wording. Generic return instructions in these scenes belong to objective tracking, not spoken dialogue; retain meaningful in-character travel instructions and failure-state information.
+
+**Baseline status:** Covenant narrative structure and enriched quest introductions are suitable as a reference for Dominion drafting; this is an editorial checkpoint, not blanket final approval. A complete line-by-line character-knowledge and style review of every dialogue branch has not yet been established. Remaining gates: creator approval of the two working homecomings, full branch/optional-state verification, per-stage dependency reconciliation and performance/localization work. Runtime integration, actor bindings, XP, travel and playtesting are separate. No quest IDs, objectives, approved outcomes or runtime data changed in this checkpoint.
