@@ -23518,7 +23518,7 @@
         "stable_id": null
       },
       "turn_in_npc": {
-        "editorial_contact": "Oth'varen",
+        "editorial_contact": "Authorised journal custodians",
         "stable_id": null,
         "requires_verification": true
       },
@@ -23665,7 +23665,7 @@
         "evidence_provenance_needs_engine_binding",
         "inventory_and_choice_semantics_require_quest_specific_review",
         "quest_expiry_runtime_support_required",
-        "post_conversation_unfinished_custody_policy_needs_review"
+        "post_cutoff_custody_runtime_enforcement_and_actor_binding_required"
       ],
       "authoring_access_review": {
         "status": "canonical_story_direction_not_executable",
@@ -23684,8 +23684,10 @@
         "accepted_before_cutoff_without_completed_conversation": "expire_with_clear_explanation",
         "completed_quests": "preserve_completion_and_recorded_evidence",
         "conversation_objective_reference": "q169.objective.04",
-        "completed_conversation_but_unfinished_custody": "requires_clarification_no_inferred_expiry",
-        "explanation_wording": "working_not_locked"
+        "completed_conversation_but_unfinished_custody": "retain_conversation_evidence_allow_remaining_authorised_custody_only",
+        "explanation_wording": "authored_working_see_Human_70_80_NPC_Dialogue_Scripts.md",
+        "custody_objective_reference": "q169.objective.05",
+        "custody_resolution_source": "../../DECISIONS.md#2026-12-11--q169-unfinished-custody-after-othvarens-death"
       }
     },
     {
