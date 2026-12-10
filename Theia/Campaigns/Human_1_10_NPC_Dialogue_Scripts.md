@@ -30,7 +30,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q002 — The Road Patrol
 
-**Darian, offer:** “Come with me to the western bend. Two places had fresh predator signs yesterday. We'll check them, then find a worker who hasn't come back from the road.”
+**Darian, offer:** “Come with me to the western bend. Two places had fresh predator signs yesterday, and one of Tomas's workers hasn't come back from the road. Elara always says the quiet days are when a watch learns its trade. We'll check both trails before we look for the missing worker; I'd rather understand what's moving out there than stumble into it.”
 
 **Player choice A:** “I'll keep watch.” → **Darian:** “Watch where you're standing, too. A beast won't wait for you to turn around.”
 
@@ -94,7 +94,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q006 — Seed Before Winter (optional)
 
-**Tomas, offer:** “The ledger says I owe two lots of seed. I've only got one storehouse and one field. Will you check the count before the collector comes?”
+**Tomas, offer:** “The ledger says I owe two lots of seed. I've only got one storehouse and one field, and Nell knows how much a household needs to put aside before winter. Will you check the count before the collector comes? A mistake made over a desk can leave a family hungry by spring.”
 
 **Player choice A:** “I'll check the records.” → **Tomas:** “The sacks are all marked. Start there.”
 
@@ -120,7 +120,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q008 — The Healer's Ledger (optional)
 
-**Anwen, offer:** “I'd like to record how quickly people are recovering. Not rumors—dates, symptoms, what we actually observed. Will you help?”
+**Anwen, offer:** “I'd like to record how quickly people are recovering. Not rumors—dates, symptoms, what we actually observed. Oren would have questions about these changes, and I'd like to give him something more useful than hearsay. People may thank the Guardian for their recovery; we can respect that without deciding we know its cause.”
 
 **Patient A:** “I was walking sooner than the healer expected. I don't know why.”
 
@@ -132,7 +132,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q009 — An Unusual Buyer
 
-**Elara, offer:** “The teamster's account gives us a place to start. Iven Rusk buys stolen cargo from the hills. Find out what he took and who paid for it. Bring back evidence, not a body.”
+**Elara, offer:** “The teamster's account gives us a place to start. Iven Rusk buys stolen cargo from the hills, and Brenna's losses seem unusually selective. Find out what he took and who paid for it. I want something that can stand before a lawful inquiry, not a body that can no longer answer questions.”
 
 **Player choice A:** “I'll recover the orders.” → **Elara:** “And the cargo if you can. Don't risk the whole village for a few crates.”
 
@@ -148,7 +148,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q010 — A Seal Without a Name
 
-**Heddan, offer:** “I can compare the metalwork, but don't mistake that for knowing who issued the order. Bring the seal to my bench.”
+**Heddan, offer:** “I can compare the metalwork, but don't mistake that for knowing who issued the order. A good smith can reproduce a fitting from a sample, and a copied seal can look as respectable as the original. Bring it to my bench; let's establish what the workmanship actually tells us.”
 
 **Heddan, inspection:** “The fitting resembles stock used by officials. That's all I can prove. Someone could have copied it.”
 
@@ -160,7 +160,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q011 — At the River Crossing
 
-**Brenna, offer:** “A caravan leaves for Stoneford today. Go with it and check the warehouse. You'll learn more from a ledger than from another fight on the road.”
+**Brenna, offer:** “A caravan leaves for Stoneford today. Nera keeps my warehouse running when I'm away, and Evin carries correspondence along the regional routes. Their records may tell us where the consignment diverged from its schedule. Go with the caravan and check the warehouse; you'll learn more from a ledger than from another fight on the road.”
 
 **Caravan leader, departure:** “We travel together and stop at the crossing. Stay close enough to hear the signal if trouble comes.”
 
@@ -184,7 +184,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q013 — The Office After Edric
 
-**Clerk Rowan Beck, offer:** “Perrin kept the payment instructions from the office transfer. We need the original and his account, with the reeve's authority.”
+**Clerk Rowan Beck, offer:** “Perrin kept the payment instructions from the office transfer after Edric died. I've seen enough official records to know how easily one missing page can change the meaning of all the others. We need the original and Perrin's account, with the reeve's authority. Mara will want to know how we obtained both.”
 
 **Perrin, questioned:** “I copied the order as it was given. The office had changed hands after Edric died. I didn't choose who signed it.”
 
@@ -207,7 +207,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q014 — The Quarry Bell (optional)
 
-**Joss, offer:** “The Greyfall shift should have returned with the evening bell. The tally's missing too. I need the crew found before anyone starts calling this sabotage.”
+**Joss, offer:** “The Greyfall shift should have returned with the evening bell. The tally's missing too. Every hour that passes, somebody's family comes to the gate asking whether we've heard anything. I need the crew found before anyone starts calling this sabotage. Let's account for the people first.”
 
 **Player:** “Where did they last work?”
 
@@ -240,7 +240,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q016 — The Warehouse Night Watch (optional)
 
-**Brenna, offer:** “Tools have gone missing from the warehouse. The watch saw movement after closing, but I won't accuse our own workers without proof.”
+**Brenna, offer:** “Tools have gone missing from the warehouse. Nera knows what should be on the shelves, and the watch saw movement after closing. But a worker with a key is not necessarily a thief. Check the loss record and keep watch tonight; I'd rather catch the person responsible than poison the trust we've built here.”
 
 **Player:** “What do you need?”
 
@@ -254,7 +254,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q017 — The Long Way Home (optional)
 
-**Elara, offer:** “A section of the caravan has finally been recovered. Their usual road is still blocked. Can you help them bring the remaining supplies home?”
+**Elara, offer:** “A section of the caravan has finally been recovered. Their usual road is still blocked, and some of those drivers have had more than enough trouble for one journey. Help them bring the remaining supplies home by the safer route. Millhaven needs its people back as much as it needs the cargo.”
 
 **Caravan driver:** “We'll take the longer route. I'd rather arrive late with everyone than gamble on the old crossing.”
 
