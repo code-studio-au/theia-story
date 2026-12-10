@@ -80,11 +80,11 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 ## Q024 — Bread and Barracks
 
-**Quartermaster, offer / scene:** “The barracks are short of bread. Not because of a secret plot—because a wagon broke down and someone counted tomorrow's delivery as today's.”
+**Quartermaster Edwin Shaw, offer / scene:** “The barracks are short of bread. Not because of a secret plot—because a wagon broke down and someone counted tomorrow's delivery as today's.”
 
 **Player:** “What can I do?”
 
-**Quartermaster, response:** “Check the depot and arrange a temporary supply. Soldiers still have to eat while the clerks argue.”
+**Quartermaster Edwin Shaw, response:** “Check the depot and arrange a temporary supply. Soldiers still have to eat while the clerks argue.”
 
 **Completion:** “The kitchens are stocked. Thank you for treating an ordinary shortage as worth fixing.”
 
