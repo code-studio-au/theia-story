@@ -169,3 +169,8 @@ The working assignments above are now propagated into the Human, Aelari and Korr
 
 ### Shared campaign identity reconciliation (11 December 2026)
 See [shared register](Covenant_20_40_Zone_NPC_Register.md#shared-contact-identity-pass--11-december-2026-working) for nine new working identities and reuse of Lieutenant Corra Baines. Q035 Amabel Cross (registration only); Q041 Ellis Fenner; Q052 Brokka Stoneledger; Q061/Q108 Julian Rook; Q082 Mereth Vale; Q084 Thal'oren; VC03 Elin Marsh; VC05 Roderic Dane; VC-S02 Harlan Finch. The shared register supersedes affected generic labels; existing quest endpoints and canonical revelations are unchanged. Q150 and Q180 remain archive and collective actors rather than fictitious individual contacts. Full supporting cast, service roster, name collision review and runtime binding remain open.
+
+
+## Settlement population and services
+
+[Working Covenant settlement population register](Covenant_Settlement_Population_Register.md) — service anchors and ambient routines for all twelve racial zones, Tidehold, Northwatch Landing and Lantern Redoubt. Proposed names and service functions are not runtime assignments or canon approval.
