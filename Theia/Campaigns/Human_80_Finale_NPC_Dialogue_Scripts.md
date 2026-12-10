@@ -163,7 +163,7 @@
 
 ## Q184 — The Road Home (race-specific shared epilogue)
 
-**Creator-locked structure:** One Q184 completion and reward structure, with different homeland and familiar NPCs for each Covenant race. Select the variant for the player's race. The Human and Aelari homecoming structures are approved. Dwarf and Korrath variants remain WORKING.
+**Creator-locked structure:** One Q184 completion and reward structure, with different homeland and familiar NPCs for each Covenant race. Select the variant for the player's race. All four homecoming structures are creator-approved; Dwarven and Korrath dialogue approved 11 December 2026.
 
 ### Human variant — Elara in Millhaven
 
@@ -196,9 +196,9 @@
 
 **Dialogue status:** Review draft. The homecoming stays with the player’s local relationships. Confidential finale details remain private.
 
-### Dwarven variant — Torven in Orndal (WORKING)
+### Dwarven variant — Torven in Orndal (APPROVED)
 
-Return to the established homeland community after both Q183 reports. Proposed contact and meeting place: Torven at the reclaimed hold's public entrance. No additional quest or reward.
+Return to the established homeland community after both Q183 reports. Approved contact and meeting place: Torven at the reclaimed hold's public entrance. No additional quest or reward.
 
 **Torven, opening:** “When we walked those empty galleries, I thought I might leave Orndal for good. Dagna's forge is busy again, and I still have work of my own. The Shaper teaches us to value what our hands make, but it was the people here who gave me a reason to stay. I wondered when you might see the hold again.”
 
@@ -214,9 +214,9 @@ Return to the established homeland community after both Q183 reports. Proposed c
 
 **In progress (objective journal, not spoken):** Both Q183 reports must be acknowledged before this conversation. Conversation completes Q184; any later visit to the forge is optional. No magical Deepsteel or public disclosure of restricted evidence.
 
-### Korrath variant — Urodan in First Highlands (WORKING)
+### Korrath variant — Urodan in First Highlands (APPROVED)
 
-Proposed contact: Urodan at an established village gathering place. Return after both Q183 reports. The conversation alone completes Q184.
+Approved contact: Urodan at an established village gathering place. Return after both Q183 reports. The conversation alone completes Q184.
 
 **Urodan, opening:** “When we kept the old warning in Drom Kar, we did not settle every argument among our people. Tarek taught us the worth of asking what a record can actually prove. The Keeper's traditions ask us to remember, not to pretend that every elder has the same answer. I wonder what questions the road has left you.”
 
@@ -230,7 +230,7 @@ Proposed contact: Urodan at an established village gathering place. Return after
 
 **Completion:** “Sit with us. There is time to listen before we ask you to speak.”
 
-**In progress (objective journal, not spoken):** Both Q183 reports must be acknowledged before this conversation. No compulsory ritual, judgment on Vorrath exile or disclosure of the restricted finale reports. Exact meeting site remains working.
+**In progress (objective journal, not spoken):** Both Q183 reports must be acknowledged before this conversation. No compulsory ritual, judgment on Vorrath exile or disclosure of the restricted finale reports. Exact placement within the village remains implementation work.
 
 ## Mandatory final-scene sequencing
 
