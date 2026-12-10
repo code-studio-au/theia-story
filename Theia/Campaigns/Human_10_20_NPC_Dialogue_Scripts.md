@@ -8,7 +8,7 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 ## Q018 — An Investigator's Standard
 
-**Mara, offer / scene:** “You brought a sealed case from Stoneford. That earns you a hearing, not a conclusion. Tell me which parts you witnessed and which came from someone else.”
+**Mara, offer / scene:** “You brought a sealed case from Stoneford, and Elara has put her name behind your introduction. I respect her judgment, but an introduction earns you a hearing, not a conclusion. Tell me which parts you witnessed and which came from someone else. We will build the case from what can be established.”
 
 **Player:** “I followed the records here.”
 
@@ -16,7 +16,6 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “The courier and warehouse copies agree where they should. I'll request restricted archive access. Don't call this a royal conspiracy yet.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q019 — Dates in the Register
 
@@ -28,11 +27,10 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “The dates are authenticated. What they mean is Mara's question, not mine.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q020 — The King's Confidence
 
-**Aldren, offer / scene:** “Edric believed there was still a path to peace. I sent him to find it. He never came home.”
+**Aldren, offer / scene:** “Edric believed there was still a path to peace. We did not always agree, but I trusted him to tell me what I did not wish to hear. I sent him to the delegation, and he never came home. The Guardian is honoured in this court; I have spent long evenings asking what protection meant to a man I sent beyond it. But I need evidence now, not consolation.”
 
 **Player:** “You trusted him.”
 
@@ -40,7 +38,6 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “Cassian will help you examine the military correspondence. Be careful: doubt can do as much damage as a false accusation.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q021 — A Convenient Suspect
 
@@ -52,7 +49,6 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “You've checked the logs. Tell Mara what they show, even if it makes an easier story harder to tell.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q022 — Before the Request
 
@@ -64,11 +60,10 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “Three independent details disagree with the official account. Now we have grounds to pursue the payments.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q023 — The Clerk's Queue
 
-**Lysa, offer / scene:** “The public index is a mess. People need it for births, debts, inheritances. It matters even when no royal investigation is underway.”
+**Lysa, offer / scene:** “The public index is a mess. Last week a family needed a record of inheritance, and the clerk could not find the correct entry. Births, debts, names: ordinary lives disappear into a badly kept index. Mara may need the royal registers, but I won't neglect the public ones while her case proceeds.”
 
 **Player:** “I'll repair the references.”
 
@@ -76,11 +71,10 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “Good work. The public can find their own records again.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q024 — Bread and Barracks
 
-**Quartermaster Edwin Shaw, offer / scene:** “The barracks are short of bread. Not because of a secret plot—because a wagon broke down and someone counted tomorrow's delivery as today's.”
+**Quartermaster Edwin Shaw, offer / scene:** “The barracks are short of bread. Not because of a secret plot—because a wagon broke down and someone counted tomorrow's delivery as today's. Oswin's stall is busy enough without the garrison descending on it and buying everything. Check the depot and help arrange a supply that won't leave the market empty.”
 
 **Player:** “What can I do?”
 
@@ -88,7 +82,6 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “The kitchens are stocked. Thank you for treating an ordinary shortage as worth fixing.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q025 — A Witness's Own Words
 
@@ -100,7 +93,6 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “That account stands on its own. Whether it supports our theory is a separate matter.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q026 — The Walls Outside Court
 
@@ -112,7 +104,6 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “You cleared the approach. The people using it won't care who gave the order.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q027 — The Price of an Office
 
@@ -124,7 +115,6 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “The payments and testimony corroborate one another. Aldren must see this privately.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q028 — A Warrant, Not a Challenge
 
@@ -136,7 +126,6 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “He escaped through a concealed passage. Mara has my warrant to bring him back alive.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q029 — Before the Hidden Passage
 
@@ -148,7 +137,6 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “The exits are safe and the copies are lodged. We can enter.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q030 — The Hidden Passage
 
@@ -160,11 +148,10 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “Cassian is in custody and the dispatches are secure. Edric's death will not be explained away by a convenient corpse.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q031 — The Commission
 
-**Aldren, offer / scene:** “You brought Cassian back alive. That matters. I cannot undo what happened to Edric, but I can make sure the inquiry continues.”
+**Aldren, offer / scene:** “You brought Cassian back alive. That matters. Our oldest traditions remember the Judge, and whatever grief I carry, a verdict is not mine to replace with vengeance. I cannot undo what happened to Edric, but I can make sure the inquiry continues. Elara should hear the terms of your commission from you, not through court gossip.”
 
 **Player:** “Where does the trail lead?”
 
@@ -184,7 +171,6 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion evidence:** Confirm lawful custody and removal from office, receive Aldren's limited warrant, and report its terms to Elara. This does not absolve the Dominion or end the war.
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q032 — After the Arrest
 
@@ -196,7 +182,6 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “You've given them answers. That's more than most expected.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q033 — The Watch Restored
 
@@ -208,11 +193,10 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “The watch has it from here. You don't have to keep solving Millhaven's problems for us.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Q034 — A Village Still Working
 
-**Brenna, offer / scene:** “The village needs a delivery more than a celebration. We can send supplies to the farms or the healing house first. Both will get them; you can help decide the order.”
+**Brenna, offer / scene:** “The village needs a delivery more than a celebration. Nell has the stock ready, Tomas says the farms are waiting, and Anwen has her own list at the healing house. We can send supplies to either first. Both will get them; the choice is how we arrange the work.”
 
 **Player:** “The healing house first.”
 
@@ -220,7 +204,6 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Completion:** “A royal investigation ended, and we're still loading wagons. That's how I like it.”
 
-**In-progress:** “Finish the evidence or service we've agreed on. If the situation changes, come back and tell me.”
 
 ## Mandatory scene notes
 
