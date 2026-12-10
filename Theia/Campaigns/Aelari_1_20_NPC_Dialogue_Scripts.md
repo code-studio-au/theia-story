@@ -106,11 +106,11 @@
 
 **Scene and objectives:** Scout the fork, deal with the predator near the fold and drive each scattered group back through the open gate.
 
-**Shepherd, offer:** “They’ve split between the tracks. Check the lower fold before you push them that way.”
+**Elarin, offer:** “They’ve split between the tracks. Check the lower fold before you push them that way.”
 
-**Shepherd, scene:** “Leave that gate wide. They’ll bunch up if you stand in it.”
+**Elarin, scene:** “Leave that gate wide. They’ll bunch up if you stand in it.”
 
-**Shepherd, completion:** “That’s the last of them. Hold the gate while I count.”
+**Elarin, completion:** “That’s the last of them. Hold the gate while I count.”
 
 ### AE1-B05 — Along the Old Ward Line
 
@@ -196,37 +196,37 @@
 
 **Veyrien, scene:** “If a sign sends you toward loose shale, take it down before someone trusts it.”
 
-**Packer, completion:** “I can see both markers from here. I’ll tell the next driver which way to turn.”
+**Thiriel, completion:** “I can see both markers from here. I’ll tell the next driver which way to turn.”
 
 ### AE1-R03 — What the Forest Provides
 
 **Scene and objectives:** Accompany a novice, identify similar plants by habitat, gather from a mature patch and leave its young growth in place.
 
-**Herbalist, offer:** “Take the novice with you. I want them to remember where the plants grow.”
+**Liora, offer:** “Take the novice with you. I want them to remember where the plants grow.”
 
-**Herbalist, scene:** “Tell me where you found it before you tell me what it is.”
+**Liora, scene:** “Tell me where you found it before you tell me what it is.”
 
-**Novice, completion:** “The young shoots are still there. I’ll show you the patch next time.”
+**Fenel, completion:** “The young shoots are still there. I’ll show you the patch next time.”
 
 ### AE1-R04 — Under the Slate Shelf
 
 **Scene and objectives:** Scout an approach around a fallen slate face, defeat predators below the shelf and lead both stranded workers out.
 
-**Quarry foreworker, offer:** “Two of my crew are still up there. See if the eastern track reaches them.”
+**Aereth, offer:** “Two of my crew are still up there. See if the eastern track reaches them.”
 
 **Worker, scene:** “There’s another voice up here. Don’t go back with just me.”
 
-**Foreworker, completion:** “Both accounted for. Stay for a drink while I close the track.”
+**Aereth, completion:** “Both accounted for. Stay for a drink while I close the track.”
 
 ### AE1-R05 — The Ridgewatch Night Watch
 
 **Scene and objectives:** On a dusk patrol, check the pens, relight the post lamp and secure the gate struck open by livestock.
 
-**Watchkeeper, offer:** “Take the upland circuit. If the post is dark, light it before you go past.”
+**Seryn, offer:** “Take the upland circuit. If the post is dark, light it before you go past.”
 
-**Watchkeeper, scene:** “The lamp tells people there’s someone here. Light it first.”
+**Seryn, scene:** “The lamp tells people there’s someone here. Light it first.”
 
-**Watchkeeper, completion:** “Gate’s holding, lamp’s lit. I’ll take the next round.”
+**Seryn, completion:** “Gate’s holding, lamp’s lit. I’ll take the next round.”
 
 ### AE1-R06 — The Healer’s Round
 
@@ -356,11 +356,11 @@
 
 **Scene and objectives:** Trace the existing channels to a stuck gate. Free it and rebalance the flow, then inspect the dry and waterlogged beds.
 
-**Nursery cultivator, offer:** “One tray’s dry and the other’s standing in water. Walk the channels before you touch the gate.”
+**Nelari, offer:** “One tray’s dry and the other’s standing in water. Walk the channels before you touch the gate.”
 
-**Cultivator, scene:** “Open it a finger’s width. I want a drink for those roots, not a bath.”
+**Nelari, scene:** “Open it a finger’s width. I want a drink for those roots, not a bath.”
 
-**Cultivator, completion:** “That’s enough. Come back when the seedlings are ready to move.”
+**Nelari, completion:** “That’s enough. Come back when the seedlings are ready to move.”
 
 ## Encounter and state handoffs
 
