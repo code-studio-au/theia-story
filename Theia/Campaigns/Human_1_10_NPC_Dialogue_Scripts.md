@@ -84,13 +84,13 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q005 — The Fence at Dawn (optional)
 
-**Farm steward, offer:** “The fence went down overnight. Animals got in and the livestock scattered. Could you clear the pasture while we repair it?”
+**Steward Martin Hale, offer:** “The fence went down overnight. Animals got in and the livestock scattered. Could you clear the pasture while we repair it?”
 
-**Player choice:** “I'll help.” → **Steward:** “Good. Keep the animals away from the workers.”
+**Player choice:** “I'll help.” → **Steward Martin Hale:** “Good. Keep the animals away from the workers.”
 
-**Steward, progress:** “The pasture isn't safe until the fence stands and the predators are gone.”
+**Steward Martin Hale, progress:** “The pasture isn't safe until the fence stands and the predators are gone.”
 
-**Steward, completion:** “That's a night's worry lifted. Tell Elara we can use the field again.”
+**Steward Martin Hale, completion:** “That's a night's worry lifted. Tell Elara we can use the field again.”
 
 ## Q006 — Seed Before Winter (optional)
 
@@ -170,21 +170,21 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q012 — Three Books
 
-**Local correspondent, offer:** “Stock book, courier docket, warehouse tally. One shipment appears in all three, but the dates and quantities don't agree. Find the contradiction.”
+**Clerk Rowan Beck, offer:** “Stock book, courier docket, warehouse tally. One shipment appears in all three, but the dates and quantities don't agree. Find the contradiction.”
 
-**Player choice A:** “Could be a copying mistake.” → **Correspondent:** “Could be. That's why we compare all three.”
+**Player choice A:** “Could be a copying mistake.” → **Clerk Rowan Beck:** “Could be. That's why we compare all three.”
 
-**Player choice B:** “Someone falsified them.” → **Correspondent:** “Maybe. Evidence first, accusation afterward.”
+**Player choice B:** “Someone falsified them.” → **Clerk Rowan Beck:** “Maybe. Evidence first, accusation afterward.”
 
 **Incorrect comparison:** “Look again. Two records agree on the dispatch date. Which one doesn't?”
 
 **Correct comparison:** “There it is. The goods were signed out before they were supposedly received.”
 
-**Correspondent, completion:** “Now we have something that can be independently checked. Perrin handled the transfer paperwork.”
+**Clerk Rowan Beck, completion:** “Now we have something that can be independently checked. Perrin handled the transfer paperwork.”
 
 ## Q013 — The Office After Edric
 
-**Correspondent, offer:** “Perrin kept the payment instructions from the office transfer. We need the original and his account, with the reeve's authority.”
+**Clerk Rowan Beck, offer:** “Perrin kept the payment instructions from the office transfer. We need the original and his account, with the reeve's authority.”
 
 **Perrin, questioned:** “I copied the order as it was given. The office had changed hands after Edric died. I didn't choose who signed it.”
 
@@ -192,7 +192,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 **Player choice B:** “Why keep a copy?” → **Perrin:** “Because I knew someone would ask later. I didn't expect it to be you.”
 
-**Correspondent, referral handoff:** “This belongs in Valecrown. Elara can introduce you to Mara Thorne. She'll know what to do with a record like this.”
+**Clerk Rowan Beck, referral handoff:** “This belongs in Valecrown. Elara can introduce you to Mara Thorne. She'll know what to do with a record like this.”
 
 **Q013 completion boundary:** Obtain Elara's introduction to Mara after the payment evidence and authorized interview. The correspondent's referral is not final completion.
 
@@ -223,7 +223,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q015 — One Bridge, Two Claims (optional)
 
-**Stoneford reeve, offer:** “The crossing's damaged. The miller needs grain moved; the merchant needs supplies across. Each has a fair claim and neither can cross an unsafe bridge.”
+**Reeve Agnes Holt, offer:** “The crossing's damaged. The miller needs grain moved; the merchant needs supplies across. Each has a fair claim and neither can cross an unsafe bridge.”
 
 **Miller:** “If we wait, the flour waits with us. Families won't thank us for a tidy ledger.”
 
@@ -232,9 +232,9 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 **Player choice A:** “Prioritise the mill's immediate needs.”
 **Player choice B:** “Prioritise delivery of repair supplies.”
 
-**Reeve, response:** “I'll record the order you chose. We still owe both sides a safe crossing.”
+**Reeve Agnes Holt, response:** “I'll record the order you chose. We still owe both sides a safe crossing.”
 
-**Reeve, completion:** “The supports have been checked and the crossing is open. Neither claim was forgotten. That's what a useful decision looks like.”
+**Reeve Agnes Holt, completion:** “The supports have been checked and the crossing is open. Neither claim was forgotten. That's what a useful decision looks like.”
 
 **Completion evidence:** Inspect damage, hear both parties, record local work order, secure repair needs and reopen a safe ordinary crossing. Choice changes acknowledgement, not permanent denial of either service.
 
