@@ -8,7 +8,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q104 — Mara
 
-**Opening:** “The peace conference ended with two dead delegations and a war that never recovered. We're going to examine what happened, not decide who deserves to be hated.”
+**Opening:** “The peace conference ended with two dead delegations and a war that never recovered. For Aldren it was a personal loss; for families across both alliances it became another reason to expect their children to fight. We're going to examine what happened, not decide who deserves to be hated.”
 
 **Player:** “Where do we begin?”
 
@@ -16,7 +16,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The first account is preserved. Now we need the other side's version.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q105 — Sel'ora
 
@@ -28,11 +27,10 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The contradictions are real. We cannot resolve them by choosing the version we prefer.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q106 — Mara
 
-**Opening:** “Edric's final letters are still in Valecrown. Aldren has read them many times, but grief is not the same as an investigation.”
+**Opening:** “Edric's final letters are still in Valecrown. Aldren has read them many times. I know how carefully the royal office preserves his memory, but grief is not the same as an investigation. We owe Edric the same standard of evidence we would owe a stranger.”
 
 **Player:** “Did Edric expect violence?”
 
@@ -40,7 +38,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The correspondence confirms his intentions. It does not tell us who planned the attack.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q107 — Mara
 
@@ -52,7 +49,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “He came as a delegate and died there. That loss gave the Dominion a deeply personal reason for vengeance.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q108 — Agent Julian Rook (working identity)
 
@@ -64,7 +60,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “You returned with the copies. We can compare them without claiming the Dominion approved our investigation.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q109 — Mara
 
@@ -76,7 +71,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The timing leaves a narrow window. Someone used it.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q110 — Mara
 
@@ -88,11 +82,10 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The planted clues share a source. This was designed to make both sides certain of the other's guilt.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q111 — Darian
 
-**Opening:** “The witness has stayed hidden for years. If they agree to speak, we get them out safely before asking for a full account.”
+**Opening:** “The witness has stayed hidden for years. Elara taught me that a patrol is responsible for the people in its care, not just the work written on its orders. If this witness agrees to speak, we get them out safely before asking for a full account.”
 
 **Player:** “What if they refuse?”
 
@@ -100,7 +93,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “They're safe, and Mara has their statement. That's enough for now.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q112 — Mara
 
@@ -112,7 +104,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The ledgers point to a common organizer. We need to verify the location before acting.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q113 — Sera
 
@@ -124,7 +115,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The house was a decoy. The genuine trail is harder to follow, which makes it more credible.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q114 — Oth'varen
 
@@ -136,7 +126,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The attribution is independently verified. We can confront her without relying on my memory alone.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q115 — Su'vareth
 
@@ -148,7 +137,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “Oth'varen, afterward: Su'vareth is dead. Her work will outlive her unless we understand the orders she left behind.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q116 — Mara
 
@@ -160,11 +148,10 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The warnings are sent. We still need to translate the oldest terms.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q117 — Aldren
 
-**Opening:** “You have brought evidence that Edric was murdered to make peace impossible. I want the truth entered into our records.”
+**Opening:** “You have brought evidence that Edric was murdered to make peace impossible. He was my counsellor, and the years since his death have not made his absence smaller. The Guardian is honoured in our halls, but remembrance alone cannot put right a false record. I want the truth entered into it, even where it challenges what my own crown believed.”
 
 **Player:** “Will this end the war?”
 
@@ -172,7 +159,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The record is corrected. I will not claim justice is complete because we have named one conspirator.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q118 — Oth'varen
 
@@ -184,7 +170,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “Take the destination to Sera now. We have enough to act without waiting for perfect understanding.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q119 — Sera
 
@@ -196,7 +181,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The shipment is real. The next investigation begins at the Anchor.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q120 — Sera
 
@@ -208,7 +192,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The signals are linked. This is not an isolated fault.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q121 — Nessa
 
@@ -220,7 +203,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The installers are gone. The modifications can be examined.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q122 — Sera
 
@@ -232,7 +214,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The command chain is preserved. We can follow its supply routes.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q123 — Nessa
 
@@ -244,11 +225,10 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The supplies converge on a fortified relay. Now we know where to look.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q124 — Garrick
 
-**Opening:** “An outpost is under attack. Whatever you think of our politics, the people inside need a way out.”
+**Opening:** “An outpost is under attack. I've heard enough arguments in Valecrown about who bears responsibility for this war. None of them will open an evacuation route for the people inside. Whatever you think of our politics, those people need a way out.”
 
 **Player:** “I'll defend the approach.”
 
@@ -256,7 +236,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The evacuation succeeded. This was a real attack, not just another clue in a ledger.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q125 — Tarek
 
@@ -268,7 +247,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The design confirms deliberate manipulation. We still don't know the full consequence.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q126 — Sera
 
@@ -280,11 +258,10 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The pattern is clear. We should prepare the Covenant for what may follow.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q127 — Aldren
 
-**Opening:** “You are asking for soldiers, transport and supplies to investigate a threat no court can yet see.”
+**Opening:** “You are asking for soldiers, transport and supplies to investigate a threat no court can yet see. I know what those commitments mean to the households that supply them. Corven can speak for the alliance commission; I must answer for the resources of this crown. Show me why the risk is justified.”
 
 **Player:** “The evidence is consistent.”
 
@@ -292,7 +269,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “Take the warrant. Report what you learn, including what proves us wrong.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Q128 — Nessa
 
@@ -304,7 +280,6 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 **Completion:** “The teams are ready. We move on the evidence we have.”
 
-**In progress:** “Bring back the evidence or complete the agreed operation. Do not risk the case on an unverified assumption.”
 
 ## Encounter dialogue and implementation follow-up
 
