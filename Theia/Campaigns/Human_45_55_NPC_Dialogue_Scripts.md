@@ -19,7 +19,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q105 — Sel'ora
 
-**Opening:** “These copies were kept apart for generations. Neither was written for our benefit.”
+**Opening:** “These copies were kept apart for generations. One was not preserved to support the other, which makes their agreement useful and their disagreements worth examining. Mara will need the passages authenticated separately. Neither was written for our benefit.”
 
 **Player:** “Which one is true?”
 
@@ -41,7 +41,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q107 — Mara
 
-**Opening:** “The Dominion High Ruler's brother was a Great Clan chief who opposed the talks fiercely. His brother persuaded him to attend as an official delegate.”
+**Opening:** “The Dominion High Ruler's brother was a Great Clan chief who opposed the talks fiercely. His brother nevertheless persuaded him to attend as an official delegate. It is tempting to read his opposition as the whole story, but his attendance matters too. Establish his role before we draw conclusions from the records.”
 
 **Player:** “Why would he agree?”
 
@@ -52,7 +52,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q108 — Agent Julian Rook (working identity)
 
-**Opening:** “Their military archive contains the original security orders. No one inside will welcome a Covenant investigator.”
+**Opening:** “Their military archive contains the original security orders. Our earlier work on the coastal supply records established how important an independent copy can be. Mara needs the orders themselves, not a secondhand description. No one inside will welcome a Covenant investigator; this remains a hostile operation.”
 
 **Player:** “Can we ask to inspect them?”
 
@@ -63,7 +63,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q109 — Mara
 
-**Opening:** “Walk the old approach routes. I want to know who could have reached both delegations before the attack.”
+**Opening:** “Walk the old approach routes. The accounts describe movements that may have been possible in theory without being possible under the conditions recorded that day. Tarek's method of comparing a drawing with the ground is useful here. Establish who could have reached both delegations before the attack.”
 
 **Player:** “The site has changed.”
 
@@ -74,7 +74,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q110 — Mara
 
-**Opening:** “Both sides found evidence pointing toward the other. Look at the marks and the materials, not the accusations written around them.”
+**Opening:** “Both sides found evidence pointing toward the other. A person already grieving a loss can find such evidence terribly convincing. Look at the marks and materials, not the accusations written around them. We need to establish how the objects were made before we accept what they were meant to suggest.”
 
 **Player:** “They look alike.”
 
@@ -96,7 +96,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q112 — Mara
 
-**Opening:** “Payments, access orders, courier movements. Someone paid for the attack and arranged for the evidence to survive in exactly the wrong places.”
+**Opening:** “Payments, access orders, courier movements. We saw a smaller version of this problem in the Valecrown inquiry, when three records told a story no single document could establish. Someone paid for the attack and arranged for evidence to survive in exactly the wrong places. Compare the independent records.”
 
 **Player:** “Can we name them?”
 
@@ -107,7 +107,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q113 — Sera
 
-**Opening:** “The safe house is almost too convenient. Every clue leads straight to it, as though someone wanted us to find it.”
+**Opening:** “The safe house is almost too convenient. Every clue leads straight to it, and the ease of that agreement troubles me. Mara would ask whether we found the evidence because it was well hidden or because someone wanted us to find it. Examine the site without assuming its contents are an unguarded confession.”
 
 **Player:** “A trap?”
 
@@ -118,7 +118,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q114 — Oth'varen
 
-**Opening:** “I know this method. The evidence doesn't merely conceal the truth; it gives each victim a different certainty.”
+**Opening:** “I know this method. It relies on the beliefs people already carry, and on their willingness to interpret a fragment as confirmation. The evidence does not merely conceal the truth; it gives each victim a different certainty. That is why it can keep working long after the person who prepared it has gone.”
 
 **Player:** “Who arranged it?”
 
@@ -129,7 +129,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q115 — Su'vareth
 
-**Opening:** “You have gathered fragments and called them truth. I gave two nations what they were already prepared to believe.”
+**Opening:** “You have gathered fragments and called them truth. I gave two nations what they were already prepared to believe. They carried the accusations to their own halls, repeated them to their own children, and called their anger a duty to the dead. You would like to believe that showing them a different document will undo all of that.”
 
 **Player:** “You murdered people to keep the war alive.”
 
@@ -140,7 +140,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q116 — Mara
 
-**Opening:** “These instructions were written to continue after Su'vareth's death. She expected the possibility of failure.”
+**Opening:** “These instructions were written to continue after Su'vareth's death. She expected the possibility of failure, and arranged her work so that others could carry it forward. Her defeat matters, but it does not release us from examining the operations she left behind. Preserve the orders and establish where they lead.”
 
 **Player:** “What are they directing?”
 
@@ -162,7 +162,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q118 — Oth'varen
 
-**Opening:** “This term is older than the orders around it. Veilbreaker. The instructions point to a particular Anchor installation.”
+**Opening:** “This term is older than the orders around it: Veilbreaker. I recognise the word, but recognition is not knowledge of the present operation. Su'vareth's recovered instructions point to a particular Anchor installation. We must establish what they intended to do there before we claim to understand the plan.”
 
 **Player:** “Did you know about this plan?”
 
@@ -173,7 +173,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q119 — Sera
 
-**Opening:** “Oth'varen's translation gives us a site and a delivery schedule. We'll verify both before moving anyone into danger.”
+**Opening:** “Oth'varen's translation gives us a site and a delivery schedule. Julian's intelligence and Tarek's measurements give us ways to check those details independently. We will verify both before moving anyone into danger. A plausible translation is useful, but we cannot ask an expedition to live or die by plausibility alone.”
 
 **Player:** “Is Veilbreaker a weapon?”
 
@@ -184,7 +184,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q120 — Sera
 
-**Opening:** “The readings are changing in several places at once. Install independent instruments so we can see whether the pattern repeats.”
+**Opening:** “The readings are changing in several places at once. We saw a related pattern earlier, but this is a new set of measurements, not proof that the same explanation holds. Install independent instruments so we can compare the changes and see whether the pattern repeats.”
 
 **Player:** “Could the Anchors be failing?”
 
@@ -195,7 +195,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q121 — Nessa
 
-**Opening:** “Unmade technicians are fitting new components at the perimeter. Stop them, but keep the equipment intact where you can.”
+**Opening:** “Unmade technicians are fitting new components at the perimeter. The researchers need to know what has changed, and that will be harder if we destroy everything in our path. Stop the work, but keep the relevant equipment intact where you can. We need both a secure site and something Sera can examine.”
 
 **Player:** “Why preserve it?”
 
@@ -206,7 +206,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q122 — Sera
 
-**Opening:** “The relay answers another station before it receives a local command. Someone is directing these changes from elsewhere.”
+**Opening:** “The relay answers another station before it receives a local command. That is a different arrangement from the isolated apparatus Brynja helped us test. Someone appears to be directing changes from elsewhere. We need to trace the response before we decide which station is actually in control.”
 
 **Player:** “Who?”
 
@@ -217,7 +217,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q123 — Nessa
 
-**Opening:** “Their convoys use the mountain routes because they expect us to watch the coast. I need the destination, not a fight with every escort.”
+**Opening:** “Their convoys use the mountain routes because they expect us to watch the coast. We have learned enough from the earlier supply investigations to know that a shipment's destination can matter more than its escort. Establish where these loads are going; I need intelligence, not a fight with every guard on the route.”
 
 **Player:** “I'll follow them.”
 
@@ -239,7 +239,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q125 — Tarek
 
-**Opening:** “These schematics show the Anchors being driven together, their resonance directed toward the original tear.”
+**Opening:** “These schematics show the Anchors being driven together, their resonance directed toward the original tear. Compare them with the earlier relay observations. We need to understand how the installations reinforce one another before deciding whether interrupting one would weaken the whole operation or make the others more dangerous.”
 
 **Player:** “Are the Anchors holding something prisoner?”
 
@@ -250,7 +250,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q126 — Sera
 
-**Opening:** “The activation clocks match across sites too far apart to influence one another by accident.”
+**Opening:** “The activation clocks match across sites too far apart to influence one another by accident. Tarek has given us the field observations; the timing records give us another way to test them. Establish whether the agreement holds across the installations before we plan a coordinated response.”
 
 **Player:** “How much time do we have?”
 
@@ -272,7 +272,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q128 — Nessa
 
-**Opening:** “We have a destination, a transport plan and teams who know their tasks. Before anyone leaves, I want the evacuation routes checked again.”
+**Opening:** “We have a destination, a transport plan and teams who know their tasks. Corven's commission does not make us immune to ordinary problems of distance and supply. Before anyone leaves, I want the evacuation arrangements checked again. Every team must know how it will leave if the operation fails.”
 
 **Player:** “We may not have time.”
 
