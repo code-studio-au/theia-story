@@ -63,7 +63,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 ## Q068 — Sera
 
-**Offer / opening scene:** “Halden is preparing the charge now. His concern is understandable: severing the connection looks like the most direct way to end the disturbance. But the diagram we are missing may tell us what else that connection supports. Without it, he cannot know whether severance is safer.”
+**Offer / opening scene:** “Halden is preparing the charge now. His concern is understandable: severing the connection looks like the most direct way to end the disturbance. But the diagram you recovered shows a safeguard his order omitted. Until he has examined it, he cannot know whether severance is safer.”
 
 **Player:** “I'll stop him.”
 
