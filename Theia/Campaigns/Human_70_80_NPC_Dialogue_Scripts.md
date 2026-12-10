@@ -4,7 +4,7 @@
 
 ## Q158 — Sera
 
-**Opening:** “The instruments register something we haven't seen before. It isn't moving like an Unmade creature, and it doesn't obey the usual resonance pattern.”
+**Opening:** “The instruments register something we haven't seen before. It isn't moving like an Unmade creature, and it doesn't obey the usual resonance pattern. After everything we learned about the Binding, I won't classify it merely by its appearance. Observe the manifestation and preserve the measurements so we can establish what has changed.”
 
 **Player:** “Is this Nhal?”
 
@@ -15,7 +15,7 @@
 
 ## Q159 — Aru'ven
 
-**Opening:** “The Shroud is withdrawing. Homes that were hidden are now visible from the outer lands. Some of our people are frightened; others have waited their whole lives to see beyond it.”
+**Opening:** “The Shroud is withdrawing. Homes that were hidden are now visible from the outer lands. Sael'eth has heard people speaking of journeys they never thought possible, while others are afraid of what may approach their homes. Both reactions are understandable. Our people must decide how to meet this change for themselves.”
 
 **Player:** “What do you need?”
 
@@ -26,7 +26,7 @@
 
 ## Q160 — Mara
 
-**Opening:** “These instructions carry Thes'var's mark. He isn't repairing the damage. He's arranging the network so Nhal's presence can hold together.”
+**Opening:** “These instructions carry Thes'var's mark. He isn't repairing the damage. He is arranging the network so Nhal's presence can hold together. The defeat of the other founders has not ended their work; we need to understand what the Architect is trying to preserve before we can decide how to oppose it.”
 
 **Player:** “Does he understand the danger?”
 
@@ -37,7 +37,7 @@
 
 ## Q161 — Sera and Oth'varen
 
-**Opening:** “Sera: The manifestation is entering the inverted field. Watch the instruments. Oth'varen: Watch what remains afterward as carefully as what disappears.”
+**Opening:** “Sera: The manifestation is entering the inverted field. Keep the independent instruments recording throughout the trial. Oth'varen: Watch what remains afterward as carefully as what disappears. A change in what we can observe may not mean the underlying essence has ceased to exist.”
 
 **Player:** “It broke apart.”
 
@@ -59,7 +59,7 @@
 
 ## Q163 — Thes'var
 
-**Opening:** “You have seen the disorder left by a broken Binding. I can give what emerges a stable form, a direction. You call that surrender because you fear what comes next.”
+**Opening:** “You have seen the disorder left by a broken Binding. You know that destruction cannot give the world a stable future merely because it removes what you fear. I can give what emerges a coherent form and a direction. You call that surrender because you refuse to consider a future your gods did not choose.”
 
 **Player:** “You know you're helping Nhal.”
 
@@ -70,7 +70,7 @@
 
 ## Q164 — Brynja and Sera
 
-**Opening:** “Brynja: One inverted Anchor gave us a result. Several acting together might produce a much greater one. Sera: Might. We need a test that doesn't endanger a city.”
+**Opening:** “Brynja: One inverted Anchor gave us a result. Several acting together might produce a much greater one, but I won't extrapolate a workshop test into a guarantee. Sera: Agreed. We need a bounded trial that tells us how the stations interact without endangering a city.”
 
 **Player:** “Can we synchronize them?”
 
@@ -81,7 +81,7 @@
 
 ## Q165 — Sera
 
-**Opening:** “We have evidence, uncertainty and a narrowing window. The Guardians must decide whether to prepare the network for coordinated inversion.”
+**Opening:** “We have evidence, uncertainty and a narrowing window. Brynja has shown us what the machinery may tolerate, and Oth'varen has explained what the trials suggest about the manifestation. The Guardians must decide whether to prepare the network for coordinated inversion. We cannot make that decision by ignoring either the evidence or its limits.”
 
 **Player:** “Would you approve it?”
 
@@ -92,7 +92,7 @@
 
 ## Q166 — Nessa
 
-**Opening:** “Thes'var's facility has approaches we can scout without committing the whole expedition. We need to know where the defenses are and how we'll get people out.”
+**Opening:** “Thes'var's facility has approaches we can scout without committing the whole expedition. I want to know where the defenses are, what our teams must carry and how we will get them out. The researchers have a difficult enough task without being asked to improvise their own evacuation.”
 
 **Player:** “Are we accepting his invitation?”
 
@@ -180,7 +180,7 @@
 
 ## Q172 — Tarek
 
-**Opening:** “This junction is vulnerable. If its alignment changes under load, the safe controls may not be enough to correct it.”
+**Opening:** “This junction is vulnerable. The measurements Brynja and I have compared suggest that a change under load could exceed the reach of the safe controls. We need to identify and prepare for the weakness as far as the evidence permits. We cannot assume the final operation will behave exactly like a trial.”
 
 **Player:** “Can we strengthen it?”
 
@@ -191,7 +191,7 @@
 
 ## Q173 — Sera
 
-**Opening:** “This is our last bounded test. No full activation. No heroic improvisation if a reading goes wrong.”
+**Opening:** “This is our last bounded test. Tarek has the independent measurements, Brynja has assessed the supports, and the teams know the agreed limits. No full activation. If a reading goes wrong, stop rather than trying to rescue the experiment through improvisation.”
 
 **Player:** “And if it succeeds?”
 
@@ -202,7 +202,7 @@
 
 ## Q174 — Nessa
 
-**Opening:** “Every team has checked in. The ships, flight routes and gate arrangements are confirmed. We won't enter the central facility until the expedition is ready.”
+**Opening:** “Every team has checked in. The ships, fixed flight routes and restricted gate arrangements are confirmed for this operation. Corven's people and the Kel'vari custodians have each given the permissions required of them. We will not enter the central facility until the expedition is ready.”
 
 **Player:** “Then we're prepared?”
 
