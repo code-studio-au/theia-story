@@ -8,7 +8,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q104 — Mara
 
-**Opening:** “The peace conference ended with two dead delegations and a war that never recovered. For Aldren it was a personal loss; for families across both alliances it became another reason to expect their children to fight. We're going to examine what happened, not decide who deserves to be hated.”
+**Opening:** “The peace conference ended in bloodshed, with lives lost on both sides and a war that never recovered. For Aldren it was a personal loss; for families across both alliances it became another reason to expect their children to fight. We're going to examine what happened, not decide who deserves to be hated.”
 
 **Player:** “Where do we begin?”
 
@@ -96,7 +96,7 @@ Su'vareth orchestrated the Shattered Delegation, planting conflicting evidence t
 
 ## Q112 — Mara
 
-**Opening:** “Payments, access orders, courier movements. We saw a smaller version of this problem in the Valecrown inquiry, when three records told a story no single document could establish. Someone paid for the attack and arranged for evidence to survive in exactly the wrong places. Compare the independent records.”
+**Opening:** “Payments, access orders, courier movements. The Valecrown records showed us how three independent accounts can establish what no single document could prove. Someone paid for the attack and arranged for evidence to survive in exactly the wrong places. Compare the independent records.”
 
 **Player:** “Can we name them?”
 
