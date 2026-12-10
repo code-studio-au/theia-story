@@ -156,8 +156,9 @@
 
 **Completion (after both reports):** “The reports are delivered. The world is changed, not made simple.”
 
-**In progress — Kel'vari report outstanding:** “Sel'ora has not yet received the authenticated account. The Covenant cannot speak for the enclaves.”
-**In progress — Covenant report outstanding:** “The Kel'vari record is secured. Mara and Corven still require their own report.”
+**In progress — neither report delivered:** “Two independent accounts remain to be delivered. Neither audience can speak for the other.”
+**In progress — only Kel'vari report outstanding:** “Sel'ora has not yet received the authenticated account. The Covenant cannot speak for the enclaves.”
+**In progress — only Covenant report outstanding:** “The Kel'vari record is secured. Mara and Corven still require their own report.”
 
 **Persistence / skip:** The two acknowledgement facts are independent, durable and idempotent. Skipping dialogue or reconnecting must not erase a completed report or award completion before both reports. Q184 homecoming remains a separate follow-up.
 
