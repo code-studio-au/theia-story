@@ -19,7 +19,7 @@ A1 Boughstead 1–6; A2 Ridgewatch 7–13; A3 Sylvaren 14–20. Campaign bands f
 | AE1-B01 The Missing Press Frame | Optional | Maerin | Maerin | Cooper |
 | AE1-B02 The Orchard Ledger | Optional | Maerin | Maerin | Grower |
 | AE1-B03 A Path for the Healer | Optional | Nivelle | Nivelle | Resident |
-| AE1-B04 The Loose Flock | Optional | Shepherd | Shepherd | Shepherd |
+| AE1-B04 The Loose Flock | Optional | Elarin | Shepherd | Elarin |
 | AE1-B05 Along the Old Ward Line | Optional | Neris | Neris | Neris |
 
 ## A2 — Ridgewatch
@@ -32,10 +32,10 @@ A1 Boughstead 1–6; A2 Ridgewatch 7–13; A3 Sylvaren 14–20. Campaign bands f
 | AE1-10 The Camp She Came Back To | Main | Rhael | Rhael | Rhael |
 | AE1-11 The Road the Wagon Took | Main | Rhael | Edrin | Veyrien |
 | AE1-R01 A Bed at the Game Hall | Optional | Faerun | Faerun | Hall keeper |
-| AE1-R02 The Unmarked Spur | Optional | Veyrien | Packer | Veyrien |
-| AE1-R03 What the Forest Provides | Optional | Herbalist | Novice | Herbalist |
-| AE1-R04 Under the Slate Shelf | Optional | Quarry foreworker | Foreworker | Worker |
-| AE1-R05 The Ridgewatch Night Watch | Optional | Watchkeeper | Watchkeeper | Watchkeeper |
+| AE1-R02 The Unmarked Spur | Optional | Veyrien | Thiriel | Veyrien |
+| AE1-R03 What the Forest Provides | Optional | Liora | Fenel | Liora |
+| AE1-R04 Under the Slate Shelf | Optional | Aereth | Aereth | Worker |
+| AE1-R05 The Ridgewatch Night Watch | Optional | Seryn | Watchkeeper | Seryn |
 | AE1-R06 The Healer’s Round | Optional | Thaelis | Thaelis | Thaelis |
 
 ## A3 — Sylvaren
@@ -53,7 +53,7 @@ A1 Boughstead 1–6; A2 Ridgewatch 7–13; A3 Sylvaren 14–20. Campaign bands f
 | AE1-S02 A Table Below | Optional | Lethiel | Lethiel | Ilyen |
 | AE1-S03 Carts in the Footlane | Optional | Edrin | Rennel | Carter |
 | AE1-S04 The Proper Road | Optional | Rennel | Edrin | Ilyen |
-| AE1-S05 The Water Gate | Optional | Nursery cultivator | Cultivator | Cultivator |
+| AE1-S05 The Water Gate | Optional | Nelari | Nelari | Cultivator |
 
 ## Contact-to-quest index (dialogue aliases)
 
@@ -69,19 +69,18 @@ A1 Boughstead 1–6; A2 Ridgewatch 7–13; A3 Sylvaren 14–20. Campaign bands f
 - **Cooper:** AE1-B01
 - **Grower:** AE1-B02
 - **Resident:** AE1-B03
-- **Shepherd:** AE1-B04
+- **Elarin:** AE1-B04
 - **Thaelis:** AE1-07, AE1-08, AE1-R06
 - **Saela:** AE1-08, AE1-14, AE1-15, AE1-18
 - **Edrin:** AE1-11, AE1-12, AE1-13, AE1-16, AE1-S03, AE1-S04
 - **Veyrien:** AE1-11, AE1-R02
 - **Hall keeper:** AE1-R01
-- **Packer:** AE1-R02
-- **Herbalist:** AE1-R03
-- **Novice:** AE1-R03
-- **Quarry foreworker:** AE1-R04
-- **Foreworker:** AE1-R04
+- **Thiriel:** AE1-R02
+- **Liora:** AE1-R03
+- **Fenel:** AE1-R03
+- **Aereth:** AE1-R04
 - **Worker:** AE1-R04, AE1-S01
-- **Watchkeeper:** AE1-R05
+- **Seryn:** AE1-R05
 - **Sireth:** AE1-12
 - **Lethiel:** AE1-13, AE1-S01, AE1-S02
 - **Trapper:** AE1-13
@@ -89,7 +88,6 @@ A1 Boughstead 1–6; A2 Ridgewatch 7–13; A3 Sylvaren 14–20. Campaign bands f
 - **Ilyen:** AE1-S02, AE1-S04
 - **Rennel:** AE1-S03, AE1-S04
 - **Carter:** AE1-S03
-- **Nursery cultivator:** AE1-S05
-- **Cultivator:** AE1-S05
+- **Nelari:** AE1-S05
 
-Lethiel and Rennel are working names. Role-only contacts (shepherd, herbalist, novice, packer, foreworker, watchkeeper and cultivator) are not assigned invented names. The three cubs and mother bear are encounter/story entities, not quest givers. Q184 homecoming contact remains Talan.
+Lethiel and Rennel are working names. Seven working contact names have been assigned to six optional quests; pending final canon review. The three cubs and mother bear are encounter/story entities, not quest givers. Q184 homecoming contact remains Talan.
