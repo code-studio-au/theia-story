@@ -194,7 +194,7 @@ In armies, mages can be supports, integrated personnel and rarely exceptional ba
 **Dominion** (official name without "The", natural prose "the Dominion"):
 - **Orcs:** Warrior-created and worshipping; confederation of three **Great Clans** (never Great Houses): Drumak (Flame), Broggan (Stone), Skarn (Storm), each led by a shaman and champion. Ancient neutral grassland capital reclaimed and rebuilt jointly after the Divine War; separate from the Dominion alliance capital. See [Orc lore](Theia/Lore/Peoples/Orcs.md).
 - **Halflings:** Keeper-created, principally Seeker-worshipping; guild government, modern surface capital, ancient ancestral underground-valley cities.
-- **Vaelari:** Guardian-created elves, chiefly Seeker-worshipping; arcane leadership and postwar mountain-lake capital.
+- **Vaelari:** Guardian-created elves, chiefly Seeker-worshipping; arcane leadership and postwar mountain-lake capital. Approved homeland zones: Veltharis (lower lake basin), Thalveris (scholastic mountain terraces), Lorinthal (racial capital). See [Vaelari lore](Theia/Lore/Peoples/Vaelari.md).
 - **Vorrath:** trolls co-created by Keeper + Ascendant; chiefly Ascendant-worshipping; exiled religious civilization led by religious authorities; sacred storm-coast capital.
 
 Dominion's **High Ruler is chosen through trials**, with champions nominated by all four member civilizations. Its huge multicultural alliance capital is in the highlands.
