@@ -260,3 +260,14 @@ Under creator instruction to resolve the outstanding edge case, the editorial re
 ## 2026-12-13 — Racial campaign gameplay baseline (LOCKED)
 
 Creator-approved: all eight racial 1–20 campaigns must use meaningful combat and adventure to drive story progression, with varied enemies and objectives, exploration, discoveries, escalating danger and memorable climactic encounters. Lore should emerge primarily through action, dialogue and consequences, not extended reading or repetitive procedural tasks. Quiet civilian and character moments provide contrast. Preserve each race's cultural identity. Combat density should be comparable across races; no numerical quota or automatic rewriting of existing approved quests is implied. Existing campaigns require a separate review against this standard. The approved Vaelari escalation (Veltharis disturbances, Thalveris ruins and boss, Lorinthal containment crisis and major battle before Selrion's audience) is recorded in [Vaelari lore](Theia/Lore/Peoples/Vaelari.md). Detailed quest design and runtime implementation remain open.
+
+## 2026-12-13 — Veltharis homeland adventure (LOCKED)
+
+Creator-approved V1 narrative outline, extending rather than replacing the Vaelari foundation:
+
+- Levels 1–2: Selvaris, the main lakeside settlement, introduces civilian life through guards, farmers and artisans. Protect agricultural workers from aggressive wildlife and recover supplies from abandoned farms.
+- Levels 3–4: Vareth Quay and surrounding wetlands; missing fishing boats, aggressive aquatic predators and malfunctioning irrigation mechanisms. Rescue survivors, explore flooded passages and discover disturbances affecting magical infrastructure.
+- Levels 5–7: Lower Observatory and Ruins of Eltharis; rogue constructs, magically altered creatures and evidence of experimentation further up the mountain. A substantial underground encounter beneath the irrigation network culminates in defeating a powerful altered creature, protecting settlements and establishing a lead into Thalveris.
+- Recurring local cast: Magistrate Therion (pragmatic administrator prioritising civilian safety), Captain Veyrath (experienced local guard commander and principal military contact), Scholar Letharis (curious but responsible researcher investigating the disturbances).
+
+This is a local magical crisis, with no immediate Conclave attribution. Preserve the gradual wider campaign revelations, approved zone geography and action-driven gameplay baseline. Individual quest scripts, exact locations, enemy and boss identities, encounter tuning and runtime implementation remain open. No game assets are affected.
