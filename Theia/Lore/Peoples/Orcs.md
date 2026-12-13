@@ -8,7 +8,7 @@ up: "../Peoples and Allegiances.md"
 
 Alliance: [Dominion](../Institutions/Dominion.md).
 
-Warrior-created and worshipping; confederation of **Great Clans** (never Great Houses); postwar grassland capital.
+Warrior-created and worshipping; confederation of **Great Clans** (never Great Houses); ancient grassland capital reclaimed and rebuilt after the war.
 
 ## Cultural identity — creator-approved, 13 December 2026
 
@@ -16,43 +16,73 @@ Orcs are an ancient, sophisticated civilization with a strong martial tradition,
 
 Honour is a central cultural strength, while unwillingness to compromise when honour is challenged is a characteristic cultural vulnerability. Orcs can be intimidating and uncompromising without being inherently evil; these are cultural tendencies, not universal individual traits.
 
-This approval preserves the established Great Clan confederation, professional armies, champions, distinct clan magical traditions and historical partnership with the Halflings. Detailed customs, language, naming conventions, architecture, individual clan identities and the racial capital's proper name remain open.
+This approval preserves the established Great Clan confederation, professional armies, champions, distinct clan magical traditions and historical partnership with the Halflings. Detailed customs, vocabulary, settlement layouts and the racial capital's proper name remain open.
 
 ## Great Clan origins and confederation — creator-approved, 13 December 2026
 
 The Great Clans originated as independent Orc civilizations across the ancient grasslands during the Divine Age. They shared worship of the Warrior but maintained distinct leadership, settlements, traditions and specialities; rivalries sometimes led to wars over territory, resources and honour. Following the Second Sundering and devastation of the Divine War, surviving clans united in a permanent confederation, preserving their identities and autonomy. No single clan holds permanent hereditary supremacy over the others; confederation leadership is earned through ability, service and respect from fellow clan leaders.
 
-The modern confederation comprises six Great Clans. Their formal names, internal succession customs and confederation-wide governance procedures remain open. Their cultural specialities and dual leadership foundation are established below. Martial honour is to be a central theme explored through the Orc level 1–20 campaign; specific plot details remain open.
+The modern confederation comprises **three Great Clans**, superseding the earlier six-clan model. Martial honour is a central theme for the Orc level 1–20 campaign; specific plot details remain open.
 
-## Great Clan cultural traditions and dual leadership — creator-approved, 13 December 2026
+## Three Great Clans and homeland — creator-approved, 13 December 2026
 
-The six Great Clans are distinct spiritual and cultural traditions shaped by their ancestral homelands, relationships with nature, magic and interpretations of the Warrior's teachings. Each has a shaman as spiritual leader and custodian of ancestral wisdom, and a champion as martial leader embodying courage, strength and protection. A champion need not be a physical warrior: martial excellence can include magic, ranged combat and other disciplines. All six share Orcish identity and worship of the Warrior.
+Each Great Clan has a shaman (spiritual leader and custodian of ancestral wisdom) and a champion (martial leader and protector). Neither is inherently subordinate to the other. Champions may excel in melee, ranged combat, magic or other martial disciplines; strength alone does not establish fitness to lead. The clans share worship of the Warrior, ancestral spirituality and sacred ceremonies. Magical affinities follow Theia's existing magic system, not a separate elemental system.
 
-The approved cultural directions are listed under provisional descriptive labels (not final clan names):
+The three campaign zones form one continuous grassland homeland. The approved clan and zone names are Drumak, Broggan and Skarn. Progression bands below are planning targets, not fixed runtime gates.
 
-| Working label | Cultural and environmental identity |
-|---|---|
-| Flame Clan | Volcanic lands, fire-associated magic, smithing and endurance |
-| Stone Clan | Rocky highlands, earth-associated magic, monumental architecture and resilience |
-| Storm Clan | Exposed grasslands, wind and lightning-associated magic, mounted warriors and freedom |
-| River Clan | Fertile river valleys, water-associated magic, healing and adaptability |
-| Wild Clan | Forests, animal bonds, hunting and nature-associated magic |
-| Spirit Clan | Ancestral traditions, spiritual ceremonies, oral histories and sacred knowledge |
+| Zone | Great Clan | Target levels | Landscape |
+|---|---|---|---|
+| O1 Drumak | Flame | 1–7 | Dry golden grassland, red earth, exposed mineral deposits, rocky outcrops and seasonal streams |
+| O2 Broggan | Stone | 8–14 | Rolling grasslands, rocky escarpments and elevated plateaus |
+| O3 Skarn | Storm | 15–20 | Broad open plains, grazing herds, permanent settlements and nomadic camps |
 
-These are cultural affinities and magical traditions within Theia's established magic system, not a new elemental system or exclusive powers assigned by clan. Specific homeland boundaries, rituals, formal names, selection and succession procedures, and the confederation's overarching governance remain open. No permanent High Chief or Council of Six structure is approved by this decision.
+### Drumak — Flame Clan
+
+An ancient clan originating in the Divine Age, renowned for metalworking, craftsmanship and discipline. Their ancestors discovered mineral deposits under the plains. They regard the forge as sacred: adversity shapes an Orc as fire shapes metal. During the Divine War and Second Sundering their settlements suffered destruction; survivors forged tools, weapons and armour for rebuilding and defending the wider civilization.
+
+Communal forges, shared workshops, apprenticeships, cattle enclosures, training grounds and fire shrines characterize their settlements. Shamans preside over sacred fires, oaths, funerals and forge blessings. Champions demonstrate discipline and constructive skill as well as martial excellence.
+
+- **Champion Drogun:** veteran warrior and accomplished smith; protective, disciplined and concerned that younger Orcs confuse aggression with strength.
+- **Shaman Mogra:** respected spiritual elder; preserves ancestral teachings and forge ceremonies; believes restraint requires greater strength than anger.
+- Cultural principle: strength is measured by what one endures, creates and protects, not what one destroys.
+
+### Broggan — Stone Clan
+
+Ancient builders and defenders who settled elevated grasslands and built strongholds overlooking the plains. Their fortresses sheltered other clans during the Divine War; afterward they rebuilt roads, settlements and defensive walls.
+
+Stone halls, fortified bridges, quarries, monuments and watchtowers characterize their territory. Shamans preserve oral history, oaths and disputes, and mediate matters of justice. Champions are valued for steadiness and protection. Loyalty and patience are strengths; stubbornness and resistance to change are vulnerabilities.
+
+- **Champion Uldrok:** experienced commander renowned for defensive tactics and loyalty; protective but distrustful of unnecessary change.
+- **Shaman Gronda:** keeper of ancestral histories and sacred obligations; believes traditions should guide the living, not imprison them.
+- Cultural principle: true strength is standing firm when everything around you falls.
+
+### Skarn — Storm Clan
+
+Descendants of ancient nomadic Orcs, renowned for mounted travel, hunting, knowledge of the plains and survival in extreme weather. During the Divine War and Second Sundering they guided displaced Orcs to safety, carried messages and maintained supply routes. Many retain nomadic lifestyles alongside permanent settlements.
+
+Open grazing lands, riding grounds, camps and ceremonial gathering sites define their homeland. Shamans interpret natural omens, including wind and storms. Champions value decisive leadership and calculated risk. Freedom, honest competition and adaptability are strengths; recklessness is a vulnerability.
+
+- **Champion Mogdar:** charismatic mounted warrior; courageous, unconventional and independent, sometimes reckless.
+- **Shaman Zogra:** experienced traveller and keeper of oral histories; teaches that courage without wisdom is recklessness.
+- Cultural principle: true strength is having the courage to face the unknown.
+
+## Shared traditions and relations
+
+The Drumak embody discipline, Broggan endurance and Skarn courage. These are tendencies, not restrictions on professions or individual abilities. Healing, agriculture, trade, hunting, animal bonds and ancestral knowledge are shared traditions, not separate Great Clans. Smaller clans may exist without creating additional Great Clans. The former River, Wild and Spirit Great Clan concepts (Drom, Grusk and Morgun) are superseded.
+
+The three clans united after the Divine War through mutual survival, loyalty and shared values. Their agreement is sacred but has no formal proper name; ordinary references to the pact are sufficient. Each clan retains autonomy under its shaman and champion. On shared matters, leaders gather as equals on neutral ground. No permanent High Chief, monarchy or standing Council of Six is established. Temporary united military command is a working governance approach, with exact appointment and termination procedures open. Rivalries may arise from perceived recklessness, rigidity or pride. Preserve the established Halfling partnership and keep Dominion-wide government separate and open for later review.
+
+## Orc racial capital
+
+An ancient city predating the Great Clans, reclaimed and rebuilt jointly after the Divine War. It belongs equally to the three clans on neutral ancestral ground and is a sacred meeting place for ceremonies, gatherings and dispute resolution rather than a centre of centralized political authority. The city is distinct from the Dominion alliance capital.
+
+Approved concept: elevated grassland plateau, massive stone walls, heavy timber, open ceremonial courtyards and clan banners. Drumak forges and armouries, Broggan fortifications and training grounds, and Skarn riding grounds, stables and markets coexist. An ancient sanctuary to the Warrior and communal gathering grounds form the heart of the city; no royal palace. Its proper name, exact map placement (O3 vicinity is a planning concept), layout, individual settlements, secondary NPCs and detailed rituals remain open for campaign development.
 
 ## Orcish language and naming style — creator-approved, 13 December 2026
 
 Orcish naming favours a heavy, rugged, grounded sound with deep O and U vowels, hard consonants, compact syllables and deliberate rhythm. Blend rugged everyday speech with an older ceremonial register for ancestral clans, sacred places and formal traditions. Avoid overly melodic naming, excessive apostrophes and patterns that make Orcish indistinguishable from Korrath or Vorrath names.
 
-The creator favours the original rugged set with a small amount of ancient ceremonial variation. The following are reference examples only; individual clan names and mappings are not yet locked:
-
-- Original set (Flame, Stone, Storm, River, Wild, Spirit): Drumak, Broggan, Skarn, Drom, Grusk, Morgun.
-- Mixed set in the same order: Drumak, Broggan, Drazul, Ogrum, Grusk, Morgun.
-- Alternate examples: Brumok, Durgan, Zorgrund, Odrum, Grozuk, Mordun.
-- Personal-name sound examples: Brok, Uzgor, Zorbek, Bruga, Mogra, Drazna, Urgund, Drogun, Brusk, Mogdar, Uldrok, Zogra, Drumna, Burga, Gronda.
-
-This decision locks the naming aesthetic, not a complete language, vocabulary, literal etymologies, personal naming customs or final proper names.
+The creator selected Drumak, Broggan and Skarn as the three clan and zone names, and approved the six leaders named above. Other names from earlier exploratory sets are not canon clan names. The naming aesthetic does not establish a complete language, vocabulary, literal etymologies or personal naming customs.
 
 ## Notable characters
 
