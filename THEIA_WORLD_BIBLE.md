@@ -192,7 +192,7 @@ In armies, mages can be supports, integrated personnel and rarely exceptional ba
 - **Korrath:** trolls co-created by Keeper + Ascendant; chiefly Keeper-worshipping; elders' council; ancient highland capital surviving Divine War.
 
 **Dominion** (official name without "The", natural prose "the Dominion"):
-- **Orcs:** Warrior-created and worshipping; confederation of **Great Clans** (never Great Houses); postwar grassland capital.
+- **Orcs:** Warrior-created and worshipping; confederation of three **Great Clans** (never Great Houses): Drumak (Flame), Broggan (Stone), Skarn (Storm), each led by a shaman and champion. Ancient neutral grassland capital reclaimed and rebuilt jointly after the Divine War; separate from the Dominion alliance capital. See [Orc lore](Theia/Lore/Peoples/Orcs.md).
 - **Halflings:** Keeper-created, principally Seeker-worshipping; guild government, modern surface capital, ancient ancestral underground-valley cities.
 - **Vaelari:** Guardian-created elves, chiefly Seeker-worshipping; arcane leadership and postwar mountain-lake capital.
 - **Vorrath:** trolls co-created by Keeper + Ascendant; chiefly Ascendant-worshipping; exiled religious civilization led by religious authorities; sacred storm-coast capital.
