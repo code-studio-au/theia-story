@@ -22,7 +22,24 @@ This approval preserves the established Great Clan confederation, professional a
 
 The Great Clans originated as independent Orc civilizations across the ancient grasslands during the Divine Age. They shared worship of the Warrior but maintained distinct leadership, settlements, traditions and specialities; rivalries sometimes led to wars over territory, resources and honour. Following the Second Sundering and devastation of the Divine War, surviving clans united in a permanent confederation, preserving their identities and autonomy. No single clan holds permanent hereditary supremacy over the others; confederation leadership is earned through ability, service and respect from fellow clan leaders.
 
-The modern confederation comprises six Great Clans. Their individual names, specialities, internal succession customs and council procedures remain open. Martial honour is to be a central theme explored through the Orc level 1–20 campaign; specific plot details remain open.
+The modern confederation comprises six Great Clans. Their formal names, internal succession customs and confederation-wide governance procedures remain open. Their cultural specialities and dual leadership foundation are established below. Martial honour is to be a central theme explored through the Orc level 1–20 campaign; specific plot details remain open.
+
+## Great Clan cultural traditions and dual leadership — creator-approved, 13 December 2026
+
+The six Great Clans are distinct spiritual and cultural traditions shaped by their ancestral homelands, relationships with nature, magic and interpretations of the Warrior's teachings. Each has a shaman as spiritual leader and custodian of ancestral wisdom, and a champion as martial leader embodying courage, strength and protection. A champion need not be a physical warrior: martial excellence can include magic, ranged combat and other disciplines. All six share Orcish identity and worship of the Warrior.
+
+The approved cultural directions are listed under provisional descriptive labels (not final clan names):
+
+| Working label | Cultural and environmental identity |
+|---|---|
+| Flame Clan | Volcanic lands, fire-associated magic, smithing and endurance |
+| Stone Clan | Rocky highlands, earth-associated magic, monumental architecture and resilience |
+| Storm Clan | Exposed grasslands, wind and lightning-associated magic, mounted warriors and freedom |
+| River Clan | Fertile river valleys, water-associated magic, healing and adaptability |
+| Wild Clan | Forests, animal bonds, hunting and nature-associated magic |
+| Spirit Clan | Ancestral traditions, spiritual ceremonies, oral histories and sacred knowledge |
+
+These are cultural affinities and magical traditions within Theia's established magic system, not a new elemental system or exclusive powers assigned by clan. Specific homeland boundaries, rituals, formal names, selection and succession procedures, and the confederation's overarching governance remain open. No permanent High Chief or Council of Six structure is approved by this decision.
 
 ## Notable characters
 
