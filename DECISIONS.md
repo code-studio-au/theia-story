@@ -271,3 +271,22 @@ Creator-approved V1 narrative outline, extending rather than replacing the Vaela
 - Recurring local cast: Magistrate Therion (pragmatic administrator prioritising civilian safety), Captain Veyrath (experienced local guard commander and principal military contact), Scholar Letharis (curious but responsible researcher investigating the disturbances).
 
 This is a local magical crisis, with no immediate Conclave attribution. Preserve the gradual wider campaign revelations, approved zone geography and action-driven gameplay baseline. Individual quest scripts, exact locations, enemy and boss identities, encounter tuning and runtime implementation remain open. No game assets are affected.
+
+## 2026-12-13 — Vaelari level 1–20 connected homeland arc (LOCKED)
+
+Creator approved the connected three-zone adventure, extending the already locked Veltharis outline. The research originally sought to improve magical infrastructure, agriculture and civilian life. Researchers encountered an unexplained phenomenon but continued despite risks because of professional pride, ambition and academic competition. The arc progresses from civilian consequences in Veltharis, through institutional reluctance to acknowledge failure in Thalveris, to accountability in Lorinthal. This is a self-contained local crisis; no Conclave involvement is established or revealed. Scholar Letharis recurs across zones to maintain character continuity.
+
+### V2 Thalveris (8–14)
+- Levels 8–9: arrive with evidence from Veltharis; scholastic orders disagree over findings while the player defends mountain settlements against rogue constructs and altered creatures. Principal academic settlement working name: Valthren.
+- Levels 10–11: abandoned research facilities, mountain caverns, ancient elven ruins, expeditions and rescue of missing researchers; uncover evidence that experiments continued despite instability.
+- Levels 12–14: substantial underground research complex, malfunctioning constructs, unstable manifestations and a major encounter against an escaped experimental guardian. A regional disaster is averted; records point to continued related research in Lorinthal.
+- Proposed local cast for detailed development: Archmagister Velrion (ambitious advocate of calculated risk), Scholar Serathis (questions safety), Commander Thalren (protects settlements and expeditions). Preserve non-villainous intellectual disagreement. Optional hunting, missing caravans and ruin exploration provide variety.
+
+### V3 Lorinthal (15–20)
+- Levels 15–16: bring evidence to the racial capital; institutional reluctance gives way to visible disturbances. Assist the city guard, protect citizens and investigate damaged infrastructure.
+- Levels 17–18: discover continued research in sealed chambers beneath the city; restricted precincts, underground archives, combat and rescue missions.
+- Levels 19–20: catastrophic containment failure threatens part of the capital. Fight alongside the guard against magical creatures and rogue constructs, then descend into the research complex for the final confrontation.
+- Proposed local cast for detailed development: High Magister Vaelthron (also rendered Velthron in spoken outline; final spelling to confirm), Commander Serynth, and existing canon First Archon Selrion.
+- Following the final battle, Selrion recognizes the player's achievements, acknowledges institutional failures and demands greater oversight, without condemning knowledge or abandoning research outright. The thematic resolution is responsibility for the consequences of discovery.
+
+The action-led gameplay baseline remains binding. Detailed quest lists, scripts, final local names and cast biographies, the nature of the unexplained phenomenon, boss identities, precise map placement, numerical encounter tuning and runtime implementation remain open. No existing approved quests or game assets are changed.
