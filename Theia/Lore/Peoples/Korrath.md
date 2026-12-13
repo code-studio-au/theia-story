@@ -40,3 +40,7 @@ The Korrath campaign is approved; see [approved arc](../../../KORRATH_LEVEL_1_20
 ## Covenant racial campaign documentation
 
 [Covenant racial 1–20 overview](../../../COVENANT_RACIAL_1_20_OVERVIEW.md) · [Korrath level 1–20 zone/NPC register](../../../Theia/Characters/Korrath_1_20_Zone_NPC_Register.md). All four Covenant homeland arcs are documented; individual source approval and implementation limits remain unchanged.
+
+## 2026-12-13 — Vorrath zone names and shared Troll language (LOCKED)
+
+Creator-approved names: Vorak Coast (levels 1–7; fishing settlements, cliff shrines, wrecks and sea caves); Tharok Reach (8–14; cliff fortresses, monasteries, pilgrim roads and storm-swept plateaus); Rath Kavor (15–20; sacred racial capital, monumental temples and fortified harbour). Korrath and Vorrath share one ancestral Troll language with regional dialects, not separate languages. Shared naming roots remain recognizable; exact vocabulary and literal etymologies are open. Exact map boundaries and local settlements remain open.
