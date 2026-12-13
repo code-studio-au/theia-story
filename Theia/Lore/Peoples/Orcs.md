@@ -41,6 +41,19 @@ The approved cultural directions are listed under provisional descriptive labels
 
 These are cultural affinities and magical traditions within Theia's established magic system, not a new elemental system or exclusive powers assigned by clan. Specific homeland boundaries, rituals, formal names, selection and succession procedures, and the confederation's overarching governance remain open. No permanent High Chief or Council of Six structure is approved by this decision.
 
+## Orcish language and naming style — creator-approved, 13 December 2026
+
+Orcish naming favours a heavy, rugged, grounded sound with deep O and U vowels, hard consonants, compact syllables and deliberate rhythm. Blend rugged everyday speech with an older ceremonial register for ancestral clans, sacred places and formal traditions. Avoid overly melodic naming, excessive apostrophes and patterns that make Orcish indistinguishable from Korrath or Vorrath names.
+
+The creator favours the original rugged set with a small amount of ancient ceremonial variation. The following are reference examples only; individual clan names and mappings are not yet locked:
+
+- Original set (Flame, Stone, Storm, River, Wild, Spirit): Drumak, Broggan, Skarn, Drom, Grusk, Morgun.
+- Mixed set in the same order: Drumak, Broggan, Drazul, Ogrum, Grusk, Morgun.
+- Alternate examples: Brumok, Durgan, Zorgrund, Odrum, Grozuk, Mordun.
+- Personal-name sound examples: Brok, Uzgor, Zorbek, Bruga, Mogra, Drazna, Urgund, Drogun, Brusk, Mogdar, Uldrok, Zogra, Drumna, Burga, Gronda.
+
+This decision locks the naming aesthetic, not a complete language, vocabulary, literal etymologies, personal naming customs or final proper names.
+
 ## Notable characters
 
 - [Captain Rukhan Graal](../../Characters/Campaign%20Cast/Captain%20Rukhan%20Graal.md) — military officer defending a Dominion coast; Needs Review.
