@@ -18,6 +18,12 @@ Honour is a central cultural strength, while unwillingness to compromise when ho
 
 This approval preserves the established Great Clan confederation, professional armies, champions, distinct clan magical traditions and historical partnership with the Halflings. Detailed customs, language, naming conventions, architecture, individual clan identities and the racial capital's proper name remain open.
 
+## Great Clan origins and confederation — creator-approved, 13 December 2026
+
+The Great Clans originated as independent Orc civilizations across the ancient grasslands during the Divine Age. They shared worship of the Warrior but maintained distinct leadership, settlements, traditions and specialities; rivalries sometimes led to wars over territory, resources and honour. Following the Second Sundering and devastation of the Divine War, surviving clans united in a permanent confederation, preserving their identities and autonomy. No single clan holds permanent hereditary supremacy over the others; confederation leadership is earned through ability, service and respect from fellow clan leaders.
+
+The modern confederation comprises six Great Clans. Their individual names, specialities, internal succession customs and council procedures remain open. Martial honour is to be a central theme explored through the Orc level 1–20 campaign; specific plot details remain open.
+
 ## Notable characters
 
 - [Captain Rukhan Graal](../../Characters/Campaign%20Cast/Captain%20Rukhan%20Graal.md) — military officer defending a Dominion coast; Needs Review.
