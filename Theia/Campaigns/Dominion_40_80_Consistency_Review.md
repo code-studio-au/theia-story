@@ -49,3 +49,7 @@ All of Q159, Q168 and Q169 open after Q156 without additional hard character-lev
 Four simplified main-chain traversals from Q091 passed without optional quests; the same legacy graph was evaluated for each race, not independent runtime routes. Sixteen small Boolean/state-table sanity checks for Q169 accepted/conversation/death cases, Q184 report combinations and level-79/80 finale readiness matched the modeled expectations; these are illustrative editorial checks, not independent engine tests, and Q169 completed-state preservation is a separate mandatory rule. No runtime validation, XP simulation, or physical route validation performed. Existing JSON unchanged under the Markdown-only scope.
 
 **Remaining before narrative sign-off:** confirm High Ruler continuity and supporting cast, approve Q106/Q108 evidence-route proposals and shared Q176 wording, then integrate approved changes. Exact map, placements, XP, runtime identifiers and production implementation may remain separately open. No game assets changed.
+
+### High Ruler approval — 15 December
+
+Draven Korr is creator-locked as the current Orc Dominion High Ruler and the same brother of the murdered Great Clan delegate. Q117's first-person account is now supported. Remaining approval scope is supporting cast, delegated authority, Q106/Q108 evidence routes and Q176 proposed dialogue. This supersedes the earlier unresolved identity/continuity status; no runtime or game asset changes.
