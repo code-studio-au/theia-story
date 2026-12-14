@@ -699,3 +699,41 @@ Steps of Ascension (approximately levels 12–14):
 - **Against the Mountain:** rescue stranded climbers during a severe storm.
 
 Zharok sincerely believes he is helping his people; his compassion is increasingly overshadowed by conviction. Preserve the established religious identity and the gradual mentor conflict. No new Conclave connection, divine intervention or magic-system rule is established. Detailed dialogue, additional NPCs, boss names, exact levels and placements, encounter mechanics and runtime implementation remain open. No game assets changed.
+
+
+## 2026-12-15 — Vorrath Rath Kavor level 15–20 quest catalogue (LOCKED)
+
+Creator explicitly approved the entire capital quest outline, completing the Vorrath homeland catalogue. Preserve the established districts, cast, gradual mentor conflict and religious identity.
+
+### Main quests (13)
+
+Ascendant's Crown and Pilgrim's Rise (approximately levels 15–16):
+1. **The Sacred Capital:** arrive in Rath Kavor and meet High Prelate Zarath.
+2. **Among the Faithful:** participate in traditional ceremonies and assist visiting pilgrims.
+3. **Defenders of Rath Kavor:** assist Commander Kharvak against dangerous creatures on the coastal approaches.
+4. **The Gathering Followers:** discover that Zharok is attracting followers who share his increasingly extreme beliefs.
+
+Stormwatch Harbour and temple districts (approximately levels 17–18):
+5. **The Wisdom of Ages:** work with Archivist Othara to uncover ancient teachings contradicting Zharok's interpretation.
+6. **A Friend Lost:** confront Zharok personally and attempt to persuade him to abandon his plans.
+7. **The Forbidden Trial:** discover preparations for an unauthorized ritual intended to test the faith of the entire capital.
+8. **The Gathering Tempest:** assist Kharvak in preparing the city's defences as conditions deteriorate.
+
+Capital crisis and Sanctum of Trials (approximately levels 19–20):
+9. **When the Heavens Break:** battle hostile creatures as a devastating storm strikes the capital.
+10. **Faith in Action:** rescue civilians alongside Sister Rathara and loyal clerics.
+11. **Into the Sanctum:** fight through the underground sanctuary to reach Zharok.
+12. **The Final Trial:** confront and defeat Zharok, ending his unauthorized ritual.
+13. **The True Meaning of Strength:** attend Zarath's ceremony reaffirming that protecting others is an expression of faith and strength.
+
+### Optional quests (6)
+- **The Harbour Beast:** hunt a legendary sea creature.
+- **The Last Pilgrimage:** help an elderly devotee fulfil a lifelong promise.
+- **Treasures of the Deep:** explore submerged ruins beneath the harbour.
+- **The Sacred Tournament:** participate in traditional martial competitions.
+- **A Family's Prayer:** reunite a family separated during the storm.
+- **The Forgotten Temple:** explore an abandoned religious sanctuary and confront its guardian.
+
+The ending is bittersweet: the player saves their homeland but loses their former mentor relationship. Vorrath society remains deeply religious and rejects Zharok's extremism, not faith itself. Zharok's ultimate fate remains open; defeat does not establish death or imprisonment. No new Conclave connection, divine intervention or magic-system rule is established.
+
+Rath Kavor has 19 approved concepts (13 main, six optional); the complete Vorrath level 1–20 catalogue is 55 concepts (37 main, 18 optional), including Vorak Coast 17 and Tharok Reach 19. Retain Dwarven authoring quality as the benchmark, not a fixed numerical cap. Detailed dialogue, additional NPCs, quest contact assignments, exact levels and placements, other boss names, encounter mechanics and runtime implementation remain open. No game assets changed.
