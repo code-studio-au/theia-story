@@ -256,7 +256,7 @@ The Guardians and Unmade may have cross-alliance agents and concealed channels, 
 - **First Elder Dromak**, Korrath leader. Replaces Korathun.
 - **First Archon Selrion**, Vaelari leader. Replaces Vaerith. Leader of the arcane council, supporter of magical inquiry, philosophical rival and former friend of Seralyth (**historical friendship must precede strict separation or be reworked**).
 
-**Approved human and Covenant rulers:** King Aldren Vaelmont is the human monarch; Corven Vaelmont is Covenant's hereditary High Ruler from a separate dynastic branch. **Working other personal names**, not user-approved final canon: dwarf High Thane Bromund Stonevein; Dominion High Ruler Draven Korr; halfling Guildmaster Tessa Brindle; Vorrath High Oracle Vashara. Keep their offices and politics consistent with confirmed institutions, but don't lock every biography.
+**Approved human and Covenant rulers:** King Aldren Vaelmont is the human monarch; Corven Vaelmont is Covenant's hereditary High Ruler from a separate dynastic branch. **Approved Dominion High Ruler:** Draven Korr (Orc), creator-locked 15 December 2026; the same High Ruler whose brother was killed in the Shattered Delegation. His office is earned through four-civilization trials, not clan inheritance. **Working other personal names**, subject to later decisions: dwarf High Thane Bromund Stonevein; halfling Guildmaster Tessa Brindle; Vorrath High Oracle Vashara. Keep their offices and politics consistent with confirmed institutions, but don't lock every biography.
 
 ## 11. Modern war and world access [CONFIRMED direction]
 
