@@ -1,10 +1,10 @@
 # Shared level-80 finale — confrontation and sequencing
 
-**Editorial reconciliation draft, 15 December 2026.** Applies equally to Covenant and Dominion; existing locked outcomes unchanged. New spoken wording is proposed, not creator-approved or performance-final. Sources: [decision ledger](../../DECISIONS.md), [canonical campaign](Human_1_80_Canonical_Campaign.md), [key scenes](Human_1_80_Key_Scenes_Branching_Dialogue.md), [cinematic timing](Human_1_80_Encounter_Barks_and_Cinematic_Timing.md), [Covenant finale](Human_80_Finale_NPC_Dialogue_Scripts.md), [Dominion finale](Dominion_70_80_Finale_NPC_Dialogue_Scripts.md).
+**Creator-approved confrontation, 15 December 2026 (LOCKED).** Applies equally to Covenant and Dominion; existing locked outcomes unchanged. The six-line exchange below is creator-approved; cinematic implementation and performance remain open. Sources: [decision ledger](../../DECISIONS.md), [canonical campaign](Human_1_80_Canonical_Campaign.md), [key scenes](Human_1_80_Key_Scenes_Branching_Dialogue.md), [cinematic timing](Human_1_80_Encounter_Barks_and_Cinematic_Timing.md), [Covenant finale](Human_80_Finale_NPC_Dialogue_Scripts.md), [Dominion finale](Dominion_70_80_Finale_NPC_Dialogue_Scripts.md).
 
 ## Q176 — shared pre-combat confrontation
 
-The existing key scene and barks feature the player and Thes'var but omit the explicitly locked exchange between the two former scholars. Insert the following shared proposed exchange before the existing player challenge and aggro line. It does not depend on optional Q169 or reveal the later sabotage.
+The following creator-approved shared exchange replaces the earlier player-only confrontation in both faction scripts, immediately before combat. It does not depend on optional Q169 or reveal the later sabotage.
 
 **Oth'varen:** “You've seen the measurements. You know inversion can break the pattern that sustains him.”
 
@@ -33,4 +33,4 @@ Transition to existing combat. Thes'var knowingly opposes the protective purpose
 
 ## Acceptance and scope
 
-Shared scene applies to both factions without separate canonical deaths, forced hostile-territory access or shared player faction cooperation. Existing cinematic scripts remain authoritative for barks and sequence where consistent; the proposed insertion fills a missing locked story beat. Confirm actor staging, audio/text accessibility, skip and retry behavior, durable Q181 death cutoff for Q169, and no completion before required objectives. No engine or asset changes. Exact dialogue approval and integration into both finale scripts remain open; do not claim a finished cinematic.
+Shared scene applies to both factions without separate canonical deaths, forced hostile-territory access or shared player faction cooperation. Existing cinematic scripts remain authoritative for barks and sequence where consistent; the approved exchange fills the missing locked story beat. Confirm actor staging, audio/text accessibility, skip and retry behavior, durable Q181 death cutoff for Q169, and no completion before required objectives. No engine or asset changes. The approved exchange is the common dialogue authority; cinematic implementation remains open.
