@@ -46,3 +46,43 @@ Preserve existing divine history, the reciprocal Korrath/Vorrath ancestry decisi
 ## 2026-12-13 — Vorrath zone names and shared Troll language (LOCKED)
 
 Creator-approved names: Vorak Coast (levels 1–7; fishing settlements, cliff shrines, wrecks and sea caves); Tharok Reach (8–14; cliff fortresses, monasteries, pilgrim roads and storm-swept plateaus); Rath Kavor (15–20; sacred racial capital, monumental temples and fortified harbour). Korrath and Vorrath share one ancestral Troll language with regional dialects, not separate languages. Shared naming roots remain recognizable; exact vocabulary and literal etymologies are open. Exact map boundaries and local settlements remain open.
+
+## 2026-12-15 — Vorrath homeland settlements, principal cast and connected finale (LOCKED)
+
+Creator approved the three-zone settlement and character proposals, extending the locked cultural foundation, zone names and shared Troll language. Preserve a self-contained, action-driven adventure about faith, endurance and wisdom, with a gradual personal conflict rather than a condemnation of Vorrath religion.
+
+### Vorak Coast (levels 1–7)
+
+- **Vornak:** fortified fishing town and main quest hub.
+- **Kareth:** smaller coastal village surrounding an ancient shrine.
+- **Cleric Zharok:** the player's spiritual mentor, initially compassionate, respected and courageous; fights alongside the player and earns their trust. His conviction that hardship builds strength gradually develops into an extreme belief in deliberately imposing suffering.
+- **Harbour Warden Torvak:** experienced coastal defender and principal local military contact; values practical action and civilian protection.
+- **Elder Uratha:** respected village elder who interprets storms and preserves ancestral traditions; teaches that faith should help people endure suffering, not deliberately create it.
+- Defend fishing communities and shrines, rescue shipwreck survivors, hunt dangerous coastal creatures, aid travellers and explore sea caves. Establish genuine relationships before Zharok's beliefs become more extreme.
+
+### Tharok Reach (levels 8–14)
+
+- **Thar Vok:** fortified monastery overlooking the ocean, main settlement and centre of religious education. Editorial spelling follows the written proposal; the spoken recap rendered the name Tharok. The zone itself remains Tharok Reach.
+- **Kharoth:** mountain pilgrimage settlement providing shelter, supplies and protection to travellers.
+- **The Steps of Ascension:** ancient sacred complex built into coastal cliffs, traditionally used for spiritual trials.
+- **High Cleric Vorath:** respected religious teacher who believes devotion must be guided by compassion.
+- **Warden Dravok:** responsible for protecting pilgrimage routes.
+- **Sister Rathara:** healer who questions increasingly dangerous trials and cares for those affected.
+- Zharok returns; show his changing beliefs gradually through dialogue, decisions and consequences. Protect pilgrims, battle mountain predators, explore ancient sanctuaries, rescue people abandoned during dangerous trials and confront creatures resulting from misused rites. A major encounter follows an unauthorized ritual going wrong at the Steps of Ascension. Zharok interprets the disaster as insufficient conviction rather than a reason for restraint, establishing the transition into Rath Kavor. Torvak's correspondence may maintain contact with ordinary coastal concerns.
+
+### Rath Kavor (levels 15–20; racial capital)
+
+Monumental terraced coastal city, temples overlooking a fortified harbour.
+- **The Ascendant's Crown:** central temple complex and seat of religious authority.
+- **The Pilgrim's Rise:** residential and ceremonial district accommodating pilgrims.
+- **Stormwatch Harbour:** fortified harbour, naval headquarters and commercial centre.
+- **The Sanctum of Trials:** ancient religious sanctuary beneath the city, site of the final confrontation.
+- **High Prelate Zarath:** supreme Vorrath religious leader; this establishes the approved capital title rather than importing a Vaelari First Archon title.
+- **Commander Kharvak:** responsible for capital defence.
+- **Archivist Othara:** scholar of ancient religious teachings, challenges Zharok's extreme interpretations.
+- Levels 15–16: experience the living capital, assist defenders and participate in traditional religious ceremonies.
+- Levels 17–18: Zharok gathers followers and prepares an unauthorized city-wide storm trial.
+- Level 19: a devastating storm strikes as the ritual unfolds; battle hostile creatures, protect civilians and help defend the harbour alongside loyal clerics and military forces.
+- Level 20: descend into the Sanctum of Trials, confront the former mentor Zharok and stop the ritual. He genuinely believes his actions strengthen his people despite the danger. The resolution demonstrates that protecting others is itself an expression of devotion and strength. Vorrath society rejects his extreme interpretation while retaining its religious identity.
+
+No new Conclave involvement, divine intervention or magic-system rule is established. Preserve the existing ancestry, religious history, shared Troll language and later campaign reveal timing. Warden Shorvek Tal retains his existing review status and role; no new homeland role is assigned. Zharok's ultimate fate after defeat, exact map boundaries and placements, additional settlements, local NPC biographies, individual main and optional quest scripts, boss identities other than Zharok, detailed religious rites and mechanics, and runtime implementation remain open. No game assets changed.
