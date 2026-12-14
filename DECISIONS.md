@@ -615,3 +615,18 @@ Creator approved the complete zone outline in one pass. Preserve established loc
 Six approved optional quest directions: mountain lake rescue; restoring a terrace shrine; tracking a legendary lakeshore beast; mediating a guild apprenticeship dispute; recovering displaced instruments from cliffs; helping a caretaker restore a ruined sky-garden.
 
 Retain Archmagister Velrion, Scholar Serathis, Commander Thalren, Letharis and Artisan Maerith in their established roles. Individual main and optional quest titles, exact quest segmentation/counts, dialogue, NPC assignments, level tuning, boss names, encounter mechanics and runtime implementation remain open. No game assets changed.
+
+
+## 2026-12-15 — Vaelari Lorinthal level 15–20 quest outline (LOCKED)
+
+Creator explicitly approved the capital adventure in one pass, completing the three-zone Vaelari quest outline. Preserve the previously locked capital districts, cast, magical containment crisis and closing recognition.
+
+- **Silver Promenade:** address civic strains and assist Artisan Maerith in stabilizing civic wards; establish ordinary citizens' needs before the crisis escalates.
+- **Scholastic Spires:** work with Scholar Letharis to mediate tensions between academic orders. Preserve High Magister Vaelthron's established motivation: genuine belief in beneficial research, compromised by intellectual arrogance rather than deliberate malice.
+- **Archon's Terrace:** address political tensions and prevent scapegoating as panic rises; preserve First Archon Selrion and Commander Serynth's established roles and Archivist Elanthir's evidence of suppressed warnings.
+- **Sealed Arcanum:** protect civilians during magical failure and bring the accumulated investigation to a coordinated final containment encounter. The crisis arises from misunderstood magic rather than betrayal or machinery. Letharis and Maerith contribute in their established roles. Preserve the previously approved final battle without fixing its boss identity or mechanics.
+- **Resolution:** Selrion publicly acknowledges academic failures and the interdependence of scholars, defenders and citizens, recognizes the player's service without hero worship, and asks the player to represent Vaelari interests beyond their homeland. Preserve Letharis's growth and the theme of knowledge accompanied by responsibility. No specific Dominion 20–40 route is fixed.
+
+Approved optional directions: arcane duelling tournament, stolen relic recovery, helping overwhelmed healers, taming or safely recovering escaped magical creatures, and preserving fragile records for families. The previously approved archive-investigation direction remains available. These are directions, not a fixed count or final segmentation.
+
+All three Vaelari zones now have approved quest narrative outlines. Individual quest titles and segmentation for Thalveris and Lorinthal, final quest counts, optional titles and detailed objectives, NPC contact assignments, dialogue, exact level tuning, boss names and mechanics remain open. No new Conclave connection or magic-system rule is established. No game assets changed.
