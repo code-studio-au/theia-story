@@ -635,3 +635,31 @@ All three Vaelari zones now have approved quest narrative outlines. Individual q
 ## 2026-12-15 — Vaelari level 1–20 consolidated quest catalogue (LOCKED)
 
 Creator explicitly approved the consolidated [quest catalogue](Theia/Campaigns/Vaelari_1_20_Quest_Catalogue.md) and associated [zone and NPC register](Theia/Characters/Vaelari_1_20_Zone_NPC_Register.md), including the proposed titles, segmentation, editorial quest IDs, locations and quest giver/turn-in role assignments as narrative planning. Veltharis: nine main and six optional; Thalveris: eleven main and six optional; Lorinthal: ten main and six optional. Total 48 quests (30 main, 18 optional). Preserve all previously approved narrative events, action-led combat and exploration, Letharis's development, Vaelthron's non-malicious motivation and the local misunderstood-magic crisis. No established Conclave involvement. Unnamed contacts remain role labels; detailed dialogue, additional NPC names, exact placements and level tuning, boss identities, encounter mechanics and runtime implementation remain open. No game assets changed.
+
+
+## 2026-12-15 — Vorrath Vorak Coast level 1–7 quest catalogue (LOCKED)
+
+Creator approved the entire opening zone in one pass: 11 main and six optional quest concepts. Cleric Zharok remains a courageous, compassionate and trusted mentor throughout; his belief that hardship strengthens devotion is introduced gradually, not as established extremism. Preserve Harbour Warden Torvak and Elder Uratha.
+
+### Main quests
+1. **Faith Against the Storm:** meet Zharok and defend Vornak.
+2. **The Coastal Watch:** assist Torvak in protecting fishing communities from dangerous creatures.
+3. **Those Lost at Sea:** rescue shipwreck survivors with Zharok, who risks his life for others.
+4. **The Elder's Wisdom:** learn traditions from Uratha while protecting an ancestral shrine.
+5. **The Restless Tide:** investigate aggressive coastal creatures and disappearing fishermen around Kareth.
+6. **Shelter from the Storm:** protect isolated families and escort survivors.
+7. **The Caverns Below:** explore coastal caves and investigate the source of attacks.
+8. **The Measure of Faith:** undertake a traditional trial alongside Zharok; he begins expressing his belief that hardship strengthens devotion.
+9. **Beyond the Sacred Shore:** investigate abandoned shrines and hostile creatures in the coastal wilderness.
+10. **The Storm's Fury:** defeat the powerful coastal creature threatening both settlements in the zone's principal encounter.
+11. **The Pilgrim's Path:** receive Uratha's blessing and accompany Zharok towards Tharok Reach.
+
+### Optional quests
+- **The Fisherman's Promise:** recover a missing boat and search for its crew.
+- **Offerings to the Sea:** help a grieving family honour a lost relative.
+- **The Coastal Predator:** track and defeat a legendary shoreline beast.
+- **Beneath the Tide:** explore submerged ruins and recover ancestral relics.
+- **The Broken Shrine:** restore a neglected coastal sanctuary.
+- **A Lantern in the Darkness:** defend an isolated lighthouse keeper's home during a storm.
+
+17 approved quest concepts. Detailed dialogue, additional NPCs, exact placements and levels, boss names, encounter mechanics and runtime implementation remain open. No new Conclave connection or magic-system rule established; no game assets changed.
