@@ -1,6 +1,6 @@
 # Halfling — Level 1–20 zone and NPC register
 
-**Status:** Derived working index following the [Dwarven register](Dwarven_1_20_Zone_NPC_Register.md). [Quest catalogue](../Campaigns/Halfling_1_20_Quest_Catalogue.md) · [creator decisions](../../DECISIONS.md). Approved names and story events remain locked; editorial IDs, hub/contact assignments and supporting roles remain provisional. Hub labels identify narrative areas rather than precise coordinates. Cross-zone contacts represent narrative handoffs, not guaranteed NPC placements.
+**Status:** Derived working index following the [Dwarven register](Dwarven_1_20_Zone_NPC_Register.md). [Quest catalogue](../Campaigns/Halfling_1_20_Quest_Catalogue.md) · [creator decisions](../../DECISIONS.md). Approved names, story events, editorial IDs and hub/contact roles are locked for narrative planning; unnamed contacts remain role labels. Hub labels identify narrative areas rather than precise coordinates. Cross-zone contacts represent narrative handoffs, not guaranteed NPC placements.
 
 ## Zone coverage
 
@@ -111,4 +111,4 @@ Rivermeet Vale (1–7), Deepway Warrens (8–14), Brightwater Conflux (15–20):
 
 ## Open authoring items
 
-Confirm editorial contact and hub assignments, name supporting NPCs, write dialogue, tune quest levels and encounter mechanics, validate map placement against existing terrain. No game assets or executable runtime definitions.
+Name supporting NPCs, write dialogue, tune quest levels and encounter mechanics, validate map placement against existing terrain. No game assets or executable runtime definitions.
