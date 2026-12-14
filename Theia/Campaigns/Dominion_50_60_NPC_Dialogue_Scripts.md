@@ -8,7 +8,7 @@ Equivalent Q118 evidence handoff required. Q119–128 use Dominion-accessible in
 
 ## Q119 — Sera
 
-**Opening:** “Oth'varen's translation gives us a site and a delivery schedule. Your field agent's intelligence and Tarek's measurements give us ways to check those details independently. We will verify both before moving anyone into danger. A plausible translation is useful, but we cannot ask an expedition to live or die by plausibility alone.”
+**Opening:** “Oth'varen's translation gives us a site and a delivery schedule. Brugha's intelligence and Tarek's measurements give us ways to check those details independently. We will verify both before moving anyone into danger. A plausible translation is useful, but we cannot ask an expedition to live or die by plausibility alone.”
 
 **Player:** “Is Veilbreaker a weapon?”
 
@@ -26,7 +26,7 @@ Equivalent Q118 evidence handoff required. Q119–128 use Dominion-accessible in
 
 **Completion:** “The signals are linked. This is not an isolated fault.”
 
-## Q121 — Dominion expedition commander (proposed role)
+## Q121 — Commander Serynth
 
 **Opening:** “Unmade technicians are fitting new components at the perimeter. The researchers need to know what has changed, and that will be harder if we destroy everything in our path. Stop the work, but keep the relevant equipment intact where you can. We need both a secure site and something Sera can examine.”
 
@@ -46,7 +46,7 @@ Equivalent Q118 evidence handoff required. Q119–128 use Dominion-accessible in
 
 **Completion:** “The command chain is preserved. We can follow its supply routes.”
 
-## Q123 — Dominion expedition commander (proposed role)
+## Q123 — Commander Serynth
 
 **Opening:** “Their convoys are using routes that bypass our usual patrols. We need to establish where those routes lead. We have learned enough from the earlier supply investigations to know that a shipment's destination can matter more than its escort. Establish where these loads are going; I need intelligence, not a fight with every guard on the route.”
 
@@ -56,7 +56,7 @@ Equivalent Q118 evidence handoff required. Q119–128 use Dominion-accessible in
 
 **Completion:** “The supplies converge on a fortified relay. Now we know where to look.”
 
-## Q124 — Dominion expedition commander (proposed role)
+## Q124 — Commander Serynth
 
 **Opening:** “An outpost is under attack. I've heard enough arguments in the High City about who bears responsibility for this war. None of them will open an evacuation route for the people inside. Whatever you think of our politics, those people need a way out.”
 
@@ -86,7 +86,7 @@ Equivalent Q118 evidence handoff required. Q119–128 use Dominion-accessible in
 
 **Completion:** “The pattern is clear. We should prepare the Dominion for what may follow.”
 
-## Q127 — Dominion leadership (High Ruler proposed)
+## Q127 — High Ruler Draven Korr
 
 **Opening:** “You ask for soldiers, supplies and transport while our borders still demand protection. Show me the evidence that this threat warrants diverting those resources. I will not send our people into danger on the strength of a suspicion.”
 
@@ -96,7 +96,7 @@ Equivalent Q118 evidence handoff required. Q119–128 use Dominion-accessible in
 
 **Completion:** “Take the mandate. Make sure every team understands its limits.”
 
-## Q128 — Dominion expedition commander (proposed role)
+## Q128 — Commander Serynth
 
 **Opening:** “We have a destination, a transport plan and teams who know their tasks. Our expedition mandate does not make us immune to ordinary problems of distance and supply. Before anyone leaves, I want the evacuation arrangements checked again. Every team must know how it will leave if the operation fails.”
 
@@ -106,7 +106,7 @@ Equivalent Q118 evidence handoff required. Q119–128 use Dominion-accessible in
 
 **Completion:** “The teams are ready. We move on the evidence we have.”
 
-## Q129 — Dominion expedition commander (proposed role)
+## Q129 — Commander Serynth
 
 **Offer / opening:** “These orders carry Khor'vun's seal. We finally have a name for the Warden directing the relays. Until now, we've been fighting the machinery and the people guarding it without knowing who coordinated their work. Keep the orders intact; Sera and Tarek need to establish which installations answer to him.”
 
@@ -138,7 +138,7 @@ Equivalent Q118 evidence handoff required. Q119–128 use Dominion-accessible in
 
 ## Q132 — Sera
 
-**Offer / opening:** “We've found a relay whose loss might interrupt the network without tearing the surrounding field apart. The engineering team's earlier work gives us a way to assess the physical risks, but the effect on neighbouring stations is still uncertain. Establish the limits before we commit to an interruption.”
+**Offer / opening:** “We've found a relay whose loss might interrupt the network without tearing the surrounding field apart. Tovin and Maerith's earlier work gives us a way to assess the physical risks, but the effect on neighbouring stations is still uncertain. Establish the limits before we commit to an interruption.”
 
 **Player:** “Then we attack it?”
 
@@ -146,7 +146,7 @@ Equivalent Q118 evidence handoff required. Q119–128 use Dominion-accessible in
 
 **Completion / aftermath:** “The branch can be severed safely. We have a real opportunity.”
 
-## Q133 — Dominion expedition commander (proposed role)
+## Q133 — Commander Serynth
 
 **Offer / opening:** “The Forge is guarded, but the controls are within reach. The researchers have spent too long preparing this operation for us to undo it with an indiscriminate assault. Fight your way through the defenders, and leave the relay intact until Sera has the information she needs.”
 
@@ -176,7 +176,7 @@ Equivalent Q118 evidence handoff required. Q119–128 use Dominion-accessible in
 
 **Completion / aftermath:** “Another authority appears in the recovered instructions. The First Voice.”
 
-## Q136 — Dominion investigator (proposed role)
+## Q136 — Scout Brugha
 
 **Offer / opening:** “The Warden's archive refers to a First Voice. The wording predates our present alliances, which makes it unlikely to be an ordinary military title. Sel'ora may recognise the language from the records her people have preserved. Establish what the archive actually says before we decide who that title belongs to.”
 
@@ -188,4 +188,4 @@ Equivalent Q118 evidence handoff required. Q119–128 use Dominion-accessible in
 
 ## Review and remaining authoring
 
-18 distinct IDs Q119–136, each with opening, player response, NPC response and completion. All canonical outcomes preserved. Q125 distinguishes Anchors from the Binding; Q127 limited mandate; Q131 no transfer of Kel'vari sovereignty; Q134–135 partial victory only. Exact commander and investigator assignments, authority scope, geography, objective-stage lines, alternate branches, barks, localization and runtime validation remain open. Covenant scripts and game assets unchanged.
+18 distinct IDs Q119–136, each with opening, player response, NPC response and completion. All canonical outcomes preserved. Q125 distinguishes Anchors from the Binding; Q127 limited mandate; Q131 no transfer of Kel'vari sovereignty; Q134–135 partial victory only. Exact commander deployment and authority scope, geography, objective-stage lines, alternate branches, barks, localization and runtime validation remain open. Covenant scripts and game assets unchanged.
