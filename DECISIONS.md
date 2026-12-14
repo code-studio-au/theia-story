@@ -602,3 +602,16 @@ Ruins of Eltharis (approximately levels 6–7):
 Mountain hunting, helping fishing communities, recovering historical manuscripts, assisting an apprentice scholar, restoring an abandoned garden, and exploring a forgotten ancestral sanctuary. Individual optional titles, precise objectives and contacts remain open.
 
 Veltharis has 15 approved concepts (nine main, six optional directions). No fixed racial quest count; maintain Dwarven-standard depth and objective variety. The conflict is local and arises from unintended consequences of research, not an organized enemy or established Conclave involvement. Exact levels, dialogue, boss identities, additional NPCs, encounter mechanics and runtime implementation remain open. No game assets changed.
+
+
+## 2026-12-15 — Vaelari Thalveris level 8–14 quest outline (LOCKED)
+
+Creator approved the complete zone outline in one pass. Preserve established locations, principal cast and the Vaults of Therys finale against an escaped experimental guardian. Retain Artisan Maerith as the established title (spoken recap used Artificer). No fallen mentor, deliberate betrayal or new Conclave connection is established.
+
+- **Valthren:** Letharis arrives with conflicting research data from Veltharis. Mediate disagreements between archivist factions, recover damaged notes and reassure frightened citizens. Establish that knowledge can be shared rather than owned.
+- **Serathen Terrace:** scholars and farmers clash over risky field experiments. Help reroute water, rescue researchers after a failed field test and rebuild trust through joint work. Safety and discovery are complementary.
+- **Asterion Observatory and Vaults of Therys:** collaborate with Maerith to stabilize magical surges and protect observatory crews; descend into the vaults with Letharis, confront the established escaped experimental guardian and contain the dangerous arcane phenomenon. The cause is misunderstood magic, not betrayal. The orders agree to shared oversight in the aftermath; this does not resolve the later Lorinthal crisis or replace its established events.
+
+Six approved optional quest directions: mountain lake rescue; restoring a terrace shrine; tracking a legendary lakeshore beast; mediating a guild apprenticeship dispute; recovering displaced instruments from cliffs; helping a caretaker restore a ruined sky-garden.
+
+Retain Archmagister Velrion, Scholar Serathis, Commander Thalren, Letharis and Artisan Maerith in their established roles. Individual main and optional quest titles, exact quest segmentation/counts, dialogue, NPC assignments, level tuning, boss names, encounter mechanics and runtime implementation remain open. No game assets changed.
