@@ -1,6 +1,6 @@
 # Vaelari — Level 1–20 zone and NPC register
 
-**Status:** Derived working narrative index, following [Dwarven register](Dwarven_1_20_Zone_NPC_Register.md). [Quest catalogue](../Campaigns/Vaelari_1_20_Quest_Catalogue.md) · [lore](../Lore/Peoples/Vaelari.md) · [decisions](../../DECISIONS.md). Assignments and unnamed supporting roles are provisional; no precise placements or runtime definitions.
+**Status:** Derived working narrative index, following [Dwarven register](Dwarven_1_20_Zone_NPC_Register.md). [Quest catalogue](../Campaigns/Vaelari_1_20_Quest_Catalogue.md) · [lore](../Lore/Peoples/Vaelari.md) · [decisions](../../DECISIONS.md). Editorial IDs, hubs and contact role assignments are approved for narrative planning; unnamed contacts remain role labels. No precise placements or runtime definitions.
 
 ## V1 — Veltharis (1–7)
 
