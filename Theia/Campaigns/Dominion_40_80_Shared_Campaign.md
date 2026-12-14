@@ -1,6 +1,6 @@
 # Dominion shared campaign — levels 40–80
 
-**Status: working adaptation draft, 15 December 2026.** Creator direction is to mirror Covenant as closely as possible. Specific substitutions and homecoming scripts below are not yet formally approved. Canonical source: [Human campaign](Human_1_80_Canonical_Campaign.md); [Dominion 20–40](Dominion_20_40_Shared_Campaign.md). Reuse Q092–Q184 as editorial references; no new runtime IDs or game assets.
+**Status: working adaptation draft, 15 December 2026.** Creator direction is to mirror Covenant as closely as possible. Specific substitutions remain proposed; the four Q184 homecoming scripts are creator-approved 15 December 2026. Canonical source: [Human campaign](Human_1_80_Canonical_Campaign.md); [Dominion 20–40](Dominion_20_40_Shared_Campaign.md). Reuse Q092–Q184 as editorial references; no new runtime IDs or game assets.
 
 ## Chapter alignment
 
@@ -116,13 +116,13 @@
 
 Use DC-M05 and the shared Q066–091 handoff before Q092; do not replay Oma'vira or first Major Anchor inversion. Maintain independent evidence, solo access, retry behavior, sovereign Kel'vari consent, permanent faction hostility, and one canonical event for each death. Preserve all source dependencies, optional status, Q159/Q168 locked access, and Q169 cutoff at Q181 (only custody tasks may finish if interpretation completed before death). No new travel mechanism or public cross-faction cooperation. Father is one character with two homeland placements; resolve legacy speaker conflicts by existing decisions, not a new identity. Q183 requires both Kel'vari and faction report. Q184 follows both reports.
 
-## Q184 homecoming dialogue drafts
+## Q184 homecoming dialogue (APPROVED)
 
-All four variants use a single editorial quest and equivalent reward; completion is conversation with the nominated contact. No mandatory optional starter quests or new combat. Exact placement and contact availability pending review.
+**Creator-approved 15 December 2026:** All four variants, dialogue and named homeland contacts are locked. Both Q183 reports are required first. All variants use a single editorial quest and equivalent reward; conversation with the nominated contact completes Q184. No mandatory optional starter quests, new combat or confidential Guardian disclosure. Exact coordinates, staging and runtime availability remain implementation work.
 
 ### Orc — Goruk, Drumak (Drogun)
 
-Recall OR-M01 and OR-M09. Drogun is the proposed returning contact; his visit to Goruk is a staging proposal, not a permanent new placement.
+Recall OR-M01 and OR-M09. Drogun is the approved returning contact at Goruk; exact staging is not a permanent new placement.
 
 **Drogun:** “You stood here once to learn your first oath. I told you that strength meant little without discipline. You have carried that lesson farther than I could have imagined.”
 
@@ -134,7 +134,7 @@ Turn in to Drogun. Do not resolve Ghorund's fate or establish a new supreme clan
 
 ### Vaelari — Selvaris, Veltharis (Letharis)
 
-Recall VA-M01 and VA-M30. Proposed reunion at the original learning hub.
+Recall VA-M01 and VA-M30. Approved reunion at the original learning hub; exact staging remains open.
 
 **Letharis:** “I remember the questions we asked when you first arrived. I used to think the answer was the most important part.”
 
@@ -158,7 +158,7 @@ Turn in to Uratha. Zharok's fate remains unresolved; retain Vorrath faith.
 
 ### Halfling — Willowford, Rivermeet Vale (Tovin; Pippa supporting)
 
-Recall HF-M01, HF-M04 and HF-M40. Proposed reunion by the river with a small, safely tested invention; exact prop open.
+Recall HF-M01, HF-M04 and HF-M40. Approved reunion by the river with a small, safely tested invention; exact prop open.
 
 **Tovin:** “Before you ask, yes, I tested it. Twice. And Pippa made me test it a third time.”
 
@@ -172,4 +172,4 @@ Turn in to Tovin; optional conversation with Pippa afterward. No conclusion to O
 
 ## Remaining work
 
-Review exact replacements, all speaker scripts and inherited prerequisites, physical access, travel and XP; approve homecomings separately. This is an editorial crosswalk, not implementation or completed dialogue pass. Covenant source unchanged; no MMO asset changes.
+Review exact replacements, all speaker scripts and inherited prerequisites, physical access, travel and XP; retain approved homecomings. This is an editorial crosswalk, not implementation or completed dialogue pass. Covenant source unchanged; no MMO asset changes.
