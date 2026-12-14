@@ -444,3 +444,18 @@ Creator approved continuation of the proposed final homeland foundation. Extend 
 The crisis concerns misunderstood magical forces rather than an engineering or commercial project, distinguishing it from the Halfling arc. The precise phenomenon and magic mechanics remain open; no new magic-system rule is established. Vaelthron genuinely believes the research will benefit civilization; intellectual arrogance blinds him to its dangers rather than deliberate malice defining his role. Letharis develops from a relatively junior researcher into a respected voice whose judgment earns Selrion's recognition. Following the final battle, Selrion honours the player at the Archon's Terrace, acknowledges academic failures and reaffirms responsible discovery. He asks the player to represent Vaelari interests beyond the homeland, providing a narrative bridge to Dominion 20–40 without fixing a specific route or quest implementation.
 
 Preserve existing Veltharis names and cast, local scope, no established Conclave involvement, later revelation timing and the universal action-led gameplay baseline. Ilyss Varen retains existing review status and role; no new homeland role is assigned. Exact map boundaries, further NPC biographies, individual main and optional quests, boss proper names, the exact magical discovery, encounter tuning and runtime implementation remain open. No game assets changed.
+
+
+## 2026-12-15 — Orc Drumak opening quest outline (LOCKED)
+
+Creator explicitly approved the opening outline. Use the Dwarven level 1–20 questline, rather than Human, as the authoring benchmark for all four Dominion races: structure, narrative depth, pacing, objective variety, main and optional coverage, dialogue, NPC development and zone transitions. Dwarven baseline is 24 main / 16 optional concepts; exact Dominion counts remain subject to detailed design.
+
+Goruk opens during seasonal gathering preparations. Champion Drogun introduces martial responsibility, Shaman Mogra anchors ancestral traditions, and Kargun the blacksmith recurs throughout the opening. Approved early main quest concepts (approximately levels 1–3):
+
+- **The First Oath:** introduction to Orcish combat, traditions and warrior responsibility.
+- **Beyond the Palisade:** protect farmers and investigate missing livestock.
+- **Blood and Iron:** escort miners and secure forge materials.
+- **The Missing Hunters:** search for an overdue hunting party.
+- **Ashes on the Road:** investigate a destroyed supply caravan, first hint of organized outlaw activity.
+
+Optional directions: hunting, crafting, ancestral rituals, exploration and small civilian stories. Establish personal connections and Flame Clan culture before expanding to Durgan Hold and revealing the Broken Oath conspiracy. Exact quest levels, dialogue, objectives beyond these concepts, NPC placements, remaining quest catalogue and runtime data are open. Existing three-clan canon and zone boundaries remain unchanged. No game assets changed.
