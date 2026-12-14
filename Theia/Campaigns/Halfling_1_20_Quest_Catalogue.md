@@ -1,6 +1,6 @@
 # Halfling — Level 1–20 quest catalogue
 
-**Status:** All 58 quest concepts and titles approved in [creator decisions](../../DECISIONS.md). Editorial IDs, narrative hubs, proposed quest contact assignments and exact level tuning remain working design, not runtime definitions. Dwarven authoring quality is the benchmark, not a numerical cap. Preserve local scope, Tovin's accountability and redemption, Pippa's continuity, guild cooperation and no established Conclave connection or new magic-system rule.
+**Status:** All 58 quest concepts and titles approved in [creator decisions](../../DECISIONS.md). Editorial IDs, narrative hubs and quest contact roles are approved narrative planning (15 December 2026); exact level tuning remains open. Not runtime definitions. Dwarven authoring quality is the benchmark, not a numerical cap. Preserve local scope, Tovin's accountability and redemption, Pippa's continuity, guild cooperation and no established Conclave connection or new magic-system rule.
 
 ## Rivermeet Vale (1–7)
 
