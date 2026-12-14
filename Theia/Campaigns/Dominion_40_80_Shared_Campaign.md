@@ -5,7 +5,7 @@
 ## Chapter alignment
 
 - 40–45 Q092–103: Sixth Scholar; Father revealed as Oth'varen at Q097 only.
-- 45–50 Q104–118: Shattered Delegation; Su'vareth permanently killed at Q115. High Ruler's brother was the official Great Clan delegate who originally opposed peace. Preserve Edric evidence and both accounts.
+- 45–50 Q104–118: Shattered Delegation; Su'vareth permanently killed at Q115. High Ruler Draven Korr's brother was the official Great Clan delegate who originally opposed peace. Preserve Edric evidence and both accounts.
 - 50–55 Q119–128: Warden's approaches; Anchors widen the original tear, not the Binding.
 - 55–60 Q129–136: Warden's network; one branch stopped, Khor'vun survives.
 - 60–65 Q137–146: First Voice; first explicit Nhal name Q143; Vaer'uun killed Q145.
@@ -43,7 +43,7 @@
 | Q114 | The Veiled Hand | Reuse canonical objectives, speakers and outcomes; validate faction-accessible entry and dialogue. |
 | Q115 | The Witness Vault | Reuse canonical objectives, speakers and outcomes; validate faction-accessible entry and dialogue. |
 | Q116 | Orders That Outlive Her | Dominion investigator authenticates standing orders. |
-| Q117 | A Truth Neither Side Wants | Report to Dominion leadership (High Ruler proposed); war persists. |
+| Q117 | A Truth Neither Side Wants | Report to High Ruler Draven Korr; war persists. |
 | Q118 | The War That Remains | Reuse canonical objectives, speakers and outcomes; validate faction-accessible entry and dialogue. |
 | Q119 | The Warden's Orders | Dominion-accessible field assignment. |
 | Q120 | Network Awakens | Dominion-accessible Regional Anchor. |
@@ -53,7 +53,7 @@
 | Q124 | Lines of Defense | Dominion frontier defense. |
 | Q125 | The Anchor Beneath | Dominion-accessible buried Anchor; placement open. |
 | Q126 | A Measure of Time | Equivalent measurements. |
-| Q127 | The Gathering Storm | Dominion expedition mandate. |
+| Q127 | The Gathering Storm | Limited Dominion expedition mandate under Draven Korr's authority; exact delegation open. |
 | Q128 | The Warden's Preparations | Dominion staging and extraction. |
 | Q129 | The Warden Unmasked | Reuse canonical objectives, speakers and outcomes; validate faction-accessible entry and dialogue. |
 | Q130 | Anchors in Concert | Reuse canonical objectives, speakers and outcomes; validate faction-accessible entry and dialogue. |
