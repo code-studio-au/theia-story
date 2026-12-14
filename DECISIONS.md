@@ -969,3 +969,21 @@ Creator explicitly instructed “Lock it in” after reviewing Draven Korr as th
 Creator affirmed the supporting cast assignments and subsequently explicitly instructed “Lock it” for Q106 and Q108. Reuse Scout Brugha as lead investigator, Commander Serynth as principal expedition commander, Tovin Gearwell with Artisan Maerith for engineering, Archivists Elanthir and Othara for historical evidence, Commanders Bram Oakfoot and Kharvak for regional defence and civilian evacuation, and Scholar Serathis for environmental safety. Draven Korr handles principal political audiences and expedition authorizations. Shared Guardian and Kel'vari contacts retain their roles. All four Dominion races have equivalent access; assignments do not establish permanent deployments, automatic Guardian membership, new offices or new characters. Exact delegated representative, individual escort selection and map placements remain open.
 
 Q106: recover independently authenticated copies of Edric's correspondence through the clandestine investigative network, not friendly access to Valecrown. Preserve provenance and chronology. Q108: infiltrate a compromised Dominion military archive, recover the suppressed original orders, preserve independent evidence and escape conspirator-controlled security. Loyal Dominion soldiers are not default enemies of Dominion players. Exact archive sites, custody channels, permissions and encounter mechanics remain open. The Covenant versions and canonical discoveries remain unchanged. No new quest IDs or game assets; Q176 proposed confrontation wording remains separately unapproved.
+
+## 2026-12-15 — Q176 shared Thes'var and Oth'varen confrontation (LOCKED)
+
+Creator explicitly instructed “Lock in that confrontation dialogue” after review of the shared six-line pre-combat exchange. The approved dialogue below applies identically to Covenant and Dominion, before the Q176 boss encounter. It does not require optional Q169.
+
+**Oth'varen:** “You've seen the measurements. You know inversion can break the pattern that sustains him.”
+
+**Thes'var:** “Yes. Your work succeeds on its own terms. That is precisely why I cannot allow it to continue.”
+
+**Oth'varen:** “We once disagreed because we wanted to understand the same thing. Now you would preserve his will at the expense of everyone who must live beneath it.”
+
+**Thes'var:** “I understand what you intend to protect. I reject the future you would preserve.”
+
+**Player:** “You know what Nhal will do.”
+
+**Thes'var:** “I know whom I serve. I know what I have chosen.”
+
+Preserve the established finale: Thes'var knowingly rejects the protective purpose of inversion; he dies permanently, his final sabotage is discovered afterward, and Oth'varen only then learns that the correction will cost his life. He verifies alignment while alive, physically dies, and Sera directs the final inversion. Nhal's unified identity is shattered while divine essence persists. The Seven survive; the faction war continues. Q176 and Q181 retain Sera as turn-in. No new outcomes, asset changes or runtime implementation are implied. Exact cinematic staging, timing and performance remain open.
