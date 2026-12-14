@@ -58,7 +58,7 @@ Require equivalent Q146 completion; retain independent testimony and custodial p
 
 ## Q152 — Sera
 
-**Offer / opening:** “Inversion has reversed a bounded disturbance. We cannot assume that repeating the same procedure at a greater scale will have the same result. The engineering team's work and the independent measurements give us a basis for examining whether we can interfere with Khor'vun's convergence without making the situation worse.”
+**Offer / opening:** “Inversion has reversed a bounded disturbance. We cannot assume that repeating the same procedure at a greater scale will have the same result. Tovin and Maerith's work and the independent measurements give us a basis for examining whether we can interfere with Khor'vun's convergence without making the situation worse.”
 
 **Player:** “Could it defeat Nhal?”
 
@@ -76,7 +76,7 @@ Require equivalent Q146 completion; retain independent testimony and custodial p
 
 **Completion / aftermath:** “The pattern is verified. The expedition must move.”
 
-## Q154 — Dominion expedition commander (proposed role)
+## Q154 — Commander Serynth
 
 **Offer / opening:** “The assault team has its route. The researchers have their instruments, and the evacuation arrangements are prepared. Our earlier operations showed what an assault costs when its supporting teams are overlooked. Everyone needs to know their responsibility before we move.”
 
@@ -86,7 +86,7 @@ Require equivalent Q146 completion; retain independent testimony and custodial p
 
 **Completion / aftermath:** “Everyone knows their task. We leave now.”
 
-## Q155 — Dominion expedition commander (proposed role)
+## Q155 — Commander Serynth
 
 **Offer / opening:** “The outer defenses are falling. Keep moving toward the chamber, but don't let the pace of the assault separate us from the people we need inside. Sera's team cannot do its work if we secure the entrance and leave the approach unsafe.”
 
@@ -122,4 +122,4 @@ Require equivalent Q146 completion; retain independent testimony and custodial p
 - Q155: irreversible threshold is established before the boss encounter; do not imply a successful optional shutdown.
 - Q156: Khor'vun permanently dies; Veil destruction immediately causes Binding dissolution and release of the Seven; Shroud dissipation begins immediately but proceeds over time. Nhal's manifestation is gradual. One canonical event, identical outcomes for each faction.
 - Q157: evacuation follows the ongoing dissipation; do not imply the Shroud is already entirely gone or the Kel'vari have surrendered sovereignty.
-- All 11 IDs Q147–157 have offer, player response, NPC response and completion. Q152 removes the Covenant-specific engineering reference, Q154–155 replace Nessa with a proposed Dominion commander and remove Covenant-only operation references. All other dialogue retained. Exact commander identity, shared site access, stage-specific progress, alternative branches, barks, voice and cinematic implementation remain open. No changes to Covenant source or game assets.
+- All 11 IDs Q147–157 have offer, player response, NPC response and completion. Q152 removes the Covenant-specific engineering reference, Q154–155 replace Nessa with Commander Serynth and remove Covenant-only operation references. All other dialogue retained. Exact commander deployment, shared site access, stage-specific progress, alternative branches, barks, voice and cinematic implementation remain open. No changes to Covenant source or game assets.
