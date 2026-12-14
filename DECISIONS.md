@@ -873,3 +873,83 @@ Before convergence, require completion of the initial High City investigation an
 **Father accessibility:** one canonical character, same character model asset, identity, voice, core knowledge and narrative role; two physical NPC instances/world placements, one on Covenant homeland and one on Dominion homeland. Faction-aware introductions and dialogue may differ without changing core revelations or outcomes. No compulsory entry into hostile faction territory to reach Father. Apply the same accessibility principle to recurring Guardian contacts where required; do not create separate canonical characters or duplicate major world events. This is a narrative/accessibility decision, not a claim of implemented NPCs or engine architecture.
 
 Reuse the existing shared Guardian/Anchor/Kel'vari quest concepts where objectives and outcomes match, with equivalent faction access, permissions and evidence. Preserve canonical sequence, Oma'vira's single canonical defeat, Major Anchor inversion, destroyed Passage evidence, independent Kel'vari consent, Lantern Redoubt, and the Sixth Scholar lead by level 40; Elder identity remains concealed until the established level 40–45 revelation. Earlier Dominion homeland crises remain independent of the new conspiracy. The exact Guardian representative, homeland meeting sites, travel connections, detailed dialogue, quest IDs, pacing, encounter mechanics and runtime implementation remain open. Earlier proposed Dominion opener and capital quest lists remain working authoring material pending their specific catalogue review. No game assets changed.
+
+
+## 2026-12-15 — Dominion level 20–40 opening and capital investigations (LOCKED)
+
+Creator explicitly approved the eight-quest shared opening and all four reusable racial capital investigations together, extending the locked convergence and Father accessibility decision. Keep the Covenant shared structure as the benchmark; retain the full catalogue for progression testing, with no premature cuts. The High City is the shared alliance opening hub. Every race visits all three other racial capitals, receives equivalent authenticated evidence through its own homeland briefing, and returns to the High City before the five approved convergence quests. Capital visits broadly span levels 25–34/35; exact bands, XP and route order remain working targets, subject to map and progression validation. Proposed rotation: Orcs Lorinthal → Rath Kavor → Brightwater Conflux; Vaelari Rath Kavor → Brightwater Conflux → Urgath; Vorrath Brightwater Conflux → Urgath → Lorinthal; Halflings Urgath → Lorinthal → Rath Kavor. This approval does not change the existing Covenant sequence or level bands.
+
+### Shared High City opening (eight main)
+
+1. **The Dominion Calls:** travel to the High City as a representative of one's people.
+2. **Four Peoples, One Purpose:** attend a joint briefing with representatives of all four races.
+3. **The Missing Convoy:** investigate a shipment missing between racial territories.
+4. **Beyond the Trade Road:** rescue captured merchants and defeat organized raiders.
+5. **Cargo Without a Record:** recover evidence of deliberately concealed shipments.
+6. **The Forgotten Outpost:** explore an abandoned military installation used by an unidentified organization.
+7. **An Unfamiliar Device:** defeat its commander, discover and shut down the Minor Resonator; exact shutdown stages remain open, satisfying the locked convergence prerequisite.
+8. **A Pattern Emerges:** return to the High City, connect incidents across Dominion territories and obtain authority to investigate the other capitals.
+
+### Urgath (eight main, four optional directions)
+
+Drogun, Uldrok, Mogdar and Rokgar return. Exactly three autonomous clans; neutral ancestral capital. Orcs receive equivalent military evidence through a homeland briefing.
+
+1. **Among the Three Clans:** present credentials and obtain investigative permission.
+2. **The Missing Arms:** investigate weapons and supplies disappearing from legitimate shipments.
+3. **Tracks Across the Plains:** track a missing convoy with Rokgar.
+4. **The Captured Quartermaster:** rescue an officer who witnessed the interception.
+5. **A Familiar Mark:** identify markings linking the stolen supplies to the Minor Resonator inquiry.
+6. **The Hidden Stronghold:** assault a concealed supply depot.
+7. **Orders Without a Name:** defeat its commander and recover correspondence connecting other territories.
+8. **The Word of Three:** present findings to the champions and obtain authenticated military records and onward authority.
+
+Optional directions: mounted hunting expeditions, defending nomadic settlements, martial competitions, recovering ancestral weapons. No revival of the Broken Oath or link to Ghorund.
+
+### Lorinthal (eight main, four optional directions)
+
+Selrion, Letharis, Serynth and Elanthir return. Letharis is a respected researcher; post-crisis oversight remains in place. Vaelari receive equivalent authenticated research through a homeland briefing.
+
+1. **An Audience with the Archon:** present credentials and obtain investigative permission.
+2. **An Unfamiliar Resonance:** examine Minor Resonator evidence with Letharis.
+3. **The Silent Observatory:** investigate an isolated research facility that has stopped communicating.
+4. **Knowledge Under Siege:** rescue researchers and defeat the hostile occupiers.
+5. **The Stolen Records:** recover targeted research documents.
+6. **Beneath the Mountain:** explore an abandoned research complex and unfamiliar magical components.
+7. **The Unseen Experiment:** defeat the hostile overseer and recover unauthorized research evidence.
+8. **The Archon's Findings:** present evidence to Selrion, obtain authenticated research and onward authority.
+
+Optional directions: mountain expeditions, arcane duelling, hunting altered creatures, recovering ancient manuscripts. The earlier containment disaster remains independent.
+
+### Rath Kavor (eight main, four optional directions)
+
+Zarath, Kharvak, Othara and Rathara return. Vorrath receive equivalent authenticated ancestral evidence through a homeland briefing.
+
+1. **Within the Sacred City:** present credentials to Zarath and obtain permission.
+2. **Disturbances Along the Coast:** investigate attacks against coastal patrols with Kharvak.
+3. **The Missing Pilgrims:** rescue witnesses near abandoned sanctuaries.
+4. **The Stolen Teachings:** identify historical records targeted by intruders with Othara.
+5. **Beyond the Cliffs:** explore remote coastal ruins and evidence of unauthorized excavations.
+6. **The Sanctuary Below:** fight through an occupied underground religious complex.
+7. **Secrets of the Storm:** defeat the expedition commander and recover historical references to unfamiliar disturbances.
+8. **The Prelate's Testimony:** present the evidence to Zarath and obtain authenticated ancestral records.
+
+Optional directions: legendary coastal creature, shipwreck exploration, restoring damaged sanctuaries, protecting pilgrimage routes. No premature Anchor or Guardian revelations; no link to Zharok's earlier ritual.
+
+### Brightwater Conflux (eight main, four optional directions)
+
+Elara Copperwick, Bram Oakfoot, Tovin Gearwell and Pippa Reedbrook return. Tovin is more responsible without losing his enthusiasm. Halflings receive equivalent authenticated commercial evidence through a homeland briefing.
+
+1. **A Welcome at the Conflux:** present credentials to Elara and obtain authority.
+2. **The Missing Cargo:** investigate engineering components missing from legitimate shipments.
+3. **Two Sets of Books:** examine contradictory shipping records with merchants.
+4. **Pirates or Professionals:** defend a merchant vessel against organized raiders.
+5. **The Inventor's Insight:** identify how stolen components relate to the Minor Resonator with Tovin.
+6. **Pippa's Hidden Passage:** explore underground waterways leading to a concealed distribution network.
+7. **The Smuggler's Stronghold:** defeat the operation's commander and recover records connecting the racial inquiries.
+8. **The Council's Authority:** present evidence to Elara and obtain authenticated commercial records.
+
+Optional directions: river races, invention competitions, treasure hunting, merchant vessel defence. Osric's inquiry and earlier flooding crisis remain separate.
+
+### Catalogue totals and remaining work
+
+61 unique pre-Guardian quest concepts: eight opening main, 32 capital main, 16 capital optional directions, five previously approved convergence main. Each racial route includes eight opening main, 24 foreign-capital main, 12 available foreign-capital optional, and five convergence main (49 concepts: 37 main, 12 optional), plus own-homeland briefing and racial transitions not yet enumerated. Reuse regional objectives/outcomes; vary introductions, prior-evidence dialogue and onward destinations. Preserve all four authenticated evidence requirements. Use the same canonical Father, accessible through two homeland placements, and reuse the established shared Guardian/Anchor/Kel'vari progression where appropriate. No new direct link between the homeland crises and the conspiracy. Exact optional titles, quest IDs, contact assignments, map connections, specific locations, dialogue, pacing, mechanics and runtime implementation remain open. No game assets or existing Covenant quests changed.
