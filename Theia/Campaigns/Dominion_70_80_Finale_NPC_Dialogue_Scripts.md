@@ -1,6 +1,6 @@
 # Dominion 70–80 and level-80 finale dialogue
 
-**Working authoring draft, 15 December 2026.** Adapted from [Q158–174](Human_70_80_NPC_Dialogue_Scripts.md), [Q175–184](Human_80_Finale_NPC_Dialogue_Scripts.md) and [Dominion adaptation register](Dominion_40_80_Shared_Campaign.md). Proposed Dominion specialist, representative and commander roles are not final NPC assignments. Shared dialogue should be reused in production. Preserve source quest IDs, optional status, permissions, and all canonical outcomes.
+**Working authoring draft, 15 December 2026.** Adapted from [Q158–174](Human_70_80_NPC_Dialogue_Scripts.md), [Q175–184](Human_80_Finale_NPC_Dialogue_Scripts.md) and [Dominion adaptation register](Dominion_40_80_Shared_Campaign.md). Named specialists and commander are creator-approved; exact delegated representative, deployment and access remain open. Shared dialogue should be reused in production. Preserve source quest IDs, optional status, permissions, and all canonical outcomes.
 
 ## Entry and continuity
 
@@ -26,7 +26,7 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 **Completion / aftermath:** “The families are sheltered. The world can see us now, but it does not own us.”
 
-## Q160 — Dominion investigator
+## Q160 — Scout Brugha
 
 **Opening:** “These instructions carry Thes'var's mark. He isn't repairing the damage. He is arranging the network so Nhal's presence can hold together. The defeat of the other founders has not ended their work; we need to understand what the Architect is trying to preserve before we can decide how to oppose it.”
 
@@ -66,19 +66,19 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 **Completion / aftermath:** “Sera, afterward: He has offered us a way to inspect his design. That doesn't mean he has offered us safety.”
 
-## Q164 — Dominion engineering specialist and Sera
+## Q164 — Tovin Gearwell and Sera
 
-**Opening:** “Dominion engineering specialist: One inverted Anchor gave us a result. Several acting together might produce a much greater one, but I won't extrapolate a workshop test into a guarantee. Sera: Agreed. We need a bounded trial that tells us how the stations interact without endangering a city.”
+**Opening:** “Tovin Gearwell: One inverted Anchor gave us a result. Several acting together might produce a much greater one, but I won't extrapolate a workshop test into a guarantee. Sera: Agreed. We need a bounded trial that tells us how the stations interact without endangering a city.”
 
 **Player:** “Can we synchronize them?”
 
-**Response:** “Dominion engineering specialist: In a bounded trial, yes. Sera: And we stop the moment the readings exceed the agreed limits.”
+**Response:** “Tovin Gearwell: In a bounded trial, yes. Sera: And we stop the moment the readings exceed the agreed limits.”
 
 **Completion / aftermath:** “The tests support coordinated inversion. Whether it can shatter Nhal remains a risk we cannot fully eliminate.”
 
 ## Q165 — Sera
 
-**Opening:** “We have evidence, uncertainty and a narrowing window. Dominion engineering specialist has shown us what the machinery may tolerate, and Oth'varen has explained what the trials suggest about the manifestation. The Guardians must decide whether to prepare the network for coordinated inversion. We cannot make that decision by ignoring either the evidence or its limits.”
+**Opening:** “We have evidence, uncertainty and a narrowing window. Tovin and Maerith have shown us what the machinery may tolerate, and Oth'varen has explained what the trials suggest about the manifestation. The Guardians must decide whether to prepare the network for coordinated inversion. We cannot make that decision by ignoring either the evidence or its limits.”
 
 **Player:** “Would you approve it?”
 
@@ -86,7 +86,7 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 **Completion / aftermath:** “The council has agreed. We prepare the operation; we do not yet activate it.”
 
-## Q166 — Dominion expedition commander
+## Q166 — Commander Serynth
 
 **Opening:** “Thes'var's facility has approaches we can scout without committing the whole expedition. I want to know where the defenses are, what our teams must carry and how we will get them out. The researchers have a difficult enough task without being asked to improvise their own evacuation.”
 
@@ -96,7 +96,7 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 **Completion / aftermath:** “The routes are mapped. We'll prepare before entering his design.”
 
-## Q167 — Dominion engineering specialist
+## Q167 — Tovin Gearwell
 
 **Opening:** “These supports were never meant to carry a synchronized reversal at this scale. The original drawings and the installed supports disagree. No reputation or tradition excuses neglecting a calculation. I can reinforce these supports, but I won't promise what the measurements cannot justify.”
 
@@ -106,7 +106,7 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 **Completion / aftermath:** “The supports are sound within our tested limits. The remaining risk belongs in the report.”
 
-## Q168 — Dominion ecological specialist
+## Q168 — Scholar Serathis
 
 **Opening:** “The land is already changing as the Shroud withdraws. Our responsibility is to protect life, not bend it to our convenience. Before we redirect more mana, we must understand what the living wards can tolerate. A solution that leaves the land unable to sustain its people would be no solution at all.”
 
@@ -142,7 +142,7 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 ## Q170 — Oth'varen
 
-**Opening:** “I have kept too much knowledge in one mind for too long. Sera has challenged my conclusions, Dominion engineering specialist has corrected my calculations, and Tarek has made me explain assumptions I scarcely noticed I was making. If this works, others must understand the system without needing me beside them.”
+**Opening:** “I have kept too much knowledge in one mind for too long. Sera has challenged my conclusions, Tovin and Maerith have corrected my calculations, and Tarek has made me explain assumptions I scarcely noticed I was making. If this works, others must understand the system without needing me beside them.”
 
 **Player:** “Are you expecting not to return?”
 
@@ -162,7 +162,7 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 ## Q172 — Tarek
 
-**Opening:** “This junction is vulnerable. The measurements Dominion engineering specialist and I have compared suggest that a change under load could exceed the reach of the safe controls. We need to identify and prepare for the weakness as far as the evidence permits. We cannot assume the final operation will behave exactly like a trial.”
+**Opening:** “This junction is vulnerable. The measurements Tovin Gearwell and I have compared suggest that a change under load could exceed the reach of the safe controls. We need to identify and prepare for the weakness as far as the evidence permits. We cannot assume the final operation will behave exactly like a trial.”
 
 **Player:** “Can we strengthen it?”
 
@@ -172,7 +172,7 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 ## Q173 — Sera
 
-**Opening:** “This is our last bounded test. Tarek has the independent measurements, Dominion engineering specialist has assessed the supports, and the teams know the agreed limits. No full activation. If a reading goes wrong, stop rather than trying to rescue the experiment through improvisation.”
+**Opening:** “This is our last bounded test. Tarek has the independent measurements, Tovin and Maerith have assessed the supports, and the teams know the agreed limits. No full activation. If a reading goes wrong, stop rather than trying to rescue the experiment through improvisation.”
 
 **Player:** “And if it succeeds?”
 
@@ -180,9 +180,9 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 **Completion / aftermath:** “The trial held. The council can authorize the final operation when the teams are ready.”
 
-## Q174 — Dominion expedition commander
+## Q174 — Commander Serynth
 
-**Opening:** “Every team has checked in. The approved transport and restricted gate arrangements are confirmed for this operation. Dominion representative's people and the Kel'vari custodians have each given the permissions required of them. We will not enter the central facility until the expedition is ready.”
+**Opening:** “Every team has checked in. The approved transport and restricted gate arrangements are confirmed for this operation. Draven Korr's authorized teams and the Kel'vari custodians have each given the permissions required of them. We will not enter the central facility until the expedition is ready.”
 
 **Player:** “Then we're prepared?”
 
@@ -190,9 +190,9 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 **Completion / aftermath:** “The final operation is authorized. We move when you're ready.”
 
-## Q175 — Dominion expedition commander
+## Q175 — Commander Serynth
 
-**Opening:** “The controls we need are inside Thes'var's facility. Dominion engineering specialist and Sera have both made clear that destroying the convergence machinery would remove the very means by which we hope to interrupt it. Disable his defenses, secure the approaches and preserve the apparatus the specialists need.”
+**Opening:** “The controls we need are inside Thes'var's facility. Tovin Gearwell and Sera have both made clear that destroying the convergence machinery would remove the very means by which we hope to interrupt it. Disable his defenses, secure the approaches and preserve the apparatus the specialists need.”
 
 **Player:** “We have to preserve his work?”
 
@@ -286,7 +286,7 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 ## Q183 — A World Unbound: Kel'vari and Dominion reports
 
-**Inherited Kel'vari staging; Dominion report roles proposed:** Sel'ora receives the authenticated historical report; Aru'ven participates in the Kel'vari response without claiming authority over all enclaves. The separate Dominion report goes to Dominion investigator and Dominion representative. Both acknowledgements are required before completion. Spoken wording below is WORKING and may be polished without changing the outcomes.
+**Inherited Kel'vari staging; Dominion report roles proposed:** Sel'ora receives the authenticated historical report; Aru'ven participates in the Kel'vari response without claiming authority over all enclaves. The separate Dominion report goes to Scout Brugha and Dominion representative. Both acknowledgements are required before completion. Spoken wording below is WORKING and may be polished without changing the outcomes.
 
 ### Kel'vari report — Sel'ora and Aru'ven
 
@@ -319,17 +319,17 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 **Stage outcome:** Record Kel'vari historical-report acknowledgement and custodial preservation of the evidence. Do not imply a united Kel'vari government, new unrestricted Passage access or knowledge of the fragments' destination.
 
-### Dominion report — Dominion investigator and Dominion representative
+### Dominion report — Scout Brugha and Dominion representative
 
 **Location:** Dominion audience or debriefing location; exact staging remains WORKING. This report is independent of the Kel'vari record.
 
-**Dominion investigator (opening):** “The Shroud began fading when Veilbreaker destroyed the Veil. We must keep that sequence clear.”
+**Scout Brugha (opening):** “The Shroud began fading when Veilbreaker destroyed the Veil. We must keep that sequence clear.”
 
 **Dominion representative:** “And now Nhal's unified threat has ended, though our nations remain divided.”
 
 **Player:** “Will the war end?”
 
-**Dominion investigator:** “Not because of this alone.”
+**Scout Brugha:** “Not because of this alone.”
 
 **Dominion representative:** “Peace will still require choices made by living people. Neither our victory nor the Kel'vari's testimony gives us authority to make those choices for everyone.”
 
@@ -338,7 +338,7 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 - **Concern:** “Then there is still more suffering ahead.”
 
 **Dominion representative (to hope):** “Perhaps. We can make an honest account and refuse to build tomorrow on another lie.”
-**Dominion investigator (to concern):** “Then our reports must name what we know and what we cannot promise.”
+**Scout Brugha (to concern):** “Then our reports must name what we know and what we cannot promise.”
 
 **Stage outcome:** Record independent Dominion acknowledgement; do not claim cross-faction peace, a new Binding, or automatic access to Kel'vari records.
 
@@ -348,7 +348,7 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 **In progress — neither report delivered:** “Two independent accounts remain to be delivered. Neither audience can speak for the other.”
 **In progress — only Kel'vari report outstanding:** “Sel'ora has not yet received the authenticated account. The Dominion cannot speak for the enclaves.”
-**In progress — only Dominion report outstanding:** “The Kel'vari record is secured. Dominion investigator and Dominion representative still require their own report.”
+**In progress — only Dominion report outstanding:** “The Kel'vari record is secured. Scout Brugha and Dominion representative still require their own report.”
 
 **Persistence / skip:** The two acknowledgement facts are independent, durable and idempotent. Skipping dialogue or reconnecting must not erase a completed report or award completion before both reports. Q184 homecoming remains a separate follow-up.
 
@@ -410,4 +410,4 @@ Turn in to Tovin; optional conversation with Pippa afterward. No conclusion to O
 
 ## Review and remaining work
 
-27 unique IDs Q158–184. The superseded Q169 transport-survey script is excluded; its active journal dialogue and locked expiry/custody conditions are preserved. Q183 requires two independent durable acknowledgements and Q184 follows both; all four revised homecoming variants are creator-approved. Preserve their confidentiality-safe dialogue. Q183's Kel'vari speakers unchanged. Dominion authority, engineering/ecological specialists and exact homecoming coordinates remain open; exact permissions, objective-stage dialogue, alternative branches, cinematics, voice, localization and runtime validation remain open. No Covenant source or MMO assets changed.
+27 unique IDs Q158–184. The superseded Q169 transport-survey script is excluded; its active journal dialogue and locked expiry/custody conditions are preserved. Q183 requires two independent durable acknowledgements and Q184 follows both; all four revised homecoming variants are creator-approved. Preserve their confidentiality-safe dialogue. Q183's Kel'vari speakers unchanged. Exact delegated authority, specialist deployment and homecoming coordinates remain open; exact permissions, objective-stage dialogue, alternative branches, cinematics, voice, localization and runtime validation remain open. No Covenant source or MMO assets changed.
