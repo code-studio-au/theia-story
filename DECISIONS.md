@@ -416,3 +416,31 @@ Creator approved the connected three-zone campaign, capital name Urgath, Broken 
 - Optional adventures include martial arena challenges, ancestral tombs, legendary hunts, ancient weapon recovery, livestock defence and traveller rescues.
 
 Preserve existing ancestry, Warrior worship, historical Halfling partnership, distinct clan identities, later revelation timing and action-led racial gameplay baseline. Exact map placement, additional NPCs, Ghorund's ultimate fate after defeat, other boss names, detailed quests and encounter/runtime implementation remain open. Captain Rukhan Graal retains existing review status and role. No game assets changed.
+
+## 2026-12-15 — Vaelari homeland settlements, principal cast and narrative refinements (LOCKED)
+
+Creator approved continuation of the proposed final homeland foundation. Extend the locked Veltharis and connected 1–20 outlines without changing their established events.
+
+### Thalveris (levels 8–14)
+- **Valthren:** principal academic settlement; previously a working name, now adopted.
+- **Serathen Terrace:** mountainside residential and agricultural settlement supporting academic institutions.
+- **Asterion Observatory:** major research centre overlooking the mountain lake, with competing scholastic orders.
+- **Vaults of Therys:** ancient underground complex partly converted into a modern research facility; site of the established zone finale against an escaped experimental guardian.
+- **Archmagister Velrion:** advocates calculated research risks; **Scholar Serathis:** questions experiment safety; **Commander Thalren:** protects mountain settlements and expeditions. Confirm these previously proposed roles and names.
+- **Artisan Maerith:** engineer maintaining magical infrastructure, representing civilian concerns.
+- Scholar Letharis continues from Veltharis, interpreting evidence alongside the player. Optional directions include mountain hunts, stranded researcher rescues, relic recovery, settlement defence and forgotten elven ruins.
+
+### Lorinthal (levels 15–20)
+- **The Silver Promenade:** commercial and residential heart, plazas, gardens, merchants and artisans.
+- **The Scholastic Spires:** prestigious academies, scholastic orders and libraries.
+- **The Archon's Terrace:** seat of government, residence and ceremonial chambers of First Archon Selrion.
+- **The Sealed Arcanum:** underground research complex, site of the established capital containment crisis and final battle.
+- Preserve **First Archon Selrion** as established ruler; confirm **High Magister Vaelthron** (written spelling, resolving earlier spoken Velthron) as research overseer and **Commander Serynth** as capital military contact.
+- **Archivist Elanthir:** historian helping uncover suppressed earlier research warnings.
+- Letharis remains a recurring ally; Maerith can return to help protect civilian magical infrastructure.
+- Optional directions include arcane duelling, stolen relic recovery, escaped magical creatures, ancient archives and civilian assistance.
+
+### Connected character and thematic refinements
+The crisis concerns misunderstood magical forces rather than an engineering or commercial project, distinguishing it from the Halfling arc. The precise phenomenon and magic mechanics remain open; no new magic-system rule is established. Vaelthron genuinely believes the research will benefit civilization; intellectual arrogance blinds him to its dangers rather than deliberate malice defining his role. Letharis develops from a relatively junior researcher into a respected voice whose judgment earns Selrion's recognition. Following the final battle, Selrion honours the player at the Archon's Terrace, acknowledges academic failures and reaffirms responsible discovery. He asks the player to represent Vaelari interests beyond the homeland, providing a narrative bridge to Dominion 20–40 without fixing a specific route or quest implementation.
+
+Preserve existing Veltharis names and cast, local scope, no established Conclave involvement, later revelation timing and the universal action-led gameplay baseline. Ilyss Varen retains existing review status and role; no new homeland role is assigned. Exact map boundaries, further NPC biographies, individual main and optional quests, boss proper names, the exact magical discovery, encounter tuning and runtime implementation remain open. No game assets changed.
