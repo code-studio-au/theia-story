@@ -777,3 +777,40 @@ Barleybridge (approximately levels 6–7):
 - **A Merchant's Misfortune:** recover lost merchandise and rescue stranded travellers.
 
 18 approved concepts. Preserve Tovin's eventual accountability and redemption rather than a fallen mentor arc, and Pippa's continuity. No established Conclave connection or new magic-system rule. Exact levels, contacts, additional NPCs, dialogue, boss names, encounter mechanics and runtime implementation remain open. No game assets changed.
+
+
+## 2026-12-15 — Halfling Deepway Warrens level 8–14 quest catalogue (LOCKED)
+
+Creator explicitly approved the complete zone in one pass: 14 main and six optional quests. Preserve Coppergate, Underwick, the Hollow Ways, Guildmaster Harlan Brasswick, Forewoman Bessa Flintwell, Warden Rollo Deepfoot, Master Tovin Gearwell and Pippa Reedbrook.
+
+### Main quests
+
+Coppergate (approximately levels 8–9):
+1. **The Gates Beneath:** arrive and meet underground guild representatives.
+2. **The Deepway Patrol:** assist Rollo in defending merchants against underground predators.
+3. **A Road Forgotten:** explore collapsed ancestral trade passages with Pippa.
+4. **The Missing Excavators:** rescue trapped excavation workers.
+
+Underwick (approximately levels 10–11):
+5. **The City Beneath the Stone:** explore the partially reclaimed ancestral city and discover its history.
+6. **Machines of the Ancestors:** help Tovin investigate ancient mechanisms.
+7. **The Cost of a Shortcut:** rescue workers endangered by an excavation rushed for commercial deadlines.
+8. **Beneath the Guild's Ambition:** assist Bessa in investigating unsafe restoration practices.
+9. **Guardians Awakened:** defend Underwick against malfunctioning mechanical guardians.
+
+The Hollow Ways (approximately levels 12–14):
+10. **Through Forgotten Waters:** explore underground waterways with Pippa.
+11. **The Rival Expedition:** rescue a competing guild expedition trapped in the ruins.
+12. **The Ancient Engineering Hall:** discover an abandoned engineering complex.
+13. **The Guardian Below:** defeat a powerful ancestral mechanical guardian in the principal zone encounter.
+14. **A Greater Invention:** discover recovered machinery is being incorporated into the Brightwater Conflux project; Tovin is enthusiastic and Bessa expresses serious reservations.
+
+### Optional quests
+- **The Deepway Delicacy:** hunt underground creatures and gather ingredients for a traditional feast.
+- **The Lost Cartographer:** rescue an explorer and recover unfinished maps.
+- **Pippa's Greatest Discovery:** follow an ancient treasure trail through forgotten chambers.
+- **The Underground Angler:** investigate unusual creatures in subterranean waterways.
+- **A Home Reclaimed:** help a family restore its ancestral residence.
+- **The Beast of the Hollow Ways:** track and defeat a legendary underground predator.
+
+Deepway Warrens has 20 approved concepts (14 main, six optional), bringing the Halfling total to 38 (26 main, 12 optional). Preserve Tovin's overconfidence and eventual redemption rather than a fallen mentor arc; Bessa provides a safety-focused counterbalance and Pippa sustains exploration. No established Conclave connection or new magic-system rule. Exact levels, contacts, additional NPCs, dialogue, boss names, encounter mechanics and runtime implementation remain open. No game assets changed.
