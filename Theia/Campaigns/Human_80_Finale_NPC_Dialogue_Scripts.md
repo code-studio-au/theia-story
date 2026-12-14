@@ -15,13 +15,23 @@
 
 ## Q176 — Thes'var
 
-**Turn-in contact: Sera (LOCKED).** Turn in only after all objectives in the [canonical campaign](Human_1_80_Canonical_Campaign.md) are complete. The dialogue wording below remains WORKING.
+**Turn-in contact: Sera (LOCKED).** Turn in only after all objectives in the [canonical campaign](Human_1_80_Canonical_Campaign.md) are complete. The pre-combat exchange below is creator-approved (15 December 2026); aftermath wording remains working.
 
-**Opening:** “You have spent your journey undoing our work, yet you stand inside the only system capable of shaping what comes next. The others mistook devotion, deception and force for the means to secure our purpose. I built something that could endure beyond any one of them. You should understand its value by now.”
+**Shared pre-combat confrontation (LOCKED):**
 
-**Player:** “You are giving Nhal a form.”
+**Oth'varen:** “You've seen the measurements. You know inversion can break the pattern that sustains him.”
 
-**Response:** “I am giving direction to what cannot be stopped. The old order failed because it refused to accept change.”
+**Thes'var:** “Yes. Your work succeeds on its own terms. That is precisely why I cannot allow it to continue.”
+
+**Oth'varen:** “We once disagreed because we wanted to understand the same thing. Now you would preserve his will at the expense of everyone who must live beneath it.”
+
+**Thes'var:** “I understand what you intend to protect. I reject the future you would preserve.”
+
+**Player:** “You know what Nhal will do.”
+
+**Thes'var:** “I know whom I serve. I know what I have chosen.”
+
+**Combat:** Use the [shared finale sequence](Shared_80_Finale_Confrontation_and_Sequencing.md). Thes'var dies permanently; the final sabotage is discovered afterward.
 
 **Completion / aftermath:** “Sera, after the fight: Thes'var is dead. Don't touch the central alignment until we've checked his final commands.”
 
