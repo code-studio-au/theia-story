@@ -134,9 +134,15 @@
 
 ## SCENE H80-176/181 — The Architect's defeat and the Sixth Scholar's choice
 
-**Q176, Thes'var confrontation**
+**Q176, Thes'var confrontation — shared Covenant/Dominion (LOCKED 15 December 2026)**
 
-**Thes'var:** “You call this a prison broken. I call it a design finally allowed to reach its purpose.”
+**Oth'varen:** “You've seen the measurements. You know inversion can break the pattern that sustains him.”
+
+**Thes'var:** “Yes. Your work succeeds on its own terms. That is precisely why I cannot allow it to continue.”
+
+**Oth'varen:** “We once disagreed because we wanted to understand the same thing. Now you would preserve his will at the expense of everyone who must live beneath it.”
+
+**Thes'var:** “I understand what you intend to protect. I reject the future you would preserve.”
 
 **Player:** “You know what Nhal will do.”
 
