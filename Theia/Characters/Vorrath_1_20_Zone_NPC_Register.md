@@ -1,6 +1,6 @@
 # Vorrath — Level 1–20 zone and NPC register
 
-**Status:** Derived working index following the [Dwarven register](Dwarven_1_20_Zone_NPC_Register.md). [Quest catalogue](../Campaigns/Vorrath_1_20_Quest_Catalogue.md) · [creator decisions](../../DECISIONS.md). Approved names and events remain locked; editorial IDs, hub/contact assignments and unnamed supporting roles remain provisional. No precise placements or runtime definitions.
+**Status:** Derived working index following the [Dwarven register](Dwarven_1_20_Zone_NPC_Register.md). [Quest catalogue](../Campaigns/Vorrath_1_20_Quest_Catalogue.md) · [creator decisions](../../DECISIONS.md). Approved names, events, editorial IDs and hub/contact role assignments are locked for narrative planning; unnamed contacts remain role labels. No precise placements or runtime definitions.
 
 ## Vorak Coast (1–7)
 
