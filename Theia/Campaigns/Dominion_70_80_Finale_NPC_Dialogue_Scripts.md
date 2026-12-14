@@ -352,7 +352,7 @@ Recall OR-M01 and OR-M09. Drogun is the proposed returning contact; his visit to
 
 **Drogun:** “You stood here once to learn your first oath. I told you that strength meant little without discipline. You have carried that lesson farther than I could have imagined.”
 
-**Player:** “Oth'varen held the alignment. He did not live to see what followed.”
+**Player:** “Someone held the line so the rest of us could come home.”
 
 **Drogun:** “Then remember what he gave, not only what you defeated. The three clans still have their duties. So do we. But today, you are home.”
 
@@ -364,7 +364,7 @@ Recall VA-M01 and VA-M30. Proposed reunion at the original learning hub.
 
 **Letharis:** “I remember the questions we asked when you first arrived. I used to think the answer was the most important part.”
 
-**Player:** “Oth'varen found an answer. It cost him his life.”
+**Player:** “Someone found an answer. It cost him his life.”
 
 **Letharis:** “Then we must remember the person who found it, and why he chose to act. Knowledge is a responsibility. I hope we never forget that again. Welcome home.”
 
@@ -390,7 +390,7 @@ Recall HF-M01, HF-M04 and HF-M40. Proposed reunion by the river with a small, sa
 
 **Pippa:** “It hasn't sunk yet. That's practically a triumph.”
 
-**Tovin:** “We heard what happened. I'm sorry about Oth'varen. I wish he'd been able to come home too.”
+**Tovin:** “You look like someone who has carried a great deal. I'm glad you made it home.”
 
 **Pippa:** “Come on. Sit with us a while. The next adventure can wait until tomorrow.”
 
