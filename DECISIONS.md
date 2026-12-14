@@ -742,3 +742,38 @@ Rath Kavor has 19 approved concepts (13 main, six optional); the complete Vorrat
 ## 2026-12-15 — Vorrath level 1–20 consolidated quest catalogue and NPC register (LOCKED)
 
 Creator explicitly approved the consolidated [quest catalogue](Theia/Campaigns/Vorrath_1_20_Quest_Catalogue.md) and [zone and NPC register](Theia/Characters/Vorrath_1_20_Zone_NPC_Register.md), including editorial quest IDs, narrative hub assignments and proposed quest giver/turn-in role assignments. Vorak Coast: 11 main and six optional; Tharok Reach: 13 main and six optional; Rath Kavor: 13 main and six optional. Total 55 quests (37 main, 18 optional). Preserve Zharok's gradual transformation, final defeat and the Vorrath's enduring faith. His ultimate fate remains open. Unnamed contacts remain role labels; detailed dialogue, additional NPC names, exact placements and level tuning, other boss identities, encounter mechanics and runtime implementation remain open. No new Conclave connection, divine intervention or magic-system rule established. No game assets changed.
+
+
+## 2026-12-15 — Halfling Rivermeet Vale level 1–7 quest catalogue (LOCKED)
+
+Creator approved the entire opening zone in one pass: 12 main and six optional quest concepts. Preserve Master Tovin Gearwell as generous, enthusiastic, sometimes overconfident mentor, Captain Merrin Stonefoot as military contact, and Pippa Reedbrook as recurring exploration companion. Tone begins lively and adventurous, with humour gradually giving way to the mystery of ancestral machinery.
+
+### Main quests
+
+Willowford (approximately levels 1–3):
+1. **A Small Beginning:** meet Tovin and test his latest invention with unexpected consequences.
+2. **Trouble in the Fields:** protect farmers from dangerous wildlife and recover stolen supplies.
+3. **The Mill That Stopped:** investigate a damaged watermill and clear hostile creatures from irrigation tunnels.
+4. **An Explorer's Ambition:** accompany Pippa on an expedition into forgotten ruins.
+
+Cogbrook (approximately levels 4–5):
+5. **The Inventor's Challenge:** assist engineers in testing experimental inventions.
+6. **Something Beneath the Workshop:** investigate underground disturbances and malfunctioning ancestral machinery.
+7. **A Caravan Overdue:** find missing merchants and rescue survivors from roadside attackers.
+8. **The Guilds Disagree:** investigate competing claims over recovered machinery and commercial pressures.
+
+Barleybridge (approximately levels 6–7):
+9. **Trouble at the Crossing:** defend the trading settlement against hostile creatures.
+10. **Beneath the River:** explore abandoned underground waterways with Pippa.
+11. **The Forgotten Mechanism:** confront a malfunctioning ancestral guardian in the principal zone encounter.
+12. **Into the Deepway:** accompany Tovin and Pippa toward Coppergate to investigate the machinery's origins.
+
+### Optional quests
+- **The Great River Race:** competitive boating challenge.
+- **An Invention Too Far:** recover escaped experimental contraptions.
+- **The Missing Recipe:** help a family recover a treasured recipe and gather ingredients.
+- **The Riverbank Menace:** hunt a legendary river predator.
+- **Pippa's Treasure Map:** follow clues to a forgotten treasure chamber.
+- **A Merchant's Misfortune:** recover lost merchandise and rescue stranded travellers.
+
+18 approved concepts. Preserve Tovin's eventual accountability and redemption rather than a fallen mentor arc, and Pippa's continuity. No established Conclave connection or new magic-system rule. Exact levels, contacts, additional NPCs, dialogue, boss names, encounter mechanics and runtime implementation remain open. No game assets changed.
