@@ -459,3 +459,15 @@ Goruk opens during seasonal gathering preparations. Champion Drogun introduces m
 - **Ashes on the Road:** investigate a destroyed supply caravan, first hint of organized outlaw activity.
 
 Optional directions: hunting, crafting, ancestral rituals, exploration and small civilian stories. Establish personal connections and Flame Clan culture before expanding to Durgan Hold and revealing the Broken Oath conspiracy. Exact quest levels, dialogue, objectives beyond these concepts, NPC placements, remaining quest catalogue and runtime data are open. Existing three-clan canon and zone boundaries remain unchanged. No game assets changed.
+
+
+## 2026-12-15 — Drumak middle quest progression (LOCKED)
+
+Creator approved the proposed Durgan Hold progression (approximately levels 3–5), following the five locked Goruk opening concepts.
+
+- **The Road to Durgan:** escort a supply caravan through dangerous territory.
+- **Fires of the Forge:** help restore production disrupted by attacks on mining settlements.
+- **An Enemy Among Us:** investigate stolen weapons and discover Orcish outlaws drawn from multiple clans.
+- **Honour Before Vengeance:** prevent Flame Clan warriors retaliating against innocent Stone Clan traders. Drogun teaches discipline over anger.
+
+Optional adventure directions: abandoned mines, wounded veterans, blacksmithing, escaped war beasts and an ancient battlefield. Reveal the Broken Oath conspiracy gradually; the outlaws are not a fourth clan and no whole clan is implicated. Exact quest tuning, dialogue, optional quest scripts and later encounters remain open. No game assets changed.
