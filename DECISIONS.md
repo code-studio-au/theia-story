@@ -484,3 +484,14 @@ Creator approved the final Drumak main quest section (approximately levels 5–7
 - **The Broken Oath:** defeat the local outlaw commander and recover evidence of deliberate attempts to turn Drumak and Broggan against one another.
 
 The fortress assault includes allied warriors fighting beside the player. Following victory, Drogun entrusts the player with delivering the recovered evidence to Champion Uldrok in Broggan; Mogra warns that historical rivalries will complicate persuasion. Drumak now has 14 approved main quest concepts and an approved planning target of six substantial optional quests with civilian stories, exploration and combat variety. Individual optional concepts, exact levels, dialogue, boss name, encounter mechanics and runtime implementation remain open. Preserve exactly three Great Clans; the Broken Oath is an outlaw faction, not a clan, and no Conclave connection is established. No game assets changed.
+
+
+## 2026-12-15 — Drumak optional quest catalogue (LOCKED)
+
+Creator explicitly approved all six optional quest concepts:
+
+- Goruk (levels 1–3): **The Last Hunt** — accompany an ageing hunter on a final expedition to honour a promise to his fallen brother; **A Smith's Promise** — help Kargun recover materials and forge a ceremonial weapon for a young warrior preparing for their first oath.
+- Durgan Hold (levels 3–5): **Beneath the Mountain** — explore an abandoned mine, rescue trapped miners and defeat its resident creature; **The Unbroken Warrior** — help a wounded veteran rediscover purpose by training young warriors and defending livestock from escaped war beasts.
+- Ashen Plains (levels 5–7): **Echoes of the Fallen** — explore an ancestral tomb, recover ceremonial relics and help Mogra restore a forgotten memorial; **The Beast of the Ashen Plains** — multi-stage legendary beast hunt culminating in an optional boss encounter.
+
+Drumak now has 20 approved quest concepts (14 main, six optional). Preserve independent civilian, cultural, exploration, crafting and combat stories rather than linking all quests to the Broken Oath. Exact levels, dialogue, additional NPC and boss names, detailed objectives and runtime implementation remain open. Dwarven questline remains the authoring benchmark. No game assets changed.
