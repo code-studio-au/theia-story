@@ -20,6 +20,20 @@ Creator-approved: preserve Keeper creation, Seeker worship, guild governance, an
 
 One continuous local homeland adventure, not three unrelated guild disputes or a world-spanning conspiracy. No Conclave connection is established; preserve later revelation timing. The universal racial gameplay baseline applies. Exact map boundaries, settlements, NPC names and biographies, guild identities, experiment mechanics, enemy and boss identities, individual quests and runtime implementation remain open. No game assets are changed.
 
+## 2026-12-15 — Deepway Warrens settlements and principal cast (LOCKED)
+
+Creator approved the following level 8–14 Halfling homeland details:
+- Coppergate: inhabited, fortified underground trading settlement at the entrance to the ancestral cities; principal quest hub.
+- Underwick: ancient, partially reclaimed city with workshops, abandoned residential districts and extensive ancestral machinery.
+- The Hollow Ways: network of collapsed and forgotten passages, ruined settlements and underground waterways, supporting exploration and combat.
+- Guildmaster Harlan Brasswick: oversees excavation and restoration under commercial pressure.
+- Forewoman Bessa Flintwell: practical engineer prioritising worker safety and challenging questionable guild decisions.
+- Warden Rollo Deepfoot: commands underground patrols protecting merchants and excavation teams.
+- Recurring proposed Rivermeet characters Pippa Reedbrook and Tovin Gearwell continue here as exploration companion and inventor involved in restoring ancestral machinery respectively. Their broader Rivermeet details remain pending separate approval.
+- Adventure includes rescues, burrowing creatures, ancient mechanical guardians, treasure chambers and rival expeditions. A major encounter in an abandoned engineering complex reveals recovered machinery is being incorporated into a larger Brightwater Conflux project, leading into the capital arc.
+
+Preserve the approved mentor redemption ending and action-led gameplay baseline. Exact map placement, quest scripts, boss identity, mechanics and runtime implementation remain open. Rivermeet settlement names and Brightwater local cast are not locked by this decision. No game assets changed.
+
 ## Notable characters
 
 - [Nemi Brindlewick](../../Characters/Campaign%20Cast/Nemi%20Brindlewick.md) — garrison quartermaster; Needs Review.
