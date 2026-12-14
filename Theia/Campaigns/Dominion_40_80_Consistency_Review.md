@@ -53,3 +53,7 @@ Four simplified main-chain traversals from Q091 passed without optional quests; 
 ### High Ruler approval — 15 December
 
 Draven Korr is creator-locked as the current Orc Dominion High Ruler and the same brother of the murdered Great Clan delegate. Q117's first-person account is now supported. Remaining approval scope is supporting cast, delegated authority, Q106/Q108 evidence routes and Q176 proposed dialogue. This supersedes the earlier unresolved identity/continuity status; no runtime or game asset changes.
+
+### Supporting cast and evidence routes approved — 15 December
+
+Creator approved the named supporting cast in the register and explicitly locked Q106/Q108. The clandestine authenticated-copy route and compromised Dominion archive route are now narrative decisions, not open approval issues. Exact custody, permissions, archive sites, deployment, specific escort selection, delegated representative and encounter mechanics remain open. The Q176 shared confrontation wording remains the outstanding explicit narrative approval; integration and final review follow. Historical audit findings above retain their original context. No runtime or Covenant changes.
