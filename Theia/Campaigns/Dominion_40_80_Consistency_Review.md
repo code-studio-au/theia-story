@@ -57,3 +57,7 @@ Draven Korr is creator-locked as the current Orc Dominion High Ruler and the sam
 ### Supporting cast and evidence routes approved — 15 December
 
 Creator approved the named supporting cast in the register and explicitly locked Q106/Q108. The clandestine authenticated-copy route and compromised Dominion archive route are now narrative decisions, not open approval issues. Exact custody, permissions, archive sites, deployment, specific escort selection, delegated representative and encounter mechanics remain open. The Q176 shared confrontation wording remains the outstanding explicit narrative approval; integration and final review follow. Historical audit findings above retain their original context. No runtime or Covenant changes.
+
+### Shared Q176 confrontation approved — 15 December
+
+Creator explicitly locked the six-line pre-combat dialogue. The approved exchange has been incorporated into both faction finale scripts and the common key-scene and cinematic references. This closes the prior explicit dialogue approval issue; remaining work includes integrating other approved cast assignments, checking shared handoffs and completing final narrative review. Exact staging, runtime prerequisites and gameplay implementation remain open. No canonical outcomes or game assets changed.
