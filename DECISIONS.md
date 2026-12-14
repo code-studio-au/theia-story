@@ -663,3 +663,39 @@ Creator approved the entire opening zone in one pass: 11 main and six optional q
 - **A Lantern in the Darkness:** defend an isolated lighthouse keeper's home during a storm.
 
 17 approved quest concepts. Detailed dialogue, additional NPCs, exact placements and levels, boss names, encounter mechanics and runtime implementation remain open. No new Conclave connection or magic-system rule established; no game assets changed.
+
+
+## 2026-12-15 — Vorrath Tharok Reach level 8–14 quest catalogue (LOCKED)
+
+Creator explicitly approved the complete zone in one pass: 13 main and six optional quests. Preserve Thar Vok, Kharoth, the Steps of Ascension, High Cleric Vorath, Warden Dravok, Sister Rathara and Zharok's gradual transformation.
+
+### Main quests
+
+Thar Vok (approximately levels 8–9):
+1. **The Mountain Pilgrimage:** escort pilgrims through dangerous mountain passes to the monastery.
+2. **The Teachings of the Faithful:** meet Vorath and learn traditional spiritual disciplines.
+3. **Guardians of the Pass:** help Dravok defend pilgrimage routes against predators.
+4. **The Price of Endurance:** help Rathara rescue pilgrims injured during increasingly demanding trials.
+
+Kharoth (approximately levels 10–11):
+5. **The Missing Pilgrims:** investigate a group missing after an unsanctioned pilgrimage.
+6. **Sanctuary in the Mountains:** defend Kharoth against hostile creatures and protect recovering pilgrims.
+7. **Strength Through Suffering:** accompany Zharok on a spiritual expedition and witness his hardening convictions.
+8. **A Question of Wisdom:** help Rathara rescue abandoned pilgrims while Vorath challenges Zharok's interpretation.
+
+Steps of Ascension (approximately levels 12–14):
+9. **The Forgotten Sanctuaries:** explore cliffside shrines and recover sacred teachings.
+10. **Beyond the Sacred Laws:** discover preparations for an unauthorized ritual.
+11. **The Trial Unleashed:** battle hostile manifestations from the failed ritual and rescue trapped pilgrims.
+12. **The Wrath of Ascension:** defeat the powerful creature unleashed during the disaster.
+13. **Divided by Faith:** Zharok rejects Vorath's warnings, interprets the disaster as insufficient devotion and departs for Rath Kavor; the player follows.
+
+### Optional quests
+- **The Cliffside Hunter:** hunt a legendary mountain predator.
+- **A Pilgrim's Promise:** help an elderly pilgrim complete a lifelong journey.
+- **The Forgotten Bell:** recover a ceremonial bell from an abandoned sanctuary.
+- **The Healer's Burden:** help Rathara treat travellers and gather medicinal supplies.
+- **Beneath the Monastery:** explore forgotten chambers under Thar Vok.
+- **Against the Mountain:** rescue stranded climbers during a severe storm.
+
+Zharok sincerely believes he is helping his people; his compassion is increasingly overshadowed by conviction. Preserve the established religious identity and the gradual mentor conflict. No new Conclave connection, divine intervention or magic-system rule is established. Detailed dialogue, additional NPCs, boss names, exact levels and placements, encounter mechanics and runtime implementation remain open. No game assets changed.
