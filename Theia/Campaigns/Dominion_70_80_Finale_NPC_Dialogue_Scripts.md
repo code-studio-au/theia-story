@@ -342,13 +342,13 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 **Persistence / skip:** The two acknowledgement facts are independent, durable and idempotent. Skipping dialogue or reconnecting must not erase a completed report or award completion before both reports. Q184 homecoming remains a separate follow-up.
 
-## Q184 homecoming dialogue drafts
+## Q184 homecoming dialogue (APPROVED)
 
-All four variants use a single editorial quest and equivalent reward; completion is conversation with the nominated contact. No mandatory optional starter quests or new combat. Exact placement and contact availability pending review.
+**Creator-approved 15 December 2026:** All four variants, dialogue and named homeland contacts are locked. Both Q183 reports are required first. All variants use a single editorial quest and equivalent reward; conversation with the nominated contact completes Q184. No mandatory optional starter quests, new combat or confidential Guardian disclosure. Exact coordinates, staging and runtime availability remain implementation work.
 
 ### Orc — Goruk, Drumak (Drogun)
 
-Recall OR-M01 and OR-M09. Drogun is the proposed returning contact; his visit to Goruk is a staging proposal, not a permanent new placement.
+Recall OR-M01 and OR-M09. Drogun is the approved returning contact at Goruk; exact staging is not a permanent new placement.
 
 **Drogun:** “You stood here once to learn your first oath. I told you that strength meant little without discipline. You have carried that lesson farther than I could have imagined.”
 
@@ -360,7 +360,7 @@ Turn in to Drogun. Do not resolve Ghorund's fate or establish a new supreme clan
 
 ### Vaelari — Selvaris, Veltharis (Letharis)
 
-Recall VA-M01 and VA-M30. Proposed reunion at the original learning hub.
+Recall VA-M01 and VA-M30. Approved reunion at the original learning hub; exact staging remains open.
 
 **Letharis:** “I remember the questions we asked when you first arrived. I used to think the answer was the most important part.”
 
@@ -384,7 +384,7 @@ Turn in to Uratha. Zharok's fate remains unresolved; retain Vorrath faith.
 
 ### Halfling — Willowford, Rivermeet Vale (Tovin; Pippa supporting)
 
-Recall HF-M01, HF-M04 and HF-M40. Proposed reunion by the river with a small, safely tested invention; exact prop open.
+Recall HF-M01, HF-M04 and HF-M40. Approved reunion by the river with a small, safely tested invention; exact prop open.
 
 **Tovin:** “Before you ask, yes, I tested it. Twice. And Pippa made me test it a third time.”
 
@@ -400,4 +400,4 @@ Turn in to Tovin; optional conversation with Pippa afterward. No conclusion to O
 
 ## Review and remaining work
 
-27 unique IDs Q158–184. The superseded Q169 transport-survey script is excluded; its active journal dialogue and locked expiry/custody conditions are preserved. Q183 requires two independent durable acknowledgements and Q184 follows both; homecoming variants are drafts, not approved. At homecoming, disclose only information the NPC is permitted to know; revise explicit Oth'varen references if restricted. Q183's Kel'vari speakers unchanged. Dominion authority, engineering/ecological specialists and final homecoming contact locations remain proposed; exact permissions, objective-stage dialogue, alternative branches, cinematics, voice, localization and runtime validation remain open. No Covenant source or MMO assets changed.
+27 unique IDs Q158–184. The superseded Q169 transport-survey script is excluded; its active journal dialogue and locked expiry/custody conditions are preserved. Q183 requires two independent durable acknowledgements and Q184 follows both; all four revised homecoming variants are creator-approved. Preserve their confidentiality-safe dialogue. Q183's Kel'vari speakers unchanged. Dominion authority, engineering/ecological specialists and exact homecoming coordinates remain open; exact permissions, objective-stage dialogue, alternative branches, cinematics, voice, localization and runtime validation remain open. No Covenant source or MMO assets changed.
