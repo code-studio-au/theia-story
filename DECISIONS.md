@@ -814,3 +814,40 @@ The Hollow Ways (approximately levels 12–14):
 - **The Beast of the Hollow Ways:** track and defeat a legendary underground predator.
 
 Deepway Warrens has 20 approved concepts (14 main, six optional), bringing the Halfling total to 38 (26 main, 12 optional). Preserve Tovin's overconfidence and eventual redemption rather than a fallen mentor arc; Bessa provides a safety-focused counterbalance and Pippa sustains exploration. No established Conclave connection or new magic-system rule. Exact levels, contacts, additional NPCs, dialogue, boss names, encounter mechanics and runtime implementation remain open. No game assets changed.
+
+
+## 2026-12-15 — Halfling Brightwater Conflux level 15–20 quest catalogue (LOCKED)
+
+Creator explicitly approved the entire capital quest outline, completing the Halfling homeland catalogue. Preserve the established districts, principal cast, optimistic resolution and Tovin's accountability and redemption.
+
+### Main quests (14)
+
+Guildheart and Ironwheel Quarter (approximately levels 15–16):
+1. **The City of Bridges:** arrive and meet First Councillor Elara Copperwick.
+2. **The Grand Invention:** accompany Tovin to inspect Guildmaster Osric Cogsworth's river regulation project.
+3. **Goods and Guilds:** protect trading shipments and establish relationships with local merchants.
+4. **An Engineer's Pride:** assist engineers preparing the ancestral machinery for operation.
+
+Rivercross Docks (approximately levels 17–18):
+5. **Cracks in the Design:** investigate damaged floodgates and increasingly frequent mechanical failures.
+6. **The Missing Engineers:** rescue an engineering crew trapped beneath the docks.
+7. **Warnings Ignored:** discover Osric disregarded safety concerns to meet commercial deadlines.
+8. **A Mentor's Doubt:** Tovin begins acknowledging his mistakes and helps investigate the machinery.
+9. **Against the Current:** defend the harbour against hostile mechanical guardians.
+
+Capital crisis and Oldwater Vaults (approximately levels 19–20):
+10. **When the Rivers Rise:** fight through flooded districts and rescue trapped citizens.
+11. **Bridges of Hope:** assist Commander Bram Oakfoot in securing evacuation routes.
+12. **Into the Oldwater Vaults:** descend beneath the capital alongside Tovin and Pippa.
+13. **The Ancient Colossus:** battle the enormous ancestral construct while Tovin works to disable the machinery and Pippa guides rescue teams. Quest title does not establish a boss proper name.
+14. **Together We Rebuild:** witness the council acknowledge its failures, Osric face a formal inquiry, and Tovin accept responsibility and commit to reconstruction.
+
+### Optional quests (6)
+- **The Brightwater Invention Fair:** participate in competitive invention trials.
+- **Pirates of the Conflux:** defend merchant vessels against river pirates.
+- **Secrets of the Smugglers:** investigate an underground smuggling operation.
+- **Pippa's Ultimate Treasure:** explore a hidden ancestral treasure chamber.
+- **A Merchant's Second Chance:** help a struggling merchant rebuild their business.
+- **Champion of the River:** confront a legendary aquatic creature.
+
+Brightwater Conflux has 20 approved concepts (14 main, six optional). The complete Halfling level 1–20 catalogue totals 58 (40 main, 18 optional), including Rivermeet Vale 18 and Deepway Warrens 20. The guilds cooperate to rebuild and the player is recognised for uniting them. Tovin remains an ally and actively helps resolve the crisis, distinguishing this ending from the Vorrath. No established Conclave connection or new magic-system rule. Exact levels, contacts, additional NPCs, dialogue, boss names, encounter mechanics and runtime implementation remain open. No game assets changed.
