@@ -4,7 +4,7 @@
 
 ## Political authority
 
-The World Bible establishes a Dominion High Ruler chosen through trials, with champions nominated by all four member civilizations. This is an alliance office, not a supreme hereditary Orc clan office. The historic High Ruler's brother was the official Great Clan delegate killed at the Shattered Delegation. Do not infer that the officeholder cannot have changed or that a clan champion governs the Dominion. The historical working personal name Draven Korr is not approved final canon; retain the title until confirmed. Q117's first-person account requires confirmation that the incumbent is the historical brother; otherwise use an authenticated historical account and a current officeholder's response without first-person claims. Q127 limited expedition mandate and Q171/Q183 alliance authorization/report go to the High Ruler or a specifically authorized representative. No authority over Kel'vari land.
+The World Bible establishes a Dominion High Ruler chosen through trials, with champions nominated by all four member civilizations. This is an alliance office, not a supreme hereditary Orc clan office. The historic High Ruler's brother was the official Great Clan delegate killed at the Shattered Delegation. Creator-locked 15 December 2026: the current High Ruler is Draven Korr, an Orc and the same officeholder whose brother died at the conference. Q117's first-person account is now supported; the exact spoken wording remains working. Do not conflate alliance office with clan leadership. Q127 limited expedition mandate and Q171/Q183 alliance authorization/report go to the High Ruler or a specifically authorized representative. No authority over Kel'vari land.
 
 ## Proposed reuse
 
@@ -27,4 +27,4 @@ Q106 requires authenticated Edric correspondence through independently preserved
 
 ## Next steps
 
-Confirm High Ruler identity/continuity and proposed cast before applying substitutions to dialogue. Then reconcile Q176 confrontation and Q181 sequencing, approve Q184 homecomings and run final narrative review. Physical locations, delegation permissions, XP and runtime remain open. No Covenant or game asset changes.
+High Ruler identity and continuity are approved; confirm the proposed supporting cast before applying its substitutions to dialogue. Q184 homecomings are approved; review the proposed Q176 confrontation wording and run final narrative review. Physical locations, delegation permissions, XP and runtime remain open. No Covenant or game asset changes.
