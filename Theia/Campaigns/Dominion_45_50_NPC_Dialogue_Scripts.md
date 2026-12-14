@@ -138,7 +138,7 @@ Require equivalent Q103 completion. The High Ruler's brother was a Great Clan ch
 
 **Completion:** “The warnings are sent. We still need to translate the oldest terms.”
 
-## Q117 — High Ruler (proposed Dominion audience)
+## Q117 — High Ruler Draven Korr (identity LOCKED; dialogue working)
 
 **Opening:** “My brother argued against those talks. I persuaded him to attend because I believed his voice belonged at that meeting. He went as our delegate, and he never returned. For years we have carried that loss. Now you bring me evidence that someone intended us to carry it into every battle that followed.”
 
@@ -160,4 +160,4 @@ Require equivalent Q103 completion. The High Ruler's brother was a Great Clan ch
 
 ## Review
 
-15 IDs, Q104–118, each with opening, player response, NPC response and completion. Q114 attribution independently verified; Q115 permanent death and Q116 orders retained; Q117 corrected Dominion record does not end hostilities; Q118 Veilbreaker lead handed to Sera. Exact political audience authority, investigator/escort identities, archive permissions and locations, dialogue branches, objective-specific progress lines and runtime validation remain open. No Covenant scripts or game assets changed.
+15 IDs, Q104–118, each with opening, player response, NPC response and completion. Q114 attribution independently verified; Q115 permanent death and Q116 orders retained; Q117 corrected Dominion record does not end hostilities; Q118 Veilbreaker lead handed to Sera. Exact audience staging, investigator/escort identities, archive permissions and locations, dialogue branches, objective-specific progress lines and runtime validation remain open. No Covenant scripts or game assets changed.
