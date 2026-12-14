@@ -17,6 +17,23 @@ The historical import table below records source provenance and is **not** the c
 
 The older 1–60 campaign, quest register and imported review materials below are historical references only. Their old quest counts, progression and finale do not override the approved 1–80 campaign. Historical source documents may still contain unreconciled details; do not delete them without comparison and link verification.
 
+## All racial homeland campaigns — levels 1–20
+
+The [unified eight-race overview](RACIAL_1_20_OVERVIEW.md) indexes 369 quest concepts across 24 homeland zones: Covenant 148 (85 main, 63 optional), Dominion 221 (149 main, 72 optional). These are narrative concepts, not executable quests. The Dwarven campaign is the authoring-quality benchmark, not a numerical cap.
+
+## Dominion racial campaigns — levels 1–20
+
+All four Dominion homeland quest catalogues are approved: Orcs (42 main / 18 optional), Vaelari (30 / 18), Vorrath (37 / 18), Halflings (40 / 18). Retain all 60 Orc quests for progression testing.
+
+| Race | Campaign catalogue | Zone and NPC register |
+|---|---|---|
+| Orcs | [60 quests](Theia/Campaigns/Orc_1_20_Quest_Catalogue.md) | [Register](Theia/Characters/Orc_1_20_Zone_NPC_Register.md) |
+| Vaelari | [48 quests](Theia/Campaigns/Vaelari_1_20_Quest_Catalogue.md) | [Register](Theia/Characters/Vaelari_1_20_Zone_NPC_Register.md) |
+| Vorrath | [55 quests](Theia/Campaigns/Vorrath_1_20_Quest_Catalogue.md) | [Register](Theia/Characters/Vorrath_1_20_Zone_NPC_Register.md) |
+| Halflings | [58 quests](Theia/Campaigns/Halfling_1_20_Quest_Catalogue.md) | [Register](Theia/Characters/Halfling_1_20_Zone_NPC_Register.md) |
+
+Vaelari, Vorrath and Halfling hub and contact roles are approved narrative planning; Orc contact assignments remain working design. Detailed dialogue, supporting names, precise placements, encounter mechanics and runtime implementation remain open. Dominion level 20–40 routes are not yet established.
+
 ## Covenant racial campaigns — levels 1–20
 
 All four Covenant racial openings are now documented: Human (Q001–Q034: 19 main / 15 optional), Aelari (18 / 16), Dwarven (24 / 16), and Korrath (24 / 16). **148 homeland quest concepts across 12 existing zones.** The Human narrative is locked, Aelari is approved for further work, and the Dwarven and Korrath narrative baselines are approved; detailed authoring and runtime implementation remain separately scoped.
@@ -64,7 +81,7 @@ approve executable quest data or engineering changes.
 3. **[Interwoven Chronicle](THEIA_INTERWOVEN_CHRONICLE.md)** is the historical
    narrative, subject to creator decisions. Proposed connective material is not
    automatically locked canon.
-4. **Racial campaign authority:** the [Covenant racial overview](COVENANT_RACIAL_1_20_OVERVIEW.md) indexes each distinct homeland campaign and its approval status. The **[Canonical Human 1–80 Campaign](Theia/Campaigns/Human_1_80_Canonical_Campaign.md)**
+4. **Racial campaign authority:** the [unified racial overview](RACIAL_1_20_OVERVIEW.md) indexes each distinct homeland campaign and its approval status. The **[Canonical Human 1–80 Campaign](Theia/Campaigns/Human_1_80_Canonical_Campaign.md)**
    governs approved Human launch progression, revelations, deaths and ending.
 5. **[Quest Authoring Manifest](Theia/Campaigns/Human_1_80_Current_Quest_Authoring_Manifest.json)**
    is the single working inventory of 184 Human quest concepts. It must conform to
