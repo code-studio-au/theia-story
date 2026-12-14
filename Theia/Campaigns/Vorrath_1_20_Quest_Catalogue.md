@@ -1,6 +1,6 @@
 # Vorrath — Level 1–20 quest catalogue
 
-**Status:** All 55 quest concepts and titles approved in [creator decisions](../../DECISIONS.md). Editorial IDs, hub assignments and NPC offer/turn-in roles are working proposals, not runtime definitions. Dwarven quality benchmark, not numerical cap. Preserve Zharok's gradual transformation, religious identity and open ultimate fate. No new Conclave connection, divine intervention or magic-system rule.
+**Status:** All 55 quest concepts and titles approved in [creator decisions](../../DECISIONS.md). Editorial IDs, hub assignments and NPC offer/turn-in roles are approved narrative planning (15 December 2026), not runtime definitions. Dwarven quality benchmark, not numerical cap. Preserve Zharok's gradual transformation, religious identity and open ultimate fate. No new Conclave connection, divine intervention or magic-system rule.
 
 ## Vorak Coast (1–7)
 
