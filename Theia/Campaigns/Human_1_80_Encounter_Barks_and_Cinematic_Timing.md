@@ -129,9 +129,19 @@
 
 **Thes'var, first sight:** “You have reached the heart of a design you barely understand.”
 
+**Shared pre-combat exchange (LOCKED 15 December 2026):**
+
+**Oth'varen:** “You've seen the measurements. You know inversion can break the pattern that sustains him.”
+
+**Thes'var:** “Yes. Your work succeeds on its own terms. That is precisely why I cannot allow it to continue.”
+
+**Oth'varen:** “We once disagreed because we wanted to understand the same thing. Now you would preserve his will at the expense of everyone who must live beneath it.”
+
+**Thes'var:** “I understand what you intend to protect. I reject the future you would preserve.”
+
 **Player:** “You know what Nhal will do.”
 
-**Thes'var:** “I know whom I serve. I know what I chose.”
+**Thes'var:** “I know whom I serve. I know what I have chosen.”
 
 **Thes'var, aggro:** “Then prove your answer can survive mine.”
 
