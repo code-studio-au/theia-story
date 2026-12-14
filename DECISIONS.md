@@ -495,3 +495,40 @@ Creator explicitly approved all six optional quest concepts:
 - Ashen Plains (levels 5–7): **Echoes of the Fallen** — explore an ancestral tomb, recover ceremonial relics and help Mogra restore a forgotten memorial; **The Beast of the Ashen Plains** — multi-stage legendary beast hunt culminating in an optional boss encounter.
 
 Drumak now has 20 approved quest concepts (14 main, six optional). Preserve independent civilian, cultural, exploration, crafting and combat stories rather than linking all quests to the Broken Oath. Exact levels, dialogue, additional NPC and boss names, detailed objectives and runtime implementation remain open. Dwarven questline remains the authoring benchmark. No game assets changed.
+
+
+## 2026-12-15 — Broggan level 8–14 quest catalogue (LOCKED)
+
+Creator approved the entire Broggan outline in one pass, following Drumak's 20 approved concepts. Retain Grondak Hold, Durmok Crossing and the Broken Ramparts, with Champion Uldrok, Shaman Gronda and Scout Brugha as principal contacts.
+
+### Main quests (14)
+
+Grondak Hold (approximately levels 8–9):
+1. **An Unwelcome Messenger:** deliver Drogun's evidence to a suspicious Uldrok.
+2. **Earned Respect:** accompany Stone Clan warriors on a defensive expedition and demonstrate intentions through action.
+3. **The Silent Watch:** investigate a remote watchtower whose garrison has disappeared.
+4. **Blood on the Trade Road:** work with Brugha to expose fabricated evidence implicating Flame Clan warriors in attacks.
+
+Durmok Crossing (approximately levels 10–11):
+5. **The Broken Crossing:** help restore the damaged trade bridge.
+6. **Behind Enemy Lines:** infiltrate an outlaw encampment and rescue captured scouts.
+7. **The Weight of History:** accompany Gronda to an ancestral monument and learn the roots of clan distrust.
+8. **An Unexpected Ally:** Drogun arrives personally with supplies and warriors.
+9. **Stand Together:** defend Durmok Crossing alongside both clans against a Broken Oath assault.
+
+Broken Ramparts (approximately levels 12–14):
+10. **The Gathering Storm:** uncover preparations for a major offensive against Grondak Hold.
+11. **Hold the Line:** defend Grondak Hold with Uldrok, protecting civilians and reinforcing vulnerable positions.
+12. **Into the Ramparts:** counterattack the ancient occupied defensive complex.
+13. **The Price of Betrayal:** defeat the regional Broken Oath commander and uncover Warlord Ghorund's plans to attack the sacred gathering in Urgath.
+14. **Brothers in Arms:** witness Drogun and Uldrok reaffirm their alliance; Uldrok entrusts the player with warning Champion Mogdar in Skarn.
+
+### Optional quests (6)
+- **The Stoneworker's Legacy:** help a family restore an ancestral monument damaged by a landslide.
+- **The Mountain King:** track and defeat a legendary mountain beast.
+- **The Forgotten Garrison:** explore an abandoned military outpost and discover the history of its defenders.
+- **A Mother's Vigil:** search for a missing young warrior whose mother refuses to abandon hope.
+- **The Shieldmaker's Challenge:** recover rare materials and participate in traditional Stone Clan craftsmanship.
+- **Beneath the Ramparts:** explore forgotten chambers beneath the Divine War fortifications, culminating in an optional boss encounter.
+
+Uldrok's gradual recognition of his own assumptions is the central character arc. Drogun earns respect through actions, Gronda provides historical and emotional perspective, and Brugha is the recurring investigative ally. The clans cooperate voluntarily while retaining autonomy; exactly three Great Clans remain, and the Broken Oath is not a clan. No Conclave involvement is established. Broggan has 20 approved quest concepts (14 main, six optional); cumulative Orc total is 40 (28 main, 12 optional). Dwarven campaign remains the authoring benchmark, not a mandatory numerical cap. Regional commander name, detailed dialogue, additional NPCs, exact level tuning, optional placements, encounter mechanics and runtime implementation remain open. No game assets changed.
