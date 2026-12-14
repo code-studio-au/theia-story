@@ -4,7 +4,7 @@
 
 ## Entry and reveal guard
 
-Require equivalent Q091 completion and independent Kel'vari archive permission. No assumption of completed Covenant racial investigations. Father remains unnamed as Oth'varen until Q097; prior dialogue uses Father/adviser only. Q094's supporting Dominion investigator is provisional; Sel'ora controls access and speaks the primary scene. Q102–103 hand off to Dominion investigation without friendly Covenant access. Q100 refers only to evidence every Dominion route obtains, not another race's homeland chain.
+Require equivalent Q091 completion and independent Kel'vari archive permission. No assumption of completed Covenant racial investigations. Father remains unnamed as Oth'varen until Q097; prior dialogue uses Father/adviser only. Q094's supporting investigator is Scout Brugha (approved); Sel'ora controls access and speaks the primary scene. Q102–103 hand off to Dominion investigation without friendly Covenant access. Q100 refers only to evidence every Dominion route obtains, not another race's homeland chain.
 
 ## Q092 — Sel'ora
 
@@ -106,7 +106,7 @@ Require equivalent Q091 completion and independent Kel'vari archive permission. 
 
 **Completion:** “You have recorded the contradictions. History is not always a single surviving voice.”
 
-## Q102 — Dominion investigator (proposed role)
+## Q102 — Scout Brugha
 
 **Offer / opening:** “These accounts of the Shattered Delegation disagree in ways that matter. The Great Clan delegate's death is part of our own history, and Edric's name appears in the other account. Familiar names do not make either version more reliable. A date changed here, a route omitted there. Before we ask whose story to believe, we should establish what each witness could actually have known.”
 
@@ -124,8 +124,8 @@ Require equivalent Q091 completion and independent Kel'vari archive permission. 
 
 **NPC response:** “Yes. Carefully. Neither Covenant nor Dominion will welcome a stranger claiming to know their grief better than they do.”
 
-**Completion:** “Take the records to your Dominion investigator. Seek corroboration, not vindication.”
+**Completion:** “Take the records to Scout Brugha. Seek corroboration, not vindication.”
 
 ## Validation and production notes
 
-All 12 IDs Q092–103 are present, each with offer, player response, NPC response and completion. Existing optional access and objective prerequisites are inherited, not redefined. Q097 identity disclosure, independent authentication, Q100 restricted rescue and Q102 evidence uncertainty remain intact. Exact investigator identity, physical access, alternate branches, stage-specific progress lines, barks and runtime testing remain open. No game assets changed.
+All 12 IDs Q092–103 are present, each with offer, player response, NPC response and completion. Existing optional access and objective prerequisites are inherited, not redefined. Q097 identity disclosure, independent authentication, Q100 restricted rescue and Q102 evidence uncertainty remain intact. Physical access, alternate branches, stage-specific progress lines, barks and runtime testing remain open. No game assets changed.
