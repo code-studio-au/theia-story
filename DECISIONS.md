@@ -471,3 +471,16 @@ Creator approved the proposed Durgan Hold progression (approximately levels 3–
 - **Honour Before Vengeance:** prevent Flame Clan warriors retaliating against innocent Stone Clan traders. Drogun teaches discipline over anger.
 
 Optional adventure directions: abandoned mines, wounded veterans, blacksmithing, escaped war beasts and an ancient battlefield. Reveal the Broken Oath conspiracy gradually; the outlaws are not a fourth clan and no whole clan is implicated. Exact quest tuning, dialogue, optional quest scripts and later encounters remain open. No game assets changed.
+
+
+## 2026-12-15 — Drumak Ashen Plains finale (LOCKED)
+
+Creator approved the final Drumak main quest section (approximately levels 5–7), following the nine previously locked Goruk and Durgan Hold concepts.
+
+- **Embers of the Past:** explore an ancient battlefield with Shaman Mogra and learn of historical clan sacrifices.
+- **Tracks Across the Ashes:** follow a missing supply convoy and discover outlaw encampments.
+- **A Warrior's Duty:** rescue captured traders and warriors from the Flame and Stone Clans.
+- **Breaking the Siege:** fight alongside Drogun's warriors to reclaim the occupied fortress.
+- **The Broken Oath:** defeat the local outlaw commander and recover evidence of deliberate attempts to turn Drumak and Broggan against one another.
+
+The fortress assault includes allied warriors fighting beside the player. Following victory, Drogun entrusts the player with delivering the recovered evidence to Champion Uldrok in Broggan; Mogra warns that historical rivalries will complicate persuasion. Drumak now has 14 approved main quest concepts and an approved planning target of six substantial optional quests with civilian stories, exploration and combat variety. Individual optional concepts, exact levels, dialogue, boss name, encounter mechanics and runtime implementation remain open. Preserve exactly three Great Clans; the Broken Oath is an outlaw faction, not a clan, and no Conclave connection is established. No game assets changed.
