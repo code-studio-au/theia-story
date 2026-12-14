@@ -1,12 +1,12 @@
 # Dominion 45–50 — The Hand Behind the War dialogue
 
-**Working authoring draft, 15 December 2026.** Based on [canonical dialogue Q104–118](Human_45_55_NPC_Dialogue_Scripts.md) and [Dominion 40–80 adaptation](Dominion_40_80_Shared_Campaign.md). Existing shared lines retained. Proposed role assignments and new wording are not canon sign-off.
+**Working authoring draft, 15 December 2026.** Based on [canonical dialogue Q104–118](Human_45_55_NPC_Dialogue_Scripts.md) and [Dominion 40–80 adaptation](Dominion_40_80_Shared_Campaign.md). Existing shared lines retained. Named supporting roles and Q106/Q108 evidence routes are creator-approved; exact dialogue wording remains working.
 
 ## Entry and perspective
 
-Require equivalent Q103 completion. The High Ruler's brother was a Great Clan chief, initially opposed peace, persuaded to attend by his brother, and killed as an official delegate. Preserve Edric's correspondence and independent accounts of both factions. No friendly access to Covenant territory, no new historical facts, no implication that either population collectively perpetrated the conspiracy. Su'vareth dies once at Q115; contingency orders survive, not the conspirator. War continues. Q106 and Q108 evidence acquisition routes remain authoring blockers; do not silently bypass canonical provenance or encounter requirements.
+Require equivalent Q103 completion. The High Ruler's brother was a Great Clan chief, initially opposed peace, persuaded to attend by his brother, and killed as an official delegate. Preserve Edric's correspondence and independent accounts of both factions. No friendly access to Covenant territory, no new historical facts, no implication that either population collectively perpetrated the conspiracy. Su'vareth dies once at Q115; contingency orders survive, not the conspirator. War continues. Q106 and Q108 narrative routes are creator-approved; exact sites, permissions and mechanics remain open. Preserve canonical provenance and encounter requirements.
 
-## Q104 — Dominion investigator (proposed role)
+## Q104 — Scout Brugha
 
 **Opening:** “Our High Ruler lost his brother at that conference. The Covenant lost its own delegate, and families on both sides have buried their dead ever since. Our duty is to establish what happened, even if the answer challenges what we have been taught.”
 
@@ -26,9 +26,9 @@ Require equivalent Q103 completion. The High Ruler's brother was a Great Clan ch
 
 **Completion:** “The contradictions are real. We cannot resolve them by choosing the version we prefer.”
 
-## Q106 — Dominion investigator (proposed role)
+## Q106 — Scout Brugha
 
-**Opening:** “Edric was the Covenant king's adviser. We need authenticated copies of his final correspondence, not another account of what our enemies supposedly intended. His death deserves the same standard of evidence as our own delegate's.”
+**Opening:** “Edric was the Covenant king's adviser. Our investigative network can help recover independently preserved copies of his final correspondence. Authenticate their provenance and dates, not another account of what our enemies supposedly intended. His death deserves the same standard of evidence as our own delegate's.”
 
 **Player:** “Did Edric expect violence?”
 
@@ -36,7 +36,7 @@ Require equivalent Q103 completion. The High Ruler's brother was a Great Clan ch
 
 **Completion:** “The correspondence confirms his intentions. It does not tell us who planned the attack.”
 
-## Q107 — Dominion investigator (proposed role)
+## Q107 — Scout Brugha
 
 **Opening:** “Our High Ruler's brother was a Great Clan chief who opposed the talks fiercely. His brother nevertheless persuaded him to attend as an official delegate. It is tempting to read his opposition as the whole story, but his attendance matters too. Establish his role before we draw conclusions from the records.”
 
@@ -46,19 +46,19 @@ Require equivalent Q103 completion. The High Ruler's brother was a Great Clan ch
 
 **Completion:** “He came as a delegate and died there. That loss gave the Dominion a deeply personal reason for vengeance.”
 
-## Q108 — Dominion field agent (proposed role)
+## Q108 — Scout Brugha
 
-**Opening:** “The original security orders are held in a restricted archive. Our own investigators have been unable to obtain a reliable account of those records. We need the suppressed orders themselves, not a summary prepared for us.”
+**Opening:** “The original security orders are held in a compromised Dominion military archive. Our investigators have been unable to obtain a reliable account of those records. We need the suppressed orders themselves, not a summary prepared for us.”
 
 **Player:** “Are we authorised to enter?”
 
-**Response:** “We have authority to investigate the case, not unrestricted access to every military record. Follow the evidence-access instructions and preserve an independent copy. Do not mistake ordinary Dominion soldiers for conspirators.”
+**Response:** “We have authority to investigate the case, not unrestricted access to every military record. Recover the suppressed orders, preserve an independent copy and escape the security controlled by the conspirators. Do not mistake ordinary Dominion soldiers for conspirators.”
 
 **Completion:** “The orders are preserved. Their authenticity must be established separately from how we acquired them.”
 
-*Authoring constraint: retain the canonical challenge of recovering suppressed original orders and independent verification. Exact restricted or compromised archive, lawful authority, hostile defenders and escape mechanics remain unresolved; do not make loyal Dominion guards enemies or imply friendly Covenant access.*
+*Authoring constraint: retain the canonical challenge of recovering suppressed original orders and independent verification. The compromised-archive route and conspirator-controlled security are approved; exact archive location, lawful authority and escape mechanics remain unresolved; do not make loyal Dominion guards enemies or imply friendly Covenant access.*
 
-## Q109 — Dominion investigator (proposed role)
+## Q109 — Scout Brugha
 
 **Opening:** “Walk the old approach routes. The accounts describe movements that may have been possible in theory without being possible under the conditions recorded that day. Compare the surviving survey records with the ground itself. Establish who could have reached both delegations before the attack.”
 
@@ -68,7 +68,7 @@ Require equivalent Q103 completion. The High Ruler's brother was a Great Clan ch
 
 **Completion:** “The timing leaves a narrow window. Someone used it.”
 
-## Q110 — Dominion investigator (proposed role)
+## Q110 — Scout Brugha
 
 **Opening:** “Both sides found evidence pointing toward the other. A person already grieving a loss can find such evidence terribly convincing. Look at the marks and materials, not the accusations written around them. We need to establish how the objects were made before we accept what they were meant to suggest.”
 
@@ -88,7 +88,7 @@ Require equivalent Q103 completion. The High Ruler's brother was a Great Clan ch
 
 **Completion:** “They're safe, and the investigator has their statement. That's enough for now.”
 
-## Q112 — Dominion investigator (proposed role)
+## Q112 — Scout Brugha
 
 **Opening:** “Payments, access orders, courier movements. Our capital investigations showed us how independent accounts can establish what no single document could prove. Someone paid for the attack and arranged for evidence to survive in exactly the wrong places. Compare the independent records.”
 
@@ -128,7 +128,7 @@ Require equivalent Q103 completion. The High Ruler's brother was a Great Clan ch
 
 **Completion:** “Oth'varen, afterward: Su'vareth is dead. Her work will outlive her unless we understand the orders she left behind.”
 
-## Q116 — Dominion investigator (proposed role)
+## Q116 — Scout Brugha
 
 **Opening:** “These instructions were written to continue after Su'vareth's death. She expected the possibility of failure, and arranged her work so that others could carry it forward. Her defeat matters, but it does not release us from examining the operations she left behind. Preserve the orders and establish where they lead.”
 
@@ -160,4 +160,4 @@ Require equivalent Q103 completion. The High Ruler's brother was a Great Clan ch
 
 ## Review
 
-15 IDs, Q104–118, each with opening, player response, NPC response and completion. Q114 attribution independently verified; Q115 permanent death and Q116 orders retained; Q117 corrected Dominion record does not end hostilities; Q118 Veilbreaker lead handed to Sera. Exact audience staging, investigator/escort identities, archive permissions and locations, dialogue branches, objective-specific progress lines and runtime validation remain open. No Covenant scripts or game assets changed.
+15 IDs, Q104–118, each with opening, player response, NPC response and completion. Q114 attribution independently verified; Q115 permanent death and Q116 orders retained; Q117 corrected Dominion record does not end hostilities; Q118 Veilbreaker lead handed to Sera. Exact audience staging, specific escort identity, archive permissions and locations, dialogue branches, objective-specific progress lines and runtime validation remain open. No Covenant scripts or game assets changed.
