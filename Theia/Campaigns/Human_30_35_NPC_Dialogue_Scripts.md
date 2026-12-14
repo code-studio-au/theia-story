@@ -50,7 +50,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 **Completion / aftermath:** “You have associate access. There are things we still cannot share, but you will see the evidence for the work we ask you to do.”
 
 
-## Q067 — Elder
+## Q067 — Father
 
 **Offer / opening scene:** “The shutdown order refers to a diagram that isn't here. I have seen knowledgeable people place their confidence in an incomplete instruction because the missing part appeared unimportant. Find the diagram before anyone follows this order. A partial account of a dangerous machine is not a safe account of it.”
 
@@ -83,7 +83,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 **Completion / aftermath:** “The cell is safe and the core is isolated. I was wrong to act before the measurements were complete.”
 
 
-## Q070 — Elder
+## Q070 — Father
 
 **Offer / opening scene:** “Those who work near these installations deserve the full safety instructions. Tarek and Brynja have both insisted that a procedure be understandable to the people carrying it out. There is no virtue in shortening an explanation until only the experts can recognise what has been omitted.”
 
@@ -94,9 +94,9 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 **Completion / aftermath:** “The team has what it needs. Keep a copy yourself.”
 
 
-## Q071 — Sera
+## Q071 — Father and Brynja
 
-**Offer / opening scene:** “Before we attempt inversion, we make the test small. Brynja's experience with workshop trials is useful here: establish what the apparatus can bear before increasing the demand upon it. We need isolated equipment, independent instruments and a cutoff anyone on the team can reach.”
+**Offer / opening scene:** “Father: Before we attempt inversion, we make the test small. Brynja: Establish what the apparatus can bear before increasing the demand upon it. Father: We need isolated equipment, independent instruments and a cutoff anyone on the team can reach.”
 
 **Player:** “What are we trying to prove?”
 
@@ -105,7 +105,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 **Completion / aftermath:** “The safeguards are ready. We can begin when the team agrees.”
 
 
-## Q072 — Elder
+## Q072 — Father
 
 **Offer / opening scene:** “Start the trial. Sera has made sure the measurements are independent, so we need not rely on one instrument's reassuring answer. Watch the readings rather than the spectacle. End it at the agreed threshold even if everything appears stable.”
 
@@ -197,7 +197,7 @@ The Elder's true identity as Oth'varen is **not revealed** until the level 40–
 
 - **Halden:** principled but impatient, not a secret Unmade agent. His mistake is a credible safety dispute, and he acknowledges the evidence afterward.
 - **Sera:** scientifically careful and increasingly uncomfortable about the gate evidence. She should not casually disclose the Kel'vari in Q079.
-- **Elder:** restrained, observant and sometimes unusually precise. Do not use his later name in player-facing quest text before the identity reveal.
+- **Father:** restrained, observant and sometimes unusually precise. Do not use his later name in player-facing quest text before the identity reveal.
 - **Oma'vira:** deliberate and corrupted, not ignorant of Nhal's objective. Her dialogue must not disclose Nhal's name or the Binding's full history to the player yet.
 - **Q073:** player preference changes later acknowledgement, not whether the first inversion occurs.
 - **Q077–Q078:** preserve captive rescue, Oma'vira's permanent defeat and the controlled Major Anchor reversal in the correct order.
