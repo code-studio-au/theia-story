@@ -23,3 +23,29 @@
 ## Conclusion
 
 Complete first-pass coverage and simplified main-chain dependency check pass. Narrative sign-off remains pending homecoming approval and resolution of the issues above. No changes to Covenant scripts, canonical outcomes or game assets.
+
+
+## 15 December — follow-up after homecoming approval
+
+This section supersedes the earlier issue status where explicitly noted; earlier findings remain historical audit evidence.
+
+- **Q184 resolved for narrative:** all four Dominion homecomings and confidentiality-safe dialogue are creator-approved; see the latest decision ledger and finale scripts. Both independent Q183 acknowledgements remain required.
+- **Father speaker correction:** Human Q067/Q070/Q072 now use Father; Q071 uses Father and Brynja. Retain equivalent Dominion engineering support and Q097 identity reveal. Other faction-specific staging remains open.
+- **Q176/Q181:** shared confrontation and sequencing draft created; locked death/inversion order preserved. New spoken exchange still needs approval and integration; no completed cinematic asserted.
+- **Cast and political authority:** supporting cast register is a proposal; High Ruler identity/continuity, exact delegated authority and candidate assignments remain unapproved.
+- **Q106 proposed evidence route:** obtain independently preserved, authenticated copies of Edric's correspondence via the custodians' authorized evidence channel, not a friendly visit to Valecrown. Establish provenance and chronology independently. Source custody and acquisition challenge remain open.
+- **Q108 proposed evidence route:** commission a limited inquiry into a compromised restricted Dominion records site; recover suppressed original orders and escape hostile conspirator-controlled security, not automatically hostile loyal Dominion soldiers. Preserve independent copies and corroboration. Site, authority and encounter specifics remain proposals requiring review.
+
+### Editorial prerequisite contract
+
+Use the shared Q references for narrative reasoning only. All four racial routes require their own completed homeland campaign, the High City opening, Minor Resonator shutdown and report, own briefing, three foreign capital completions and four evidence sets before DC-M01–05. Then require equivalent Q066–091 progression before Q092; Q066 grants associate access, not DC-M05. Preserve independent Kel'vari permission before the gate crossing.
+
+The canonical 87-main-quest chain Q092–184 has no mandatory dependency on the six regional optional quests in the legacy dependency reference. Do not deploy HUMAN_Q completion flags as shared runtime identifiers.
+
+All of Q159, Q168 and Q169 open after Q156 without additional hard character-level gates or Q157/Q181 requirements; legacy JSON lists 70/75/75 respectively and conflicts with locked decisions. Q159 additionally requires prior legitimate Kel'vari contact and Aru'ven's limited evacuation permission; Q168 requires ordinary regional access and specific permissions where applicable; Q169 requires ordinary regional access and restricted-site permission where applicable. Q169 at Q181 physical death: completed remains completed; new acceptance unavailable; accepted without authenticated conversation expires; accepted with conversation completed may finish outstanding custody only. Never grant completion automatically. Q174 finale authorization requires level 80 and readiness; Q175 cannot bypass it. Q176 and Q181 turn in to Sera after all objectives. Q183 requires two separate durable acknowledgements; Q184 requires Q183 complete and selects only the player's race.
+
+### Checks and limits
+
+Four simplified main-chain traversals from Q091 passed without optional quests; the same legacy graph was evaluated for each race, not independent runtime routes. Sixteen small Boolean/state-table sanity checks for Q169 accepted/conversation/death cases, Q184 report combinations and level-79/80 finale readiness matched the modeled expectations; these are illustrative editorial checks, not independent engine tests, and Q169 completed-state preservation is a separate mandatory rule. No runtime validation, XP simulation, or physical route validation performed. Existing JSON unchanged under the Markdown-only scope.
+
+**Remaining before narrative sign-off:** confirm High Ruler continuity and supporting cast, approve Q106/Q108 evidence-route proposals and shared Q176 wording, then integrate approved changes. Exact map, placements, XP, runtime identifiers and production implementation may remain separately open. No game assets changed.
