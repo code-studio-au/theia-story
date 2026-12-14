@@ -571,3 +571,34 @@ Urgath (approximately levels 19–20):
 Following Ghorund's defeat, all six leaders reaffirm the sacred agreement; exactly three autonomous Great Clans remain, no permanent supreme ruler is appointed, and the player becomes a trusted representative of the Orcish people, establishing a transition into Dominion 20–40 without fixing its route. Ghorund's ultimate fate remains open. No Conclave connection is established.
 
 Skarn has 20 approved concepts (14 main, six optional), completing the Orc level 1–20 catalogue at 60 concepts (42 main, 18 optional). Preserve the approved narrative material; review pacing and possible objective consolidation against the Dwarven 40-quest benchmark before final quest scripts, without silently deleting approved content. Detailed dialogue, supplementary NPCs, encounter mechanics, exact level tuning, geography and runtime implementation remain open. No game assets changed.
+
+
+## 2026-12-15 — Orc quest count retained for progression testing (LOCKED)
+
+Creator declined the proposed reduction to 40 quests. Retain all 60 approved Orc concepts (42 main, 18 optional) as the baseline for testing progression, experience distribution and quest density against the Dwarven campaign. No consolidation or deletion is authorized by the earlier trim proposal. Dwarven authoring quality remains the benchmark, not a fixed quest count.
+
+## 2026-12-15 — Vaelari Veltharis level 1–7 quest outline (LOCKED)
+
+Creator approved the entire opening zone outline in one pass. Preserve established Veltharis lore, settlements, principal cast and revelation timing; Scholar Letharis is a recurring companion. Establish the mountain homeland, academic culture and ordinary livelihoods before escalating the consequences of misunderstood magical research.
+
+### Main quest concepts (9)
+
+Selvaris (approximately levels 1–3):
+1. **The Pursuit of Knowledge:** meet Scholar Letharis and learn Vaelari traditions of discovery.
+2. **Beyond the Terraces:** protect agricultural workers from dangerous mountain wildlife.
+3. **An Unusual Disturbance:** investigate unexplained magical fluctuations in the countryside.
+
+Vareth Quay and Lower Observatory (approximately levels 4–5):
+4. **Troubled Waters:** investigate aggressive lake creatures and protect fishing communities.
+5. **The Missing Expedition:** locate researchers who disappeared investigating the disturbances.
+6. **A Flaw in the Theory:** help Letharis examine findings contradicting initial scholarly assumptions.
+
+Ruins of Eltharis (approximately levels 6–7):
+7. **Echoes of Eltharis:** explore ancient ruins and recover evidence of earlier magical research.
+8. **Beyond Containment:** confront a dangerous magical entity unleashed by experimental research.
+9. **Questions Unanswered:** present recovered evidence and accompany Letharis toward Thalveris to continue the investigation.
+
+### Optional directions (6)
+Mountain hunting, helping fishing communities, recovering historical manuscripts, assisting an apprentice scholar, restoring an abandoned garden, and exploring a forgotten ancestral sanctuary. Individual optional titles, precise objectives and contacts remain open.
+
+Veltharis has 15 approved concepts (nine main, six optional directions). No fixed racial quest count; maintain Dwarven-standard depth and objective variety. The conflict is local and arises from unintended consequences of research, not an organized enemy or established Conclave involvement. Exact levels, dialogue, boss identities, additional NPCs, encounter mechanics and runtime implementation remain open. No game assets changed.
