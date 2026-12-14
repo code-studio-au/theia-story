@@ -1,6 +1,6 @@
 # Vaelari — Level 1–20 working quest catalogue
 
-**Status:** Approved narrative foundation; working quest segmentation, new titles, exact objectives and contact assignments pending review. Source: [Vaelari lore](../Lore/Peoples/Vaelari.md) and [creator decisions](../../DECISIONS.md). Dwarven authoring quality is the benchmark, not a numerical cap. Editorial IDs are not runtime IDs. Preserve local magical crisis, no fallen mentor, no established Conclave involvement, no new magic rule. Exact levels, boss identities, dialogue and mechanics remain open.
+**Status:** Approved narrative foundation, quest titles, segmentation, editorial IDs, hubs and contact role assignments (15 December 2026). Detailed objectives beyond approved concepts remain open. Source: [Vaelari lore](../Lore/Peoples/Vaelari.md) and [creator decisions](../../DECISIONS.md). Dwarven authoring quality is the benchmark, not a numerical cap. Editorial IDs are not runtime IDs. Preserve local magical crisis, no fallen mentor, no established Conclave involvement, no new magic rule. Exact levels, boss identities, dialogue and mechanics remain open.
 
 ## V1 — Veltharis (1–7)
 
@@ -82,4 +82,4 @@
 
 ## Count and continuity
 
-30 main and 18 optional (48 total). All prior approved directions retained; V3 archive investigation separately represented. V1 main titles retained; new titles and segmentation are proposals. The V1 earlier lore and later outline are reconciled by treating Vareth Quay and the Lower Observatory as overlapping transition hubs, and the underground finale as part of the ruin/irrigation investigation. V2 oversight is regional, not resolution of the capital crisis. Selrion's recognition does not determine the later Dominion route. Preserve combat density, civilian perspectives, Letharis's growth, and Vaelthron's non-malicious motivation. Review pacing and exact level bands before scripts. No game assets changed.
+30 main and 18 optional (48 total). All prior approved directions retained; V3 archive investigation separately represented. V1 main titles retained; new titles and segmentation approved on 15 December 2026. The V1 earlier lore and later outline are reconciled by treating Vareth Quay and the Lower Observatory as overlapping transition hubs, and the underground finale as part of the ruin/irrigation investigation. V2 oversight is regional, not resolution of the capital crisis. Selrion's recognition does not determine the later Dominion route. Preserve combat density, civilian perspectives, Letharis's growth, and Vaelthron's non-malicious motivation. Review pacing and exact level bands before scripts. No game assets changed.
