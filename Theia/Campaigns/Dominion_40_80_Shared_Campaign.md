@@ -1,6 +1,6 @@
 # Dominion shared campaign — levels 40–80
 
-**Status: working adaptation draft, 15 December 2026.** Creator direction is to mirror Covenant as closely as possible. Specific substitutions remain proposed; the four Q184 homecoming scripts are creator-approved 15 December 2026. Canonical source: [Human campaign](Human_1_80_Canonical_Campaign.md); [Dominion 20–40](Dominion_20_40_Shared_Campaign.md). Reuse Q092–Q184 as editorial references; no new runtime IDs or game assets.
+**Status: working adaptation draft, 15 December 2026.** Creator direction is to mirror Covenant as closely as possible. Supporting cast assignments and Q106/Q108 routes are approved; exact deployment, delegated contacts and stage-level substitutions remain authoring work; the four Q184 homecoming scripts are creator-approved 15 December 2026. Canonical source: [Human campaign](Human_1_80_Canonical_Campaign.md); [Dominion 20–40](Dominion_20_40_Shared_Campaign.md). Reuse Q092–Q184 as editorial references; no new runtime IDs or game assets.
 
 ## Chapter alignment
 
@@ -32,9 +32,9 @@
 | Q103 | The Scholar's Request | Arrange Dominion-side inquiry. |
 | Q104 | The Delegation That Failed | Reuse canonical objectives, speakers and outcomes; validate faction-accessible entry and dialogue. |
 | Q105 | Two Accounts of One Tragedy | Retain independently authenticated accounts from both sides. |
-| Q106 | The King's Lost Adviser | Obtain authenticated Edric correspondence through a permitted evidence route; no friendly Covenant archive access. |
+| Q106 | The King's Lost Adviser | Recover independently authenticated copies of Edric's correspondence through the clandestine investigative network; no friendly Valecrown access (LOCKED). |
 | Q107 | The Brother Who Came for Peace | Foreground the High Ruler's brother; retain official delegate status and prior opposition to peace. |
-| Q108 | The Records They Buried | Use a restricted/compromised archive or authorized equivalent; preserve suppressed orders and independent verification; access design open. |
+| Q108 | The Records They Buried | Infiltrate a compromised Dominion military archive; recover suppressed original orders, preserve independent verification and escape conspirator-controlled security (LOCKED). Loyal Dominion soldiers are not default enemies; site and encounter details open. |
 | Q109 | Road to the Meeting | Reuse canonical objectives, speakers and outcomes; validate faction-accessible entry and dialogue. |
 | Q110 | Evidence Planted Twice | Reuse canonical objectives, speakers and outcomes; validate faction-accessible entry and dialogue. |
 | Q111 | The Witness Who Disappeared | Reuse canonical objectives, speakers and outcomes; validate faction-accessible entry and dialogue. |
