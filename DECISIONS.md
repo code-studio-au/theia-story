@@ -532,3 +532,42 @@ Broken Ramparts (approximately levels 12–14):
 - **Beneath the Ramparts:** explore forgotten chambers beneath the Divine War fortifications, culminating in an optional boss encounter.
 
 Uldrok's gradual recognition of his own assumptions is the central character arc. Drogun earns respect through actions, Gronda provides historical and emotional perspective, and Brugha is the recurring investigative ally. The clans cooperate voluntarily while retaining autonomy; exactly three Great Clans remain, and the Broken Oath is not a clan. No Conclave involvement is established. Broggan has 20 approved quest concepts (14 main, six optional); cumulative Orc total is 40 (28 main, 12 optional). Dwarven campaign remains the authoring benchmark, not a mandatory numerical cap. Regional commander name, detailed dialogue, additional NPCs, exact level tuning, optional placements, encounter mechanics and runtime implementation remain open. No game assets changed.
+
+
+## 2026-12-15 — Skarn level 15–20 quest catalogue (LOCKED)
+
+Creator explicitly approved the entire Skarn outline, including the finale and six optional quests. Retain Gorvash, Thunderhorn Plains and neutral ancestral capital Urgath; Champion Mogdar, Shaman Zogra and mounted warrior Rokgar are principal contacts, with Drogun and Uldrok returning.
+
+### Main quests (14)
+
+Gorvash (approximately levels 15–16):
+1. **The Storm Clan:** deliver Uldrok's warning to Mogdar, who begins preparations.
+2. **Children of the Plains:** accompany Rokgar and experience nomadic traditions.
+3. **Ride with the Storm:** undertake a mounted expedition and defend herders against dangerous wildlife.
+4. **The Scattered Camps:** rescue nomadic families attacked by Broken Oath warriors.
+
+Thunderhorn Plains (approximately levels 17–18):
+5. **The Sacred Gathering:** assist Zogra in preparing ancestral ceremonial grounds.
+6. **Riders in the Distance:** investigate suspicious military movements.
+7. **The Warlord's Ambition:** discover Ghorund's plan to overthrow the confederation and impose his supremacy.
+8. **The Three Banners:** coordinate arrival of Flame, Stone and Storm Clan warriors.
+9. **The Road to Urgath:** escort civilians and pilgrims to the capital as the offensive begins.
+
+Urgath (approximately levels 19–20):
+10. **The Siege of Urgath:** defend the capital alongside all three clans.
+11. **No Warrior Left Behind:** rescue wounded defenders and trapped civilians.
+12. **The Strength of Three:** counterattack with Drogun, Uldrok and Mogdar.
+13. **The Last Broken Oath:** confront and defeat Warlord Ghorund in the final boss encounter.
+14. **One People, Three Clans:** attend the ceremony at the ancient sanctuary of the Warrior; all six clan leaders recognize the player's service.
+
+### Optional quests (6)
+- **The Wild Thunderhorn:** track and confront a legendary grassland beast.
+- **A Rider Without a Mount:** help an injured mounted warrior reunite with their missing companion.
+- **The Warrior's Tournament:** participate in traditional martial challenges in Urgath.
+- **Beneath the Standing Stones:** explore an ancient burial complex and confront its guardian.
+- **The Last Nomad:** help an elderly herder preserve travelling community traditions.
+- **The Ancestral Blade:** recover a lost ceremonial weapon and return it to its rightful family.
+
+Following Ghorund's defeat, all six leaders reaffirm the sacred agreement; exactly three autonomous Great Clans remain, no permanent supreme ruler is appointed, and the player becomes a trusted representative of the Orcish people, establishing a transition into Dominion 20–40 without fixing its route. Ghorund's ultimate fate remains open. No Conclave connection is established.
+
+Skarn has 20 approved concepts (14 main, six optional), completing the Orc level 1–20 catalogue at 60 concepts (42 main, 18 optional). Preserve the approved narrative material; review pacing and possible objective consolidation against the Dwarven 40-quest benchmark before final quest scripts, without silently deleting approved content. Detailed dialogue, supplementary NPCs, encounter mechanics, exact level tuning, geography and runtime implementation remain open. No game assets changed.
