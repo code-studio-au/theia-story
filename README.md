@@ -153,6 +153,8 @@ The [detailed 20–40 authoring pass](Theia/Campaigns/Covenant_20_40_Authoring_P
 
 ## Complete racial campaign reading order
 
+[Visual campaign flowcharts — Covenant and Dominion, levels 1–80](Theia/Campaigns/Theia_Racial_Campaign_Flowcharts.md) provide an editable, derived route reference showing homeland zones, racial capital visits, shared quest chapters and faction-specific homecomings. They do not supersede the linked canonical sources or lock provisional routing and pacing.
+
 Four racial route indexes now cover levels 1–80; shared quest definitions remain in one authoritative source. Levels 40–80 use the identical quest progression, with a racial homeland variant for Q184. [Human](Theia/Campaigns/Human_1_80_Canonical_Campaign.md) · [Dwarven](Theia/Campaigns/Dwarven_1_80_Campaign_Outline.md) · [Aelari](Theia/Campaigns/Aelari_1_80_Campaign_Outline.md) · [Korrath](Theia/Campaigns/Korrath_1_80_Campaign_Outline.md).
 
 ## Covenant dialogue and NPC navigation
