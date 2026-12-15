@@ -27,4 +27,26 @@ Creator decisions lock Draven Korr, supporting cast functions, Q106/Q108 routes,
 
 The previous simplified dependency traversal is not a runtime test. Preserve locked optional Q159/Q168/Q169 eligibility, Q169 death/custody handling, Q174 level-cap readiness and both Q183 reports. Do not import legacy HUMAN_Q flags as shared IDs.
 
-**Outstanding production and authoring:** detailed homeland dialogue, full Q066–091 Dominion-specific script and access mapping, objective-stage dependencies, alternate dialogue and encounter mechanics, exact delegated contacts and deployment, map/routes, XP, localization/voice, runtime IDs and implementation. No claim of full production readiness or exhaustive dialogue sign-off. The creator may approve the consolidated narrative baseline without resolving map-dependent work. No game assets changed.
+**Outstanding production and authoring:** deeper homeland dialogue and branch/state review (first-pass coverage verified below), full Q066–091 Dominion-specific script and access mapping, objective-stage dependencies, alternate dialogue and encounter mechanics, exact delegated contacts and deployment, map/routes, XP, localization/voice, runtime IDs and implementation. No claim of full production readiness or exhaustive dialogue sign-off. The creator may approve the consolidated narrative baseline without resolving map-dependent work. No game assets changed.
+
+
+## 16 December — homeland dialogue coverage and political review checkpoint
+
+Checked the twelve current homeland script files against the four approved catalogues and NPC registers by exact editorial ID, title, and heading's offer/turn-in role (normalizing apostrophe style only). All 221 unique quests have a first-pass offer, player line, NPC response and completion; no missing or duplicate IDs, title mismatches, contact-heading mismatches or missing dialogue fields were found. This is structural coverage, not an exhaustive line-by-line branch or narrative acceptance test. Orc contact assignments remain working.
+
+| Race | Level 1–7 | Level 8–14 | Level 15–20 | Total |
+|---|---|---|---|---:|
+| Orc | [Drumak](Orc_1_7_Drumak_NPC_Dialogue_Scripts.md) (20) | [Broggan](Orc_8_14_Broggan_NPC_Dialogue_Scripts.md) (20) | [Skarn](Orc_15_20_Skarn_NPC_Dialogue_Scripts.md) (20) | 60 |
+| Vaelari | [Veltharis](Vaelari_1_7_Veltharis_NPC_Dialogue_Scripts.md) (15) | [Thalveris](Vaelari_8_14_Thalveris_NPC_Dialogue_Scripts.md) (17) | [Lorinthal](Vaelari_15_20_Lorinthal_NPC_Dialogue_Scripts.md) (16) | 48 |
+| Vorrath | [Vorak Coast](Vorrath_1_7_Vorak_Coast_NPC_Dialogue_Scripts.md) (17) | [Tharok Reach](Vorrath_8_14_Tharok_Reach_NPC_Dialogue_Scripts.md) (19) | [Rath Kavor](Vorrath_15_20_Rath_Kavor_NPC_Dialogue_Scripts.md) (19) | 55 |
+| Halfling | [Rivermeet Vale](Halfling_1_7_Rivermeet_Vale_NPC_Dialogue_Scripts.md) (18) | [Deepway Warrens](Halfling_8_14_Deepway_Warrens_NPC_Dialogue_Scripts.md) (20) | [Brightwater Conflux](Halfling_15_20_Brightwater_Conflux_NPC_Dialogue_Scripts.md) (20) | 58 |
+
+Halfling continuity review: HF-M01 establishes Tovin's capability and optimism; HF-M08 introduces competing guild ambitions; HF-M19/20 show Bessa's safety concerns; HF-M33/34 distinguish Osric's ignored warnings from Tovin's personal accountability. HF-M39 retains separate combat, engineering and rescue contributions; HF-M40 acknowledges council failures and begins reconstruction while preserving Osric's inquiry. Pippa is a capable explorer and rescue guide with recurring warmth and humour. The locked Willowford Q184 return is unchanged. No new Conclave link, magic rule or villain identity is established. Optional activity staging (especially access to the Oldwater Vaults and flood-affected areas) still needs state-aware branch review.
+
+### Next narrative decisions (recommendations, not creator locks)
+
+- Q111: use Commander Bram Oakfoot as primary civilian escort contact, given his established evacuation experience in HF-M35–37. Keep Commander Kharvak available for other assignments where appropriate. Exact witness location and deployment remain open.
+- Q083 (optional survey), Q171 (bounded expedition agreement), Q183 (independent Dominion report): prefer High Ruler Draven Korr as the consistent political authority, personally or via a specifically authorized representative if staging requires one. Recommendation for Q183 is Draven personally at a Dominion audience, with Scout Brugha retaining the investigative role; this closes the political narrative begun in Q117 without resolving the faction war. Q171 and Q083 may use authorized delegates where direct audience would not fit geography or confidentiality. No new office or name is assumed. Q083 remains optional and cannot gate Q084 or any required progression. Kel'vari and actual Passage custodians retain independent consent, and Q183 requires both acknowledgements before Q184.
+- VA-M09: maintain Letharis as registered quest contact and Therion as evidence recipient within the scene, pending clarification rather than overwriting approved roles.
+
+Further work: obtain creator decisions on the above, reconcile Q066–091 faction-accessible scripts, review full dialogue branches and optional state conditions, and distinguish narrative acceptance from production readiness. No quest definitions, canon decisions, or MMO assets changed in this checkpoint.
