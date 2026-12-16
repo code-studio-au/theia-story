@@ -19,7 +19,7 @@ The World Bible establishes a Dominion High Ruler chosen through trials, with ch
 | Ecological specialist | Scholar Serathis (Vaelari) | Q168; established field-safety and restoration experience, exact survey scope and precise permission remain open. Keep optional conditions. |
 | Alliance representative | Existing High Ruler's authorized delegate (identity open) | Q171/Q183; no new office or unapproved personal name. |
 
-Sera, Tarek, Father/Oth'varen and Kel'vari custodians retain canonical roles and independent access. Existing review-status Rukhan Graal, Shorvek Tal and Nemi Brindlewick remain available for later review, not automatically promoted or identified as Unmade. All four races must be eligible for each assignment regardless of their starter campaign; use the common Dominion commission, not race-specific completion flags.
+Thalira (Vaelari Guardian scholar) replaces Sera in Dominion dialogue; Grask (Orc Guardian veteran) replaces Halden Marr. Othara handles Tarek's historical expertise and Maerith technical safety, with Thalira coordinating. Father/Oth'varen and Kel'vari custodians retain neutral canonical roles and independent access. Covenant NPCs remain unchanged. Existing review-status Rukhan Graal, Shorvek Tal and Nemi Brindlewick remain available for later review, not automatically promoted or identified as Unmade. All four races must be eligible for each assignment regardless of their starter campaign; use the common Dominion commission, not race-specific completion flags.
 
 ## Evidence route constraints
 

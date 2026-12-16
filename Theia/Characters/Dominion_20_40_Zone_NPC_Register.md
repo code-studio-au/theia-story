@@ -131,4 +131,4 @@
 
 ## Continuity
 
-Home briefing contacts and race-specific handoffs are listed in the campaign. Father remains one character with two approved physical homeland placements, not two lore identities. The High City representative, expedition commander, Guardian representative and other generic roles require names and placements; hostile commanders are targets, not presumed quest givers. Shared Q066–Q091 contacts follow the existing canonical campaign with faction access to be validated. Detailed dialogue and runtime are open.
+Own-race authenticated evidence is delivered during the single High City briefing; no own-homeland return is required. Race-specific handoffs are listed in the campaign. Father remains one character with two approved physical homeland placements, not two lore identities. The High City representative, expedition commander, other generic roles require names and placements; Thalira is the Dominion Guardian contact; hostile commanders are targets, not presumed quest givers. Shared Q066–Q091 contacts follow the existing canonical campaign with faction access to be validated. Detailed dialogue and runtime are open.

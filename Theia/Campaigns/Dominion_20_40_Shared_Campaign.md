@@ -4,18 +4,18 @@
 
 ## Progression and access
 
-Opening targets levels 20–25; three capital visits broadly span 25–34/35. Convergence leads into the existing Guardian/Anchor/Kel’vari sequence before level 40. These are flexible pacing targets; the overlap with the existing 30–35 Guardian chapter remains an unresolved XP/pacing test, not permission to retime the Covenant. No changes to its quest order or outcomes.
+Opening targets levels 20–25; target completion of the three foreign capital chains around level 31, then convergence into the shared sequence before level 40. Retain all approved concepts and defer XP balancing until a separate progression pass. These are soft planning targets. Covenant unchanged.
 
 ## High City opening
 
-- **DO-M01 The Dominion Calls** — travel to the High City as a representative of one's people.
-- **DO-M02 Four Peoples, One Purpose** — attend a joint briefing with representatives of all four races.
+- **DO-M01 The Dominion Calls** — travel to High City as a representative of one's people and enter the single High Ruler audience.
+- **DO-M02 Four Peoples, One Purpose** — complete the substantive briefing within that same audience with Draven Korr and representatives of the four races; obtain own-race evidence and the conditional commission for the initial inquiry and three foreign capitals. No separate audience or own-capital return.
 - **DO-M03 The Missing Convoy** — investigate a shipment missing between racial territories.
 - **DO-M04 Beyond the Trade Road** — rescue captured merchants and defeat organized raiders.
 - **DO-M05 Cargo Without a Record** — recover evidence of deliberately concealed shipments.
 - **DO-M06 The Forgotten Outpost** — explore an abandoned military installation used by an unidentified organization.
 - **DO-M07 An Unfamiliar Device** — defeat its commander, discover and shut down the Minor Resonator; exact shutdown stages remain open, satisfying the locked convergence prerequisite.
-- **DO-M08 A Pattern Emerges** — return to the High City, connect incidents across Dominion territories and obtain authority to investigate the other capitals.
+- **DO-M08 A Pattern Emerges** — report the Minor Resonator findings to the investigator, authenticate the evidence against the existing mandate and proceed directly to the first assigned foreign capital; no second political briefing.
 
 ## Urgath
 
@@ -94,24 +94,24 @@ Optional directions (working titles, in approved order):
 - **DC-M01 Four Pieces of the Puzzle** — combine the four authenticated evidence sets.
 - **DC-M02 The Hidden Network** — locate and investigate the regional enemy supply operation.
 - **DC-M03 Breaking the Network** — assault the stronghold and recover evidence of a larger operation.
-- **DC-M04 An Unexpected Ally** — encounter a Guardian representative who recognises the evidence and facilitates contact.
+- **DC-M04 An Unexpected Ally** — encounter Thalira, the Vaelari Guardian scholar, who recognises the evidence and facilitates contact.
 - **DC-M05 An Audience with Father** — meet Father at his Dominion homeland placement and receive the same core revelations as Covenant players, respecting the established revelation sequence.
 
 ## Racial routes and transitions (working)
 
-| Race | Own-homeland evidence briefing | Foreign visits in order | Briefing contact | Evidence |
+| Race | Own-race evidence at High City audience | Foreign visits in order | Source authority (certified records; attendance not asserted) | Evidence |
 |---|---|---|---|---|
-| Orcs | Urgath | Lorinthal → Rath Kavor → Brightwater Conflux | Drogun / Uldrok / Mogdar | Military |
-| Vaelari | Lorinthal | Rath Kavor → Brightwater Conflux → Urgath | Letharis / Selrion | Research |
-| Vorrath | Rath Kavor | Brightwater Conflux → Urgath → Lorinthal | Othara / Zarath | Ancestral |
-| Halflings | Brightwater Conflux | Urgath → Lorinthal → Rath Kavor | Tovin / Elara Copperwick | Commercial |
+| Orcs | Urgath military records | Lorinthal → Rath Kavor → Brightwater Conflux | Drogun / Uldrok / Mogdar | Military |
+| Vaelari | Lorinthal research records | Rath Kavor → Brightwater Conflux → Urgath | Letharis / Selrion | Research |
+| Vorrath | Rath Kavor ancestral records | Brightwater Conflux → Urgath → Lorinthal | Othara / Zarath | Ancestral |
+| Halflings | Brightwater commercial records | Urgath → Lorinthal → Rath Kavor | Tovin / Elara Copperwick | Commercial |
 
-DO-M08 issues authority and routes the player to their own briefing (delivery method and exact location open). Briefing provides equivalent authenticated evidence without replaying the starter story or own capital chain. At each foreign capital, grant permission from Dominion credentials, not prior foreign-capital evidence; local core objectives and outcomes remain identical regardless of position. The final quest in each capital authenticates its evidence and directs the player to the next unvisited assigned capital, or High City after the third. Dialogue recognises prior evidence without presuming an investigation the player has not completed. Own briefing and three foreign chains are independently tracked; optional quests never gate progress. Preserve independent evidence copies and retryable solo access.
+DO-M01/02 stage one High City audience with a race-appropriate representative or authenticated certified records. Draven grants the conditional mandate; the player's own evidence is included without returning home. DO-M08 verifies it against the initial inquiry where needed and unlocks the foreign route without another political audience. At each foreign capital, grant permission from Dominion credentials, not prior foreign-capital evidence; local core objectives and outcomes remain identical regardless of position. The final quest in each capital authenticates its evidence and directs the player to the next unvisited assigned capital, or High City after the third. Dialogue recognises prior evidence without presuming an investigation the player has not completed. Own-race briefing evidence and three foreign chains are independently tracked; optional quests never gate progress. Preserve independent evidence copies and retryable solo access.
 
 ## Convergence and shared handoff
 
-Require DO-M08, Minor Resonator shutdown and authenticated report from DO-M07/08, own briefing, all three assigned foreign capital completions, and military, research, ancestral and commercial evidence. DC-M01–05 then lead to Father at the Dominion homeland placement. One canonical Father, one shared model asset, two physical NPC placements across the homelands. Faction-aware lines must preserve identical core revelations. DC-M05 is an introduction and access bridge, not an early disclosure of later lore. Map exact shared handoff to Q066–Q091 in the [canonical campaign](Human_1_80_Canonical_Campaign.md), with faction-equivalent evidence and local permissions rather than Covenant-only prerequisites; reuse identical objectives/outcomes where appropriate. Q066 Guardian revelation, Q067–079 Regional Anchor, measured reversal, Oma’vira’s single canonical defeat, Major Anchor inversion and destroyed Passage evidence; Q080–091 secret gate, independent Kel’vari permission, Lantern Redoubt and Sixth Scholar lead. Do not duplicate major canonical events or reveal Elder identity before the established 40–45 chapter. Shared physical access beyond Father requires separate validation; no unapproved gate or transport mechanism is established.
+Require DO-M08, Minor Resonator shutdown and authenticated report from DO-M07/08, own-race briefing evidence from High City, all three assigned foreign capital completions, and military, research, ancestral and commercial evidence. DC-M01–05 then lead to Father at the Dominion homeland placement. One canonical Father, one shared model asset, two physical NPC placements across the homelands. Faction-aware lines must preserve identical core revelations. DC-M05 is an introduction and access bridge, not an early disclosure of later lore. Map exact shared handoff to Q066–Q091 in the [canonical campaign](Human_1_80_Canonical_Campaign.md), with faction-equivalent evidence and local permissions rather than Covenant-only prerequisites; reuse identical objectives/outcomes where appropriate. Q066 Guardian revelation, Q067–079 Regional Anchor, measured reversal, Oma’vira’s single canonical defeat, Major Anchor inversion and destroyed Passage evidence; Q080–091 secret gate, independent Kel’vari permission, Lantern Redoubt and Sixth Scholar lead. Do not duplicate major canonical events or reveal Elder identity before the established 40–45 chapter. Dominion uses its own concealed ancient Guardian Passage in a Vorrath coastal ruin, with independent Kel'vari consent and arrival at Lantern Redoubt. Exact placement, physical access and travel remain to be validated.
 
 ## Static checks and scope
 
-61 unique approved concepts (45 main, 16 optional directions); each route 37 main, 12 optional = 49, excluding unenumerated homeland briefings/transitions and shared Q066–091. All four routes visit exactly three distinct foreign capitals, each capital is used by three races, and every route can supply all four evidence types. This is a logical check, not a terrain/travel or XP simulation. Actual map connections, High City name/precise location, outpost and Guardian contact identity, exact levels, dialogue, shared handoff implementation, optional details and runtime remain open. Earlier homeland crises remain independent of the new conspiracy. No game assets or Covenant quests changed.
+61 unique approved concepts (45 main, 16 optional directions); each route 37 main, 12 optional = 49, excluding shared Q066–091; the own-race briefing is integrated into the opening, not an additional quest or trip. All four routes visit exactly three distinct foreign capitals, each capital is used by three races, and every route can supply all four evidence types. This is a logical check, not a terrain/travel or XP simulation. Actual map connections, High City name/precise location, outpost and precise Guardian contact placement, exact levels, dialogue, shared handoff implementation, optional details and runtime remain open. Earlier homeland crises remain independent of the new conspiracy. No game assets or Covenant quests changed.

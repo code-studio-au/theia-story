@@ -12,7 +12,7 @@
 - 65–70 Q147–157: Keeper's deceit; Guardian learned afterward; Khor'vun killed too late; Q156 destroys Veil, immediately dissolves Binding, frees Seven and starts Shroud dissipation.
 - 70–75 Q158–166: Manifestations; essence persists despite fractured continuity.
 - 75–80 Q167–174: Preparations, independent teams and permissions. Oth'varen expects survival. Finale requires level cap.
-- Level 80 Q175–184: Thes'var killed Q176; sabotage discovered; fatal correction chosen only then; alignment holds before Oth'varen physically dies in Q181, before final inversion. Nhal's coherent identity and memory shattered, essence persists; Seven survive; war continues. Sera turn-ins Q176/Q181 unchanged.
+- Level 80 Q175–184: Thes'var killed Q176; sabotage discovered; fatal correction chosen only then; alignment holds before Oth'varen physically dies in Q181, before final inversion. Nhal's coherent identity and memory shattered, essence persists; Seven survive; war continues. Thalira handles Dominion Q176/Q181 turn-ins; Covenant Sera remains unchanged.
 
 ## Quest adaptation register (93 references)
 
@@ -96,9 +96,9 @@
 | Q167 | Stone and Strain | Dominion engineering specialist; Tovin or other qualified contact subject to review. |
 | Q168 | Life at the Edges | Dominion ecological specialist and equivalent site; preserve locked optional access. |
 | Q169 | What the Shroud Concealed (optional) | Reuse canonical objectives, speakers and outcomes; validate faction-accessible entry and dialogue. |
-| Q170 | Instructions That Survive Us | Retain Oth'varen; use faction-accessible technical contact if Halden unavailable. |
+| Q170 | Instructions That Survive Us | Retain Oth'varen; use Grask for the Dominion Guardian role and Maerith for technical safety as appropriate. |
 | Q171 | The Consent of Neighbors | Separate Dominion support and Kel'vari consent. |
-| Q172 | A Failure We Can See | Retain Tarek where authorized; equivalent access otherwise. |
+| Q172 | A Failure We Can See | Othara handles ancestral records; Maerith handles technical safety, coordinated by Thalira. |
 | Q173 | The Last Measure | Reuse canonical objectives, speakers and outcomes; validate faction-accessible entry and dialogue. |
 | Q174 | Before the Final Crossing | Reuse canonical objectives, speakers and outcomes; validate faction-accessible entry and dialogue. |
 | Q175 | Inside the Architect's Design | Reuse canonical objectives, speakers and outcomes; validate faction-accessible entry and dialogue. |

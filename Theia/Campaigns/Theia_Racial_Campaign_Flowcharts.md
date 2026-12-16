@@ -172,14 +172,14 @@ flowchart TB
     r32["15–20 · Brightwater Conflux"]:::homeland
     r3 --> r30 --> r31 --> r32
   end
-  opening["20–25 · High City opening<br/>DO-M01–08 · Missing convoy → outpost<br/>Minor Resonator shutdown and authenticated report"]:::faction
+  opening["20–25 · High City summons + single briefing<br/>DO-M01–08 · Own evidence + convoy → outpost<br/>Minor Resonator shutdown and authenticated report"]:::faction
   r02 --> opening
   r12 --> opening
   r22 --> opening
   r32 --> opening
-  subgraph investigations["APPROX. 25–34/35 · DOMINION CAPITAL ROUTES (working order)"]
+  subgraph investigations["APPROX. 25–31 · DOMINION CAPITAL ROUTES (working order)"]
     v0["Orcs · working route"]:::race
-    v0own["Urgath · military briefing<br/>Own evidence"]:::briefing
+    v0own["High City · Orc military evidence<br/>Own evidence"]:::briefing
     v0 --> v0own
     v0c0["Lorinthal<br/>DL-M01–08"]:::capital
     v0own --> v0c0
@@ -188,7 +188,7 @@ flowchart TB
     v0c2["Brightwater Conflux<br/>DB-M01–08"]:::capital
     v0c1 --> v0c2
     v1["Vaelari · working route"]:::race
-    v1own["Lorinthal · research briefing<br/>Own evidence"]:::briefing
+    v1own["High City · Vaelari research evidence<br/>Own evidence"]:::briefing
     v1 --> v1own
     v1c0["Rath Kavor<br/>DR-M01–08"]:::capital
     v1own --> v1c0
@@ -197,7 +197,7 @@ flowchart TB
     v1c2["Urgath<br/>DU-M01–08"]:::capital
     v1c1 --> v1c2
     v2["Vorrath · working route"]:::race
-    v2own["Rath Kavor · ancestral briefing<br/>Own evidence"]:::briefing
+    v2own["High City · Vorrath ancestral evidence<br/>Own evidence"]:::briefing
     v2 --> v2own
     v2c0["Brightwater Conflux<br/>DB-M01–08"]:::capital
     v2own --> v2c0
@@ -206,7 +206,7 @@ flowchart TB
     v2c2["Lorinthal<br/>DL-M01–08"]:::capital
     v2c1 --> v2c2
     v3["Halflings · working route"]:::race
-    v3own["Brightwater Conflux · commercial briefing<br/>Own evidence"]:::briefing
+    v3own["High City · Halfling commercial evidence<br/>Own evidence"]:::briefing
     v3 --> v3own
     v3c0["Urgath<br/>DU-M01–08"]:::capital
     v3own --> v3c0
@@ -219,14 +219,14 @@ flowchart TB
   opening -->|Vaelari| v1
   opening -->|Vorrath| v2
   opening -->|Halflings| v3
-  converge["High City return · four authenticated evidence sets<br/>DC-M01–05 · Network investigation → Father<br/>Exact convergence pacing and access open"]:::faction
+  converge["High City return · four authenticated evidence sets<br/>DC-M01–05 · Network investigation → Father<br/>Convergence pacing and access open"]:::faction
   v0c2 --> converge
   v1c2 --> converge
   v2c2 --> converge
   v3c2 --> converge
   subgraph pre["BEFORE LEVEL 40 · GUARDIANS / KEL’VARI"]
-    guardian["Before 35 · working pacing overlap<br/>Q066–079 · The First Inversion<br/>Guardian revelation · Regional Anchor · Oma’vira defeated<br/>Major Anchor inversion · destroyed Passage evidence"]:::shared
-    gate["35–40 · The Gate They Kept · Q080–091<br/>Restricted Guardian Passage · independent Kel’vari consent<br/>Lantern Redoubt · Sixth Scholar lead"]:::shared
+    guardian["Before 35 · working convergence pacing<br/>Q066–079 · The First Inversion<br/>Guardian revelation · Regional Anchor · Oma’vira defeated<br/>Major Anchor inversion · destroyed Passage evidence"]:::shared
+    gate["35–40 · The Gate They Kept · Q080–091<br/>Vorrath coast Guardian Passage · independent Kel’vari consent<br/>Lantern Redoubt · Sixth Scholar lead"]:::shared
     guardian --> gate
   end
   converge --> guardian
@@ -271,7 +271,7 @@ flowchart TB
   classDef optional fill:#ffffff,stroke:#8a8a8a,stroke-dasharray:4 3,color:#3c3c3c
 ```
 
-The High City opening, three distinct foreign visits per race, own briefing, four evidence types and return to High City for DC-M01–05 are approved. The working capital order and 25–34/35 target are subject to map and XP validation; the overlap with Q066–079 remains unresolved. Father is one canonical character with two homeland placements. The High City's exact name/location and physical access beyond Father are not assumed. Dominion uses faction-accessible locations and contacts in the shared chapters, including the locked Q106/Q108 alternatives. The exact later-stage substitutions remain working authoring. No friendly access to hostile faction rulers is implied.
+The High City opening, three distinct foreign visits per race, own evidence certified at the initial High City audience (no homeland detour), four evidence types and return to High City for DC-M01–05 are approved. The capital order remains working; the creator-approved pacing direction targets completion around level 31, with exact convergence timing and XP subject to validation. Retain all approved quest concepts. Father is one canonical character with two homeland placements. The High City's exact name/location and physical access beyond Father are not assumed. Dominion uses faction-accessible locations and contacts in the shared chapters, including the locked Q106/Q108 alternatives. The exact later-stage substitutions remain working authoring. No friendly access to hostile faction rulers is implied.
 
 ## Shared campaign contract
 

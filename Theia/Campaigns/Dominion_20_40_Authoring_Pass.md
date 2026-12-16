@@ -9,16 +9,9 @@
 - **Zarath — Vorrath:** “You defended our people without surrendering the wisdom of our faith. The High City has called for our aid. Serve beyond these shores with the same compassion and courage.”
 - **Elara Copperwick — Halfling:** “We know what happens when a guild tries to solve everything alone. You've helped us rebuild together. Take our commission to the High City; the other peoples may need that same spirit.”
 
-## Own-homeland evidence briefings after DO-M08
+## Integrated High City evidence briefing (LOCKED 17 December)
 
-| Working ID | Contact | Offer / completion | Evidence |
-|---|---|---|---|
-| DOR-H | Three champions | “Compare the issue records with the outpost report; no clan is accused without evidence.” / “All three authorities have authenticated the comparison. Proceed to Lorinthal.” | Military |
-| DVA-H | Letharis / Selrion | “Compare our verified readings with the outpost evidence. Record the differences too.” / “The Archon has authorized the report. Proceed to Rath Kavor.” | Research |
-| DVO-H | Othara / Zarath | “Compare the authorized historical references with the current disturbance; do not assume a meaning beyond the text.” / “The Prelate authenticates this limited copy. Proceed to Brightwater Conflux.” | Ancestral |
-| DHF-H | Tovin / Elara | “Compare our lawful deliveries with the recovered component records. The council must verify the result.” / “The commercial comparison is certified. Proceed to Urgath.” | Commercial |
-
-These four proposed briefings sit outside the 61-concept count. Exact travel or delivery remains open. Own homeland finale gates summons; other racial starter quests never do.
+The four authenticated evidence types retain their distinct provenance. The High Ruler's single DO-M01/02 audience supplies the player's own civilization's certified records; DO-M08 verifies them against the Minor Resonator report as needed and directs the player to the first foreign capital. No separate audience or own-homeland trip. See the [revised dialogue draft](Dominion_20_40_Faction_Dialogue_Draft.md).
 
 ## Capital handoff variants
 
@@ -93,11 +86,11 @@ Append only the route-appropriate line: “Present this authenticated report and
 
 #### DO-M08 A Pattern Emerges
 
-**Dominion investigator — offer:** “One outpost cannot explain all four reports. Take the authenticated findings to your own authorities first, then investigate the other three peoples' records under their permission.”
+**Dominion investigator — offer:** “One outpost cannot explain all four reports. Verify the authenticated findings against your own people's certified records, then investigate the other three peoples' records under their permission.”
 
 **Progress:** “Bring the original report and its independently retained copy.”
 
-**High City representative — completion:** “Your commission is recorded. Begin with your own people's evidence briefing.”
+**High City representative — completion:** “Your commission is recorded. Proceed to your first assigned foreign capital under the existing commission.”
 
 ### Urgath
 

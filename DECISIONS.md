@@ -987,3 +987,72 @@ Creator explicitly instructed “Lock in that confrontation dialogue” after re
 **Thes'var:** “I know whom I serve. I know what I have chosen.”
 
 Preserve the established finale: Thes'var knowingly rejects the protective purpose of inversion; he dies permanently, his final sabotage is discovered afterward, and Oth'varen only then learns that the correction will cost his life. He verifies alignment while alive, physically dies, and Sera directs the final inversion. Nhal's unified identity is shattered while divine essence persists. The Seven survive; the faction war continues. Q176 and Q181 retain Sera as turn-in. No new outcomes, asset changes or runtime implementation are implied. Exact cinematic staging, timing and performance remain open.
+
+## 2026-12-17 — Dominion pre-Guardian pacing direction (LOCKED)
+
+Creator approved moving the Dominion foreign-capital investigations earlier, targeting completion around level 31 rather than 34/35, to leave room for the shared Guardian/Anchor/Kel'vari narrative before level 40. This supersedes the previous pacing target only. Retain every approved quest concept; do not retime or change Covenant content. Approximate bands remain planning targets, not hard gates. Exact XP, convergence duration, travel and runtime implementation remain open.
+
+## 2026-12-17 — Dominion Guardian counterpart (LOCKED)
+
+Creator rejected a Human Guardian appearing as a friendly Dominion-land contact and approved a distinct Vaelari Guardian scholar for Dominion players. Sera remains Covenant-side; the new character belongs to the independent Guardian order, not to a political alliance, and fills the equivalent narrative function from DC-M04 through the finale. Adapt Sera's Dominion-side appearances, dialogue, quest contacts and finale function (including Q176 and Q181 turn-ins) to the counterpart; retain Covenant Sera unchanged and preserve identical shared objectives and canonical outcomes. Father remains one character accessible on both continents. No public diplomacy, shared envoy or direct Covenant–Dominion relations. Name, biography, exact placements and dialogue are not approved yet.
+
+## 2026-12-17 — Dominion shared-campaign contact substitutions (LOCKED)
+
+Creator approved the Dominion substitution rule: Sera → distinct Vaelari Guardian scholar; Mara → Scout Brugha; Nessa → Commander Serynth; Brynja → Tovin Gearwell and Artisan Maerith; Caelith → Scholar Serathis; Corven → High Ruler Draven Korr. Halden Marr requires a distinct Dominion Guardian who preserves the severance-versus-inversion disagreement; name, race and biography remain open. Keep Father, Kel’vari characters, Conclave and Seven shared where canon and permissions permit. Reuse shared objectives/outcomes and replace speakers, locations and dialogue only as required by faction access. Exact per-stage assignments, dialogue branches and regional access still require review. Covenant sources unchanged.
+
+## 2026-12-17 — Dominion Guardian field operative (LOCKED)
+
+Creator approved Halden’s Dominion counterpart as an Orc Guardian field operative. His preference for destroying Anchors comes from witnessing their destructive consequences and wanting to protect civilians; he gradually accepts evidence that bounded inversion can be safe. Preserve the severance-versus-inversion disagreement and canonical outcomes, not Halden’s exact personality. Name, detailed backstory, dialogue and locations remain open.
+
+## 2026-12-17 — Thalira and Grask (LOCKED)
+
+Creator approved Thalira, Vaelari Guardian scholar and analytical principal contact, and Grask, Orc Guardian veteran and protective field operative. Retain their independent identities and equivalent campaign functions; Father guides both. Thalira replaces Sera and Grask replaces Halden in Dominion quest variants only. No new political office, public faction cooperation, exact deployment or dialogue is approved.
+
+## 2026-12-17 — Dominion Guardian Passage and faction-race consistency (LOCKED)
+
+Creator approved a separate concealed ancient Guardian Passage within Dominion territory leading independently to Lantern Redoubt, with separate access permissions for both factions; no friendly passage into hostile homelands. Preserve low-capacity travel, Kel’vari sovereignty, and existing Covenant Passage. Exact Dominion location and implementation remain open. Creator additionally directed that Covenant NPCs belong to Covenant races; apply the corresponding faction-appropriate friendly contact rule for Dominion. Shared independent Kel’vari/Father and hostile antagonists are not political faction representatives. No public diplomacy or ordinary cross-faction cooperation.
+
+## 2026-12-17 — Dominion Passage region and binding dialogue rule (LOCKED)
+
+Creator approved the faction-race consistency rules and the proposed Vorrath coastal ancient ruin as the Dominion Passage regional setting. Exact ruin, coordinates and map links remain to be validated. Apply faction-appropriate friendly contacts across all dialogue, with shared neutral characters only where lore justifies access, and opposing-faction encounters only where explicitly justified. Do not connect the Vorrath homeland crisis to the Conclave.
+
+## 2026-12-17 — Tarek Oss Dominion role distribution (LOCKED)
+
+Creator approved distributing Tarek’s Dominion responsibilities to Othara for historical records and Artisan Maerith for Passage and Anchor technical safety, with Thalira coordinating Guardian involvement. Preserve Covenant Tarek, existing expertise and independent permissions. Neither specialist gains automatic Guardian membership. Exact per-quest assignment, staging and dialogue remain authoring work.
+
+## 2026-12-17 — Dominion Shattered Delegation narrative tone (LOCKED)
+
+Creator reaffirmed Draven Korr’s existing history and approved the Dominion perspective: perceived Covenant betrayal, grief, anger and guilt over persuading his brother to attend, followed by acceptance of independently authenticated evidence of Su’vareth’s manipulation and correction of the Dominion historical record. The war does not end. Preserve the brother’s official delegate status and prior opposition to peace, without naming him or inventing new chronology. Q106/Q108 evidence routes and Q115 outcome unchanged. Individual dialogue wording and deployment remain authoring work.
+
+## 2026-12-17 — Unified Dominion summons and briefing (LOCKED)
+
+Creator approved combining the initial summons and substantive High Ruler briefing into one audience at High City, with Draven Korr recognising homeland achievements, authorising the initial investigation and commissioning the three foreign racial capital visits. No race must return to its own homeland to obtain its equivalent evidence: provide the own-race authenticated evidence through the High City briefing, with verification against the Minor Resonator report where needed. Retain DO-M01/02 as editorial stages/references, all approved investigations, three foreign capital visits and four independently authenticated evidence sets. DO-M08 remains the investigative report/handoff rather than a duplicate political audience; preserve DC-M01–05 and return to High City after the foreign visits. No Covenant changes. Exact representative staging, travel, quest IDs and runtime remain open.
+
+## 2026-12-17 — Ancient magical orders: surviving institution superseded (LOCKED)
+
+Creator approved removing the previous decision that one original great magical order survives secretly as a separate active organisation. Retain the Age of Wonders orders as historical institutions and their scattered knowledge in archives, ruins and scholarly traditions; preserve the Kel’vari, Guardians, and Unmade/Conclave as distinct established actors. Q434’s earlier one-survivor selection is superseded; unanswered Q436–444 remain historical provenance, not launch development requirements. Do not invent a fourth active secret faction.
+
+## 2026-12-17 — Divine War opposing blocs (LOCKED)
+
+Creator approved two clear opposing sides: Guardian, Warrior, Judge and Keeper sought containment of dangerous knowledge and protection of survivors; Seeker, Shaper and Ascendant resisted restrictions in pursuit of knowledge and restoration. Both had legitimate concerns and internal tensions. Conclave manipulation intensified their disagreements without making either side inherently good or evil. These alignments do not map directly to Covenant and Dominion. Preserve Keeper’s later knowing deception in the Binding, survival of all Seven, and existing chronology. Exact battle sequence, mortal allegiances, dates and individual experiences remain open.
+
+## 2026-12-17 — Elven schism and lost capital (LOCKED)
+
+Creator approved the original elven capital being destroyed during the Divine War. During reconstruction, surviving elves gradually divided over religious principles and the responsibility to restrain or restore magical knowledge, ultimately forming Aelari and Vaelari civilizations. Preserve each civilization’s established new capital, patronage and sovereignty. Neither is inherently evil; precise destructive event and dates remain open.
+
+## 2026-12-17 — Korrath and Vorrath schism (LOCKED)
+
+Creator approved the reconstruction-era exile arising from Korrath religious authorities prohibiting certain Ascendant-associated magical practices. The future Vorrath refused to renounce them and were exiled, establishing a separate civilization on the storm coast. Preserve their established religious identities, sovereignty and historical grievances; exact prohibited practices, dates and competing historical accounts remain open.
+
+## 2026-12-17 — Halfling migration (LOCKED)
+
+Creator confirmed flooding of the ancestral underground valleys following the Second Sundering as the cause of the Halfling migration to the surface. Orcs offered refuge and protection; Halflings contributed engineering, agriculture and trade, laying the foundations of Dominion through cooperation. Preserve their independent guild civilization; exact sites, dates and surviving ruins remain open.
+
+## 2026-12-17 — Alliance formation chronology (LOCKED)
+
+Creator approved approximate chronology relative to the Binding: years 0–100 reconstruction, migrations and early schisms; years 100–200 consolidation of eight distinct civilizations; years 200–300 formal Covenant and Dominion formation from their earlier partnerships; centuries of peaceful coexistence precede escalation into war over territorial and religious disputes. Exact dates, initiating armed conflict and launch-era calendar remain open. Preserve the Shattered Delegation as a later failed peace attempt amid inherited warfare.
+
+
+## 2026-12-17 — Progression balancing deferred (LOCKED)
+
+Creator authorized publishing the approved narrative changes after editorial dialogue branch and travel access review. Leave existing XP values untouched; no new XP or level-reward balancing in this pass. Physical routes and encounter/runtime checks remain implementation work.

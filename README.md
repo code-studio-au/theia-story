@@ -160,3 +160,8 @@ Four racial route indexes now cover levels 1–80; shared quest definitions rema
 ## Covenant dialogue and NPC navigation
 
 [Dialogue review and conditional supplement](Theia/Campaigns/Covenant_1_80_Dialogue_Review.md) · [Consolidated NPC index](Theia/Characters/Covenant_1_80_NPC_Index.md) · [Shared finale and racial homecomings](Theia/Campaigns/Human_80_Finale_NPC_Dialogue_Scripts.md). First-pass dialogue coverage is distinct from production readiness.
+
+
+### 17 December Dominion narrative review
+
+[Dominion dialogue and travel editorial review](Theia/Campaigns/Dominion_17_December_Editorial_Review.md) indexes the new working homeland, faction and shared dialogue overlays. Creator decisions and the updated campaign govern conflict resolution; XP balancing is deferred, and physical travel/runtime remain unverified.

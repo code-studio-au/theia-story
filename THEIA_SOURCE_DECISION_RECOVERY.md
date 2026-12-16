@@ -81,7 +81,7 @@ World Bible. Source wording stays available without reactivating it.
 | Q310–314 | Ascendant sought lasting legacy; Keeper joined to impose safeguards; distrust arose during creation; earlier divine disagreement; subtle shared halfling–troll magical connection | 170 |
 | Q382 | Explicitly revised to **D: all three** halfling martial traditions | 203 |
 | Q420 | Explicitly revised to **D: founding teachings, occasional direct visits and mortal intermediaries** | 219 |
-| Q434–435 | Exactly one ancient great magical order survives secretly; different modern civilizations inherited different fragments of knowledge | 222 |
+| Q434–435 | Historical decision: exactly one ancient great magical order survives secretly (SUPERSEDED 17 December 2026); different modern civilizations inherited different fragments of knowledge | 222 |
 
 ### Reissued prompt evidence
 
@@ -300,7 +300,7 @@ These were presented as selectable questions, but there is no subsequent user su
 
 **SUPERSEDED open questions:** Keeper's knowing concealment at The Binding, the Seven's survival, the Kel'vari's identity and surviving enclaves are established by the [World Bible](THEIA_WORLD_BIBLE.md). The [canonical Human campaign](Theia/Campaigns/Human_1_80_Canonical_Campaign.md) and [later decision ledger](DECISIONS.md) govern the launch revelations, permanent deaths, Nhal's shattering and the Seven's independent survival. These are not open alternatives merely because earlier question rounds left them undecided.
 
-**OPEN:** Exact divine wartime allegiances and individual experiences, unapproved magical mechanisms, ancient-order identity and the unanswered Q436–Q444 details, unapproved class/rank details and precise geography remain subject to their authoritative scopes. Future outcomes beyond the approved ending, especially Nhal's fragments, remain unresolved. Consult the Bible's current open-decision list rather than treating this historical index as a second canon ledger.
+**OPEN:** Exact divine wartime allegiances and individual experiences, unapproved magical mechanisms, Q436–Q444 remain historical unanswered prompts; the proposed surviving order is superseded; unapproved class/rank details and precise geography remain subject to their authoritative scopes. Future outcomes beyond the approved ending, especially Nhal's fragments, remain unresolved. Consult the Bible's current open-decision list rather than treating this historical index as a second canon ledger.
 
 **Source evidence limits:** Detailed narrative drafts in the original PDF may be proposals rather than creator decisions. Q436–Q444 received no answers. Around Q297–Q317, question numbers repeat across distinct stages; use stage, question context and PDF page as identifiers. The PDF is not in the repository, and this consolidation is not a new exhaustive audit; exact source verification requires that artifact. The [prior open-question wording](https://github.com/code-studio-au/theia-mmo/blob/23a1453a75e9de3153044b41ceba471e012fd6fa/docs/story/THEIA_SOURCE_DECISION_RECOVERY.md) remains historical provenance.
 
@@ -360,7 +360,7 @@ The user approved the proposed full Guardian founding narrative, including the r
 
 **Distinct entities:** Kel'vari are a surviving people in small independent enclaves; the Guardians are a multiracial secret organization, not an ancestral caste; The Unmade are the separate Nhal-serving movement descended from compromised researchers. Outside Kel'vari descendants could assimilate into the other six races through their unique interspecies compatibility. Guardians' secrecy was initially protective but became a moral weakness as knowledge fragmented and members came to withhold vital truths. Modern Covenant and Dominion Guardian cells remain clandestine, not a public third faction.
 
-**Still open:** exact founding individuals and meeting place, which Guardian custodians know the enclave locations, institutional titles and command structure, and whether the surviving ancient magical order has any relationship to the Guardians. The complete details of Keeper's betrayal may remain unknown to the Guardians.
+**Still open:** exact founding individuals and meeting place, which Guardian custodians know the enclave locations, institutional titles and command structure, and the details of their original organization. The separate surviving order was superseded on 17 December 2026. The complete details of Keeper's betrayal may remain unknown to the Guardians.
 
 ## Latest chronological supersession — sole Kel'vari creation and Anchor-triggered Second Sundering
 
@@ -370,7 +370,7 @@ Kel'vari researchers later constructed the **First Anchor**, believing it would 
 
 **The Binding** concluded the crisis, with Keeper knowingly concealing that the Seven would be bound indefinitely into sustaining the Shroud. The original Anchor could not be safely destroyed after becoming entangled with the breach. The Shroud contains the corruption geographically but does not eliminate its relentless influence within the homeland. Multiple Kel'vari enclaves survive, while the Unmade maintain their epicentre there. Outside Kel'vari descendants gradually assimilated through their unique interracial compatibility. The Unmade's modern Anchors are imperfect, destructible resonators; some Passage gates remained continuously operational at low capacity.
 
-**Not finalized:** The exact first-contact mechanism, the first Anchor's detailed design, named Kel'vari cities, the precise Divine War sides and dates, individual Kel'vari enclave leaders, detailed Guardian command structures, the surviving ancient magical order's identity, and the ultimate resolution of Nhal and the Seven. The Seven's possible voluntary reunification is future story potential, not a committed ending.
+**Not finalized:** The exact first-contact mechanism, the first Anchor's detailed design, named Kel'vari cities, the precise Divine War sides and dates, individual Kel'vari enclave leaders, detailed Guardian command structures, and the ultimate resolution of Nhal and the Seven. The Seven's possible voluntary reunification is future story potential, not a committed ending.
 
 ## 2026-10-12 later creator LOCK — Nhal observes, but cannot act until the First Resonance
 
