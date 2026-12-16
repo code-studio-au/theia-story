@@ -2,6 +2,8 @@
 
 **Status:** Derived narrative planning index, not new canon or runtime definitions. Source: [Dwarven campaign](../Campaigns/Dwarves_1_20_Campaign.md), [racial lore](../Lore/Peoples/Dwarves.md). Existing approved roles and provisional names retain their status. Zone assignment is by campaign segment; recurring NPCs need not reside permanently in every zone they visit. Unnamed contacts remain role labels. All quest IDs are editorial. See [racial overview](../../COVENANT_RACIAL_1_20_OVERVIEW.md).
 
+**R9 placement reference** · [Orndal speakers](Seven_Roads_Roster.md#orndal). These links describe the [playtest map](../Atlas/Seven_Roads/README.md). Campaign endpoints below keep their existing status.
+
 ## Zone coverage
 D1 Orndal 1–7, D2 Karvek 8–14, D3 Kar Durn 15–20. 24 main, 16 optional. Deepsteel is nonmagical; Varek dies without identifying employers. No umbrella regional name.
 

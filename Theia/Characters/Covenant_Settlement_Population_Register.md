@@ -4,6 +4,8 @@
 
 Sources: [Human services](../../THEIA_HUMAN_HEARTLANDS_SETTLEMENT_REGISTER.md), [Aelari services](../../THEIA_AELARI_HOMELAND_SETTLEMENT_REGISTER.md), [Korrath settlements](../../KORRATH_LEVEL_1_20_SETTLEMENTS_AND_CHARACTERS.md), [Dwarven quest register](Dwarven_1_20_Zone_NPC_Register.md), [population framework](../../THEIA_ZONE_POPULATION_FRAMEWORK.md), [cast and historical service cards](Characters.md), [locked travel](../Atlas/Travel_and_Transport.md).
 
+For the people actually placed in the R9 playtest, see the [speaker directory](Seven_Roads_Roster.md) and [outlying works and ruins](../Atlas/Seven_Roads/README.md). A placed occupation does not add an approved service identity to this register.
+
 ## Service anchors by zone
 
 Italicised names in the service table are the 73 creator-confirmed settlement characters. All other names come from current or legacy cast; reuse does not ratify legacy proposals. Each row gives anchor roles, not all residents or a commitment to a particular trainer mechanic.

@@ -2,6 +2,12 @@
 
 Browse the `Places/` location notes and `Enclaves/` Kel'vari enclave notes as individual reference notes. The obsolete Obsidian Story Browser embed has been retired; it was not a valid current location index.
 
+## Seven Roads playtest
+
+[All regions and roads](Seven_Roads/README.md) · [Millhaven](Seven_Roads/Millhaven.md) · [Stoneford](Seven_Roads/Stoneford.md) · [Valecrown](Seven_Roads/Valecrown.md) · [Orndal](Seven_Roads/Orndal.md) · [Greenward](Seven_Roads/Greenward.md) · [Canopy Marches](Seven_Roads/Canopy_Marches.md) · [Treaty Marches](Seven_Roads/Treaty_Marches.md)
+
+Each guide connects the local story to the R9 map, including signed tracks, unmarked stops, residents and named camp leaders. Region names and coordinates describe this build.
+
 ## Covenant homeland zones
 
 [Covenant racial 1–20 overview](../../COVENANT_RACIAL_1_20_OVERVIEW.md) indexes all twelve racial zones and their existing boundaries. [Dwarven settlement brief](../../THEIA_DWARVEN_HOMELAND_SETTLEMENT_REGISTER.md) · [Korrath settlement brief](../../KORRATH_LEVEL_1_20_SETTLEMENTS_AND_CHARACTERS.md) · [Korrath internal geography](../../KORRATH_LEVEL_1_20_ZONE_GEOGRAPHY_LAYOUT.md). Campaign level bands follow later approved race-specific records; diagrams do not redefine map boundaries.

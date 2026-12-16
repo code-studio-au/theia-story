@@ -2,6 +2,8 @@
 
 **Status: derived working navigation, 9 December 2026.** One index across all four homeland campaigns and the shared campaign. It is not a runtime spawn catalogue, nor a new canon authority. The contact labels below are extracted from the source registers and Human editorial dependency reference, supplemented with current route variants. Combined role labels and provisional names are retained rather than inventing identities. Source contacts may be antagonists or supporting characters, not necessarily quest givers. The detailed source registers govern actual endpoints and locations. Do not expose author-only identities in player UI.
 
+[Seven Roads speaker directory](Seven_Roads_Roster.md) records the playtest IDs and quest bindings separately, including ambient residents outside this campaign index.
+
 ## Source registers
 
 [Human](Human_1_20_Zone_NPC_Register.md) · [Dwarven](Dwarven_1_20_Zone_NPC_Register.md) · [Aelari](Aelari_1_20_Zone_NPC_Register.md) · [Korrath](Korrath_1_20_Zone_NPC_Register.md) · [Shared 20–40](Covenant_20_40_Zone_NPC_Register.md) · [Canonical campaign](../Campaigns/Human_1_80_Canonical_Campaign.md) · [Dependency reference](../Campaigns/Human_1_80_Quest_Dependencies.json) · [Character cards](Characters.md).

@@ -2,6 +2,8 @@
 
 **Status:** Derived narrative planning index, not new canon or runtime definitions. Source: [canonical campaign](../Campaigns/Human_1_80_Canonical_Campaign.md), [dependency index](../Campaigns/Human_1_80_Quest_Dependencies.json), [manifest](../Campaigns/Human_1_80_Current_Quest_Authoring_Manifest.json), [1–10 dialogue](../Campaigns/Human_1_10_NPC_Dialogue_Scripts.md), [10–20 dialogue](../Campaigns/Human_10_20_NPC_Dialogue_Scripts.md), [settlement register](../../THEIA_HUMAN_HEARTLANDS_SETTLEMENT_REGISTER.md). Existing approved roles and provisional names retain their status. Zone assignment is by campaign segment; recurring NPCs need not reside permanently in every zone they visit. Unnamed contacts remain role labels. All quest IDs are editorial. See [racial overview](../../COVENANT_RACIAL_1_20_OVERVIEW.md).
 
+**R9 placement reference** · [Millhaven speakers](Seven_Roads_Roster.md#millhaven) · [Stoneford speakers](Seven_Roads_Roster.md#stoneford) · [Valecrown speakers](Seven_Roads_Roster.md#valecrown). These links describe the [playtest map](../Atlas/Seven_Roads/README.md). Campaign endpoints below keep their existing status.
+
 ## Zone coverage
 H1 Millhaven (1–5), H2 Stoneford (5–10; includes Greyfall Quarry and Millhaven return visits), H3 Valecrown (10–20; includes Millhaven homecoming). Tidehold is the alliance capital and shared handoff, not the Human racial capital. 19 main and 15 optional concepts from Q001–Q034 (dependency classifications).
 

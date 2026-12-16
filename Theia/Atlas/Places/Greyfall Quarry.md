@@ -12,6 +12,8 @@ Historical source details retain their recorded approval limits; the [current ca
 > [!note] Working geography
 > This campaign geography is proposed. Exact distances, bearings and travel times require a map pass. Existing locked geographic constraints remain in force.
 
+**[Seven Roads R9 · Stoneford](../Seven_Roads/Stoneford.md#greyfall-quarry)** The outdoor quarry has a shift office, pit head and loading shed. Joss and the watch give accounts of the missing shift. Greyfall East Cut is a separate hostile site.
+
 ## Identity and terrain
 Working disused quarry near the market-town routes
 

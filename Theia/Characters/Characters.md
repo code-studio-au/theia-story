@@ -4,6 +4,10 @@
 
 [Covenant racial 1–20 overview](../../COVENANT_RACIAL_1_20_OVERVIEW.md) · [Human NPC/quest register](../../Theia/Characters/Human_1_20_Zone_NPC_Register.md) · [Aelari NPC/quest register](../../Theia/Characters/Aelari_1_20_Zone_NPC_Register.md) · [Dwarven NPC/quest register](../../Theia/Characters/Dwarven_1_20_Zone_NPC_Register.md) · [Korrath NPC/quest register](../../Theia/Characters/Korrath_1_20_Zone_NPC_Register.md). Each register maps the current 1–20 quest catalogue to contacts and distinguishes provisional names and unresolved endpoints from established cast. Existing individual character cards retain authority within their approval scope.
 
+## People in the Seven Roads playtest
+
+[All 212 speakers](Seven_Roads_Roster.md) · [Identity and role checks](Seven_Roads_Roster.md#editorial-identity-checks) · [21 camp leaders](../Atlas/Seven_Roads/README.md#camp-leaders). The roster gives each speaker’s location, occupation, dialogue and journal work in R9. The campaign registers retain their own approval boundaries.
+
 ## Sixth Scholar and Corrupted Conclave
 
 These overarching arcs are creator-approved, while specific scenes retain their individual approval limits.

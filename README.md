@@ -17,6 +17,10 @@ The historical import table below records source provenance and is **not** the c
 
 The older 1–60 campaign, quest register and imported review materials below are historical references only. Their old quest counts, progression and finale do not override the approved 1–80 campaign. Historical source documents may still contain unreconciled details; do not delete them without comparison and link verification.
 
+## Covenant playtest world
+
+The [Seven Roads atlas](Theia/Atlas/Seven_Roads/README.md) records the seven playable regions in client 0.1.0.16, including outlying works, ruins, enemy camps and the six new wards of Valecrown. Look up a [resident and their dialogue](Theia/Characters/Seven_Roads_Roster.md) or [compare the 32 journal quests with campaign plans](Theia/Campaigns/Seven_Roads_Playtest_Quests.md). The [milestone review](Theia/Campaigns/Seven_Roads_Progress_Review.md) checks the public tracker against these placements and the Human route to Tidehold. Local interpretations retain WORKING status.
+
 ## All racial homeland campaigns — levels 1–20
 
 The [unified eight-race overview](RACIAL_1_20_OVERVIEW.md) indexes 369 quest concepts across 24 homeland zones: Covenant 148 (85 main, 63 optional), Dominion 221 (149 main, 72 optional). These are narrative concepts, not executable quests. The Dwarven campaign is the authoring-quality benchmark, not a numerical cap.

@@ -10,6 +10,8 @@
 | Korrath — The Weight of the Ancestors | K1 First Highlands 1–6; K2 Wardstone Uplands 6–12; K3 Drom Kar / Chronicle Basin 12–20 | 24 main / 16 optional | Stop the manipulated Unbound Path ritual, recover the reasons for ancestral safeguards and begin reconciliation. |
 | **Total** | **12 homeland zones** | **85 main / 63 optional = 148 concepts** | Four distinct local resolutions. |
 
+**Playtest comparison · 17 December 2026.** The [Seven Roads atlas](Theia/Atlas/Seven_Roads/README.md) links six of the homeland hubs above to placed communities and lists the Treaty Marches separately. The [playtest register](Theia/Campaigns/Seven_Roads_Playtest_Quests.md) tracks runtime IDs separately from the 148 concepts.
+
 ## Matching documentation
 
 | Race | Campaign / objectives and dialogue | Zone and settlement detail | NPC / quest register |

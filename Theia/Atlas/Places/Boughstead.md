@@ -2,6 +2,8 @@
 
 **Status:** First Hunt campaign placement approved for further work. Settlement layout, distances, map coordinates and placed services are working details.
 
+**[Seven Roads R9 · Greenward](../Seven_Roads/Greenward.md#boughstead)** The playtest calls this region Greenward. Follow Nivelle’s rounds and the fruit carts to Orchard Press, then visit the grafting crews, orchard watch and outlying shrines.
+
 ## Identity and terrain
 
 Orchard village, cultivated glades, a lower cottage lane and the east footpath. Put the healer, ward yard, repair bench and provisions on accessible village routes.

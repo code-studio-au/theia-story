@@ -12,6 +12,8 @@ up: "../Atlas.md"
 > [!note] Working geography
 > Exact distances, bearings and travel times remain OPEN. Historical route proposals do not override established campaign geography or access.
 
+**[Seven Roads R9 · Stoneford](../Seven_Roads/Stoneford.md#stoneford)** Follow the caravan crossing to the warehouse, market and smithy, then take the work track to Greyfall. Five independent journeys start in this region. The guide includes the ferry watch, flood farms, salvage crews and ruins.
+
 ## Identity and terrain
 **CANONICAL campaign identity:** Stoneford is the river-crossing stop in Q011 and the level 5–10 location band. Its market-town and Upper Heartlands description is retained historical context; exact geography remains subject to the World Bible and settlement register.
 

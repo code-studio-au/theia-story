@@ -12,6 +12,8 @@ Historical source details retain their recorded approval limits; the [current ca
 > [!note] Working geography
 > This campaign geography is proposed. Exact distances, bearings and travel times require a map pass. Existing locked geographic constraints remain in force.
 
+**[Seven Roads R9 · Valecrown](../Seven_Roads/Valecrown.md#valecrown)** The original court is surrounded by six outer wards, including the Court of Petitions and the Collegium. The guide follows the public index, artisans, watch and night ovens out to North Stores.
+
 ## Identity and terrain
 Working name for the inland human racial capital
 

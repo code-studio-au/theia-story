@@ -2,6 +2,8 @@
 
 **Status:** First Hunt campaign placement approved for further work. Settlement layout, distances, map coordinates and placed services are working details.
 
+**[Seven Roads R9 · Canopy Marches](../Seven_Roads/Canopy_Marches.md#ridgewatch)** The playtest calls this region Canopy Marches. The game hall and infirmary serve the high haul to Slate Shelf. The guide follows the litter bearers, supply yards and patrols along the ridge.
+
 ## Identity and terrain
 
 Trail town with a game hall, infirmary, inn and outfitter. Provide an upper ridge approach to the wolf den and a lower route to the wrecked camp. The hauling road continues toward Sylvaren.

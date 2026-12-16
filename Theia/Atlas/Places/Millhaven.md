@@ -12,6 +12,8 @@ Historical source details retain their recorded approval limits; the [current ca
 > [!note] Working geography
 > This campaign geography is proposed. Exact distances, bearings and travel times require a map pass. Existing locked geographic constraints remain in force.
 
+**[Seven Roads R9 · Millhaven](../Seven_Roads/Millhaven.md#millhaven)** The granary and cart turnout start Brenna’s freight route. Vessa’s grain trail points to Crowsack Yard. The guide also locates Thimble Farm, the six large stops and the smaller freight, copper and salt road sites.
+
 ## Identity and terrain
 Working name for the human Lower Heartlands starting village
 

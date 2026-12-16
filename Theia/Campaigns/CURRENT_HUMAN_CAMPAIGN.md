@@ -2,6 +2,8 @@
 
 **Current-state entry point — 2 November 2026.** Work from this page, not historical drafts. The Human launch campaign is **levels 1–80**. The story is approved; executable Rust quest content is **not yet complete**. Git history, rather than live superseded documents, preserves deleted iterations.
 
+**Playtest comparison · 17 December 2026.** See [Seven Roads journal and Q011, Q012, Q014 comparison](Seven_Roads_Playtest_Quests.md#relationship-to-the-campaign) for the shipped adaptations, endpoint differences and outstanding checks. Keep the Human campaign numbering and prerequisites here.
+
 ## Campaign reading order and implementation boundaries
 
 Follow the [repository-wide authority hierarchy and canon classifications](../../README.md#approval-and-precedence).

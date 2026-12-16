@@ -2,6 +2,8 @@
 
 **Status:** Derived narrative planning index, not new canon or runtime definitions. Source: [First Hunt dialogue](../Campaigns/Aelari_1_20_NPC_Dialogue_Scripts.md), [settlement register](../../THEIA_AELARI_HOMELAND_SETTLEMENT_REGISTER.md), [existing cast cards](Characters.md#aelari-homeland-cast--the-first-hunt). Existing approved roles and provisional names retain their status. Zone assignment is by campaign segment; recurring NPCs need not reside permanently in every zone they visit. Unnamed contacts remain role labels. All quest IDs are editorial. See [racial overview](../../COVENANT_RACIAL_1_20_OVERVIEW.md).
 
+**R9 placement reference** · [Boughstead speakers](Seven_Roads_Roster.md#greenward) · [Ridgewatch speakers](Seven_Roads_Roster.md#canopy-marches). These links describe the [playtest map](../Atlas/Seven_Roads/README.md). Campaign endpoints below keep their existing status.
+
 ## Zone coverage
 A1 Boughstead 1–6; A2 Ridgewatch 7–13; A3 Sylvaren 14–20. Campaign bands from settlement register, not map gate changes. 18 main and 16 optional; approved for further work.
 
