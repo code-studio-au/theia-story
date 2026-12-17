@@ -62,15 +62,7 @@
               "completion_evidence": "trusted_rust_server_fact_required",
               "credit_scope": "character",
               "reset_on_failure": false
-            }
-          ],
-          "next_stage": "q001.stage.02"
-        },
-        {
-          "stage_id": "q001.stage.02",
-          "order": 2,
-          "completion_rule": "all_required",
-          "objectives": [
+            },
             {
               "objective_id": "q001.objective.02",
               "type": "npc_interacted",
@@ -82,15 +74,7 @@
               "completion_evidence": "trusted_rust_server_fact_required",
               "credit_scope": "character",
               "reset_on_failure": false
-            }
-          ],
-          "next_stage": "q001.stage.03"
-        },
-        {
-          "stage_id": "q001.stage.03",
-          "order": 3,
-          "completion_rule": "all_required",
-          "objectives": [
+            },
             {
               "objective_id": "q001.objective.03",
               "type": "npc_interacted",
@@ -108,7 +92,7 @@
         },
         {
           "stage_id": "q001.stage.04",
-          "order": 4,
+          "order": 2,
           "completion_rule": "all_required",
           "objectives": [
             {
