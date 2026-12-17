@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "story_ref": "Q004",
+  "title": "The Missing Wheels",
+  "source_commit": "928a21ec063aa95892e5bd612e2464ef40e29a1c",
+  "mmo_runtime_id": null,
+  "status": "draft",
+  "editorial_sequence": [
+    "inspect waymarker and wagon",
+    "inspect damaged cargo frame",
+    "interview surviving teamster",
+    "report to Brenna"
+  ],
+  "checks": [
+    {
+      "id": "stage-order-documentary-review",
+      "result": "pass",
+      "evidence": "Human_Q001_Q017_Rust_Authoring_Review.md documents the ordered objectives; this confirms documented intent only."
+    },
+    {
+      "id": "narrative-state-simulation",
+      "result": "blocked",
+      "evidence": "Physical evidence and witness interview must be distinct; arrival at wagon alone is insufficient."
+    },
+    {
+      "id": "runtime-id-crosswalk",
+      "result": "blocked",
+      "evidence": "No verified runtime mapping; import is deferred."
+    }
+  ],
+  "approval": {
+    "reviewer": null,
+    "approved_at": null
+  }
+}
