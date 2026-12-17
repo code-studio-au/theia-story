@@ -1,0 +1,24 @@
+name: Story quest pipeline checks
+on:
+  push:
+    paths:
+      - 'Theia/Campaigns/quest_pipeline/**'
+      - '.github/workflows/story-quest-pipeline.yml'
+  pull_request:
+    paths:
+      - 'Theia/Campaigns/quest_pipeline/**'
+      - '.github/workflows/story-quest-pipeline.yml'
+jobs:
+  review-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test review pipeline
+        run: python3 -m unittest discover -s Theia/Campaigns/quest_pipeline -p 'test_*.py' -v
+      - name: Validate current Q001 record
+        run: python3 Theia/Campaigns/quest_pipeline/validate_records.py Theia/Campaigns/quest_pipeline/human_q001_review.json
+      - name: Simulate Q001 editorial rules
+        run: python3 Theia/Campaigns/quest_pipeline/simulate_q001.py
