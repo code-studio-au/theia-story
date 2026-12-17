@@ -84,6 +84,8 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q005 — The Fence at Dawn (optional)
 
+**18 December source reconciliation:** Elara is the canonical and implemented journal giver and turn-in. Martin’s existing local offer/completion wording below is a supporting work request and acknowledgement, not a second journal offer or completion gate.
+
 **Steward Martin Hale, offer:** “The fence went down overnight. Tomas warned me that the posts were soft, and I thought they'd last another season. I should have listened. Animals got in and the livestock scattered. Clear the pasture while we repair it, would you?”
 
 **Player choice:** “I'll help.” → **Steward Martin Hale:** “Good. Keep the animals away from the workers.”
@@ -183,6 +185,8 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 **Clerk Rowan Beck, completion:** “Now we have something that can be independently checked. Perrin handled the transfer paperwork.”
 
 ## Q013 — The Office After Edric
+
+**18 December source reconciliation:** Elara is the canonical and implemented journal giver and turn-in. Rowan’s existing local offer below is a contextual referral scene; obtain the payment evidence and authorised Perrin interview before Elara introduces the player to Mara. Do not add Rowan as a mandatory quest endpoint.
 
 **Clerk Rowan Beck, offer:** “Perrin kept the payment instructions from the office transfer after Edric died. I've seen enough official records to know how easily one missing page can change the meaning of all the others. We need the original and Perrin's account, with the reeve's authority. Mara will want to know how we obtained both.”
 

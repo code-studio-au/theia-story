@@ -73,6 +73,16 @@ Browse individual notes in the `Campaign Cast/` folder. Each card distinguishes 
 - [Warden Shorvek Tal](Campaign%20Cast/Warden%20Shorvek%20Tal.md)
 - [Ysra Keel](Campaign%20Cast/Ysra%20Keel.md)
 
+### Human Alpha contact profiles — 18 December 2026
+
+- [Martin Hale](Campaign%20Cast/Martin%20Hale.md) — reviewed role; working name
+- [Rowan Beck](Campaign%20Cast/Rowan%20Beck.md) — reviewed role; working name
+- [Agnes Holt](Campaign%20Cast/Agnes%20Holt.md) — reviewed role; working name
+- [Edwin Shaw](Campaign%20Cast/Edwin%20Shaw.md) — reviewed role; working name
+- [Amabel Cross](Campaign%20Cast/Amabel%20Cross.md) — reviewed role; working name
+
+[All 43 Alpha speaking aliases and quest contact reconciliation](Human_Alpha_NPC_Reconciliation_2026-12-18.md).
+
 ### Proposed service contacts
 
 - [Adra Pell](Services/Adra%20Pell.md)

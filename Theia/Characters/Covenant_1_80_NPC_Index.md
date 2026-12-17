@@ -32,7 +32,7 @@
 | Dagna | DW-M05, DW-M06, DW-M07, DW-O-S4 | Dwarven homeland | turn-in; offer/primary |
 | Darian Cole | Q002, Q033, Q039, Q111 | Human homeland; Covenant 20–40; Covenant 40–80 | offer/primary; turn-in; source contact |
 | Dema Stonehand | K1-S04 | Korrath homeland | offer/primary; turn-in |
-| Elara Fenwick | Q001, Q009, Q013, Q017, Q031, Q032, Q184 | Human homeland; racial variant / Valecrown | offer/primary; turn-in; variant contact |
+| Elara Fenwick | Q001, Q005, Q009, Q013, Q017, Q031, Q032, Q184 | Human homeland; racial variant / Valecrown | offer/primary; turn-in; variant contact |
 | Engineer Keldrin | DW-D-S2, DW-D-S4 | Dwarven homeland | offer/primary; turn-in |
 | Eran | K1-S03 | Korrath homeland | offer/primary; turn-in |
 | Mavra | K3-S01 | Korrath homeland | offer/primary; turn-in |
@@ -67,7 +67,7 @@
 | Mara Thorne | AE-H, DW-H, KO-H, Q018, Q022, Q025, Q027, Q029, Q030, Q047, Q057, Q062, Q094, Q102, Q104, Q106, Q107, Q109, Q110, Q112, Q116, Q117, Q136, Q160, Q183, VC-S03, VC01, VC05 | Human homeland; Covenant 20–40; Covenant 40–80; racial variant / Valecrown | offer/primary; turn-in; source contact; variant contact |
 | Clerk Ellis Fenner | Q041 | Covenant 20–40 | source contact |
 | Agent Julian Rook | Q061, Q108 | Covenant 20–40; Covenant 40–80 | source contact |
-| Clerk Rowan Beck | Q012, Q013 | Human homeland | offer/primary; turn-in |
+| Clerk Rowan Beck | Q012, Q013 | Human homeland | Q012 offer/turn-in; Q013 contextual referral |
 | Marek | K2-S01, K2-S02 | Korrath homeland | offer/primary; turn-in |
 | Master Oren | Q048 | Covenant 20–40 | source contact |
 | Merchant Brunna | DW-D-S1 | Dwarven homeland | offer/primary; turn-in |
@@ -107,7 +107,7 @@
 | Engineer Rathen | K2-S03 | Korrath homeland | offer/primary; turn-in |
 | Seryn | AE1-R05 | Aelari homeland | offer/primary; turn-in |
 | Ysra Keel | Q037 | Covenant 20–40 | source contact |
-| Steward Martin Hale | Q005 | Human homeland | local offer/turn-in; Elara report |
+| Steward Martin Hale | Q005 | Human homeland | supporting farm-work contact; Elara journal offer/turn-in |
 | Olan Vey | K2-S06 | Korrath homeland | offer/turn-in |
 | Varokh | K3-07 | Korrath homeland | antagonist |
 | Registrar Amabel Cross | Q035 | Covenant 20–40 | registration |
@@ -159,15 +159,15 @@ These proposed bindings supplement the source registers; they do not change ques
 
 | Human quest | New working identity | Role |
 |---|---|---|
-| Q005 | Steward Martin Hale | Farm steward; local offer/completion in dialogue, preserve Elara report. |
+| Q005 | Steward Martin Hale | Farm steward; supporting work request and repair acknowledgement. Elara remains journal giver and turn-in. |
 | Q012–013 | Clerk Rowan Beck | Proposed name for Mara's local correspondent; preserve Perrin interview and Elara completion in Q013. |
 | Q015 | Reeve Agnes Holt | Stoneford reeve, proposed offer/turn-in; surname does not imply relationship to Brenna. |
 | Q024 | Quartermaster Edwin Shaw | Valecrown city quartermaster, proposed offer/turn-in. |
 
-Dwarven primary homeland contacts are already named; retain them unchanged. Remaining work: validate new names against the full cast, resolve shared-campaign role labels and unnamed supporting/rescue actors, reconcile dialogue and manifest endpoints (notably Human Q005/Q010/Q013), then propagate approved names into source registers and scripts. Do not treat this supplement as completed runtime authoring.
+Dwarven primary homeland contacts are already named; retain them unchanged. Remaining work: validate new names against the full cast, resolve shared-campaign role labels and unnamed supporting/rescue actors, reconcile remaining dialogue and manifest endpoints (Human Q005/Q010/Q013 source roles reconciled 18 December), then propagate approved names into source registers and scripts. Do not treat this supplement as completed runtime authoring.
 
 ### Homeland endpoint reconciliation (11 December 2026)
-The working assignments above are now propagated into the Human, Aelari and Korrath zone registers and dialogue scripts. Those registers supersede the older reverse-lookup role labels above for affected quests. All 16 Korrath optional quests now have explicit proposed offer and completion contacts. Human Q005 local completion is Martin Hale with Elara report; Q010 Heddan offers and completes; Q013 Rowan Beck offers and Elara completes after the authorised interview. Aelari distinct herbalist/novice endpoints retained. New minor names remain working pending full cast collision review and final creator ratification; no runtime manifest changes. Shared and supporting cast still open.
+The working assignments above are now propagated into the Human, Aelari and Korrath zone registers and dialogue scripts. Those registers supersede the older reverse-lookup role labels above for affected quests; the 18 December Human source reconciliation supersedes the older provisional endpoint assignments. All 16 Korrath optional quests now have explicit proposed offer and completion contacts. Human Q005 and Q013 earlier working local offers are retained as scene prompts only: Elara is the authoritative journal giver and turn-in for both; Martin handles farm work, Rowan the contextual referral. Q010 Heddan offers and completes. Q020 Aldren is the journal endpoint and Cassian is a supporting scene contact. Aelari distinct herbalist/novice endpoints retained. New minor names remain working pending full cast collision review and final creator ratification; no runtime manifest changes. Shared and supporting cast still open.
 
 ### Shared campaign identity reconciliation (11 December 2026)
 See [shared register](Covenant_20_40_Zone_NPC_Register.md#shared-contact-identity-pass--11-december-2026-working) for nine new working identities and reuse of Lieutenant Corra Baines. Q035 Amabel Cross (registration only); Q041 Ellis Fenner; Q052 Brokka Stoneledger; Q061/Q108 Julian Rook; Q082 Mereth Vale; Q084 Thal'oren; VC03 Elin Marsh; VC05 Roderic Dane; VC-S02 Harlan Finch. The shared register supersedes affected generic labels; existing quest endpoints and canonical revelations are unchanged. Q150 and Q180 remain archive and collective actors rather than fictitious individual contacts. Full supporting cast, service roster, name collision review and runtime binding remain open.
@@ -179,3 +179,7 @@ See [shared register](Covenant_20_40_Zone_NPC_Register.md#shared-contact-identit
 
 ### Audit status (11 December 2026)
 Reverse lookup updated to reflect the working homeland and shared assignments. It remains a navigation index, not an exhaustive actor binding table. See the separate audit for service gaps and outstanding approvals.
+
+## Human Alpha source reconciliation — 18 December 2026
+
+[Source contact and placement audit](Human_Alpha_NPC_Reconciliation_2026-12-18.md) · [Human zone register](Human_1_20_Zone_NPC_Register.md). The five existing working identities now have individual cards: Martin Hale, Rowan Beck, Agnes Holt, Edwin Shaw and Amabel Cross. This is a reviewed source crosswalk, not new canon or native-client interaction acceptance.

@@ -15,7 +15,7 @@ H1 Millhaven (1–5), H2 Stoneford (5–10; includes Greyfall Quarry and Millhav
 | Q002 The Road Patrol | Main | Darian | Darian | Manifest contact; exact endpoint review remains open. |
 | Q003 What the Healing House Needs | Main | Anwen | Anwen | Manifest contact; exact endpoint review remains open. |
 | Q004 The Missing Wheels | Main | Brenna | Brenna | Manifest contact; exact endpoint review remains open. |
-| Q005 The Fence at Dawn | Optional | Steward Martin Hale | Steward Martin Hale | Elara receives report; working endpoint reconciliation. |
+| Q005 The Fence at Dawn | Optional | Elara | Elara | Steward Martin Hale is the supporting farm-work contact; local repair acknowledgement precedes Elara's report. |
 | Q006 Seed Before Winter | Optional | Tomas | Tomas | Manifest contact; exact endpoint review remains open. |
 | Q007 A Cart That Can Move | Optional | Heddan | Heddan | Manifest contact; exact endpoint review remains open. |
 | Q008 The Healer's Ledger | Optional | Anwen | Anwen | Manifest contact; exact endpoint review remains open. |
@@ -28,7 +28,7 @@ H1 Millhaven (1–5), H2 Stoneford (5–10; includes Greyfall Quarry and Millhav
 | Q010 A Seal Without a Name | Main | Heddan | Heddan | Elara contextual contact; manifest reconciliation pending. |
 | Q011 At the River Crossing | Main | Brenna | Brenna | Manifest contact; exact endpoint review remains open. |
 | Q012 Three Books | Main | Clerk Rowan Beck | Clerk Rowan Beck | Manifest contact; exact endpoint review remains open. |
-| Q013 The Office After Edric | Main | Clerk Rowan Beck | Elara | Authorized Perrin interview; referral is not completion. |
+| Q013 The Office After Edric | Main | Elara | Elara | Rowan Beck is a contextual referral contact; authorized Perrin interview and payment evidence precede Elara's introduction to Mara. |
 | Q014 The Quarry Bell | Optional | Joss | Joss | Manifest contact; exact endpoint review remains open. |
 | Q015 One Bridge, Two Claims | Optional | Reeve Agnes Holt | Reeve Agnes Holt | Manifest contact; exact endpoint review remains open. |
 | Q016 The Warehouse Night Watch | Optional | Brenna | Brenna | Manifest contact; exact endpoint review remains open. |
@@ -40,7 +40,7 @@ H1 Millhaven (1–5), H2 Stoneford (5–10; includes Greyfall Quarry and Millhav
 |---|---|---|---|---|
 | Q018 An Investigator's Standard | Main | Mara | Mara | Manifest contact; exact endpoint review remains open. |
 | Q019 Dates in the Register | Main | Lysa | Lysa | Manifest contact; exact endpoint review remains open. |
-| Q020 The King's Confidence | Main | Aldren / Cassian | Aldren / Cassian | Aldren audience; Cassian supplies lead, not a new independent quest. |
+| Q020 The King's Confidence | Main | Aldren | Aldren | Cassian supplies the military lead as a supporting scene contact; not a separate quest giver. |
 | Q021 A Convenient Suspect | Main | Garrick | Garrick | Manifest contact; exact endpoint review remains open. |
 | Q022 Before the Request | Main | Mara | Mara | Manifest contact; exact endpoint review remains open. |
 | Q023 The Clerk's Queue | Optional | Lysa | Lysa | Manifest contact; exact endpoint review remains open. |
@@ -63,22 +63,25 @@ H1 Millhaven (1–5), H2 Stoneford (5–10; includes Greyfall Quarry and Millhav
 
 ## Contact-to-quest index (manifest aliases)
 
-- **Elara:** Q001, Q009, Q013, Q017, Q031, Q032
+- **Elara:** Q001, Q005, Q009, Q013, Q017, Q031, Q032
 - **Darian:** Q002, Q033
 - **Anwen:** Q003, Q008
 - **Brenna:** Q004, Q011, Q016, Q034
 - **Tomas:** Q006
-- **Heddan:** Q007
-- **Heddan (Q010):** Q010
-- **Steward Martin Hale:** Q005
-- **Clerk Rowan Beck:** Q012, Q013
+- **Heddan:** Q007, Q010
+- **[Steward Martin Hale](Campaign%20Cast/Martin%20Hale.md):** Q005 supporting work contact
+- **[Clerk Rowan Beck](Campaign%20Cast/Rowan%20Beck.md):** Q012 endpoint; Q013 supporting referral
 - **Joss:** Q014
-- **Reeve Agnes Holt:** Q015
+- **[Reeve Agnes Holt](Campaign%20Cast/Agnes%20Holt.md):** Q015
 - **Mara:** Q018, Q022, Q025, Q027, Q029, Q030
 - **Lysa:** Q019, Q023
-- **Aldren / Cassian:** Q020
+- **Cassian:** Q020 supporting scene; Q028–031 scene cast
 - **Garrick:** Q021, Q026
-- **Quartermaster Edwin Shaw:** Q024
-- **Aldren:** Q028, Q031
+- **[Quartermaster Edwin Shaw](Campaign%20Cast/Edwin%20Shaw.md):** Q024
+- **Aldren:** Q020, Q028, Q031
 
-**Scene cast:** Iven Rusk (Q009), Perrin (Q012–013), Edric (deceased; historical subject), Cassian (Q020, Q028–031; captured alive), Sorn (Q030). See individual character cards and dialogue for other scene/service contacts. Working names assigned to four contacts; pending final canon review.
+**Scene cast:** Iven Rusk (Q009), Perrin (Q012–013), Edric (deceased; historical subject), Cassian (Q020, Q028–031; captured alive), Sorn (Q030). See individual character cards and dialogue for other scene/service contacts. Existing working names now have individual profile cards; final name ratification remains open. The 15 planned homeland contact identities include supporting Martin Hale; the 14 actual source endpoints are a separate set.
+
+## R16 source crosswalk — 18 December 2026
+
+See [Human Alpha NPC reconciliation](Human_Alpha_NPC_Reconciliation_2026-12-18.md) for all 43 speaking actor aliases, every Q001–036 endpoint and derived placement. This corrects the derived register to align the journal endpoints with the canonical campaign and committed executable source. Earlier local spoken offers/referrals are retained as working supporting scene prompts; no quest progression or approved outcome changes. Q035 uses Elara → [Registrar Amabel Cross](Campaign%20Cast/Amabel%20Cross.md); Q036 uses Corven. Tidehold is a shared handoff, not a fourth Human homeland.
