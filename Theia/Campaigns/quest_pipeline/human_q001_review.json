@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "story_ref": "Q001",
+  "source_commit": "928a21ec063aa95892e5bd612e2464ef40e29a1c",
+  "mmo_runtime_id": null,
+  "status": "draft",
+  "checks": [
+    {
+      "id": "unordered-three-conversations",
+      "result": "blocked",
+      "evidence": "Darian, Anwen and Brenna then Elara are specified in authoring review; executable simulation not run"
+    },
+    {
+      "id": "runtime-id-crosswalk",
+      "result": "blocked",
+      "evidence": "No confirmed stable MMO runtime ID"
+    }
+  ],
+  "approval": {
+    "reviewer": null,
+    "approved_at": null
+  }
+}
