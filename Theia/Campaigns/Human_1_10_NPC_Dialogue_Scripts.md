@@ -172,15 +172,23 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 ## Q012 — Three Books
 
-**Clerk Rowan Beck, offer:** “Stock book, courier docket, warehouse tally. Three people kept these records for different reasons, and one shipment appears in all of them. Nera Holt knows what crossed the warehouse threshold; the courier knows what was dispatched. Find where the dates and quantities disagree before deciding whose account is wrong.”
+**Creator-approved evidence clarification (18 December 2026):** The records identify the same two cases and the same Stoneford warehouse. The stock book and courier docket place their dispatch from that warehouse on the twelfth; Nera's tally records their first physical arrival there on the fourteenth. The discrepancy warrants further inquiry, not a finding of forgery or guilt. The existing three inspections, deduction, return and subsequent quest remain unchanged. Exact lines below are working presentation.
+
+**Clerk Rowan Beck, offer:** “Stock book, courier docket, warehouse tally. Three people kept these records for different reasons, and the same two marked cases appear in all of them. Nera Holt knows what crossed this warehouse threshold; the courier knows what left it. Compare the dates and case marks before deciding whose account is wrong.”
 
 **Player choice A:** “Could be a copying mistake.” → **Clerk Rowan Beck:** “Could be. That's why we compare all three.”
 
 **Player choice B:** “Someone falsified them.” → **Clerk Rowan Beck:** “Maybe. Evidence first, accusation afterward.”
 
-**Incorrect comparison:** “Look again. Two records agree on the dispatch date. Which one doesn't?”
+**Perrin, stock book:** “Two marked cases, signed out from this Stoneford warehouse on the twelfth. My mark is beside the entry.”
 
-**Correct comparison:** “There it is. The goods were signed out before they were supposedly received.”
+**Evin, courier docket:** “The docket says the driver took those same two cases from this warehouse on the twelfth. The clerk and I signed the entry.”
+
+**Nera Holt, warehouse tally:** “I checked those same case marks when the cases first came through our doors on the fourteenth. That was their first physical arrival here, not a later tally entry.”
+
+**Incorrect comparison:** “Look again. All three records identify the same two cases and this warehouse. Two records say they left on the twelfth; when did Nera first receive them?”
+
+**Correct comparison:** “There it is. According to two records, the cases left this very warehouse two days before they first arrived here. Both accounts cannot be right. That tells us where to investigate, not who is responsible.”
 
 **Clerk Rowan Beck, completion:** “Now we have something that can be independently checked. Perrin handled the transfer paperwork.”
 

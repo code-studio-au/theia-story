@@ -1056,3 +1056,7 @@ Creator approved approximate chronology relative to the Binding: years 0–100 r
 ## 2026-12-17 — Progression balancing deferred (LOCKED)
 
 Creator authorized publishing the approved narrative changes after editorial dialogue branch and travel access review. Leave existing XP values untouched; no new XP or level-reward balancing in this pass. Physical routes and encounter/runtime checks remain implementation work.
+
+## 2026-12-18 — Q012 Three Books evidence clarification (LOCKED)
+
+Creator approved making the discrepancy a genuine contradiction: the same two marked cases are recorded as departing the same Stoneford warehouse on the twelfth, before their first physical arrival there on the fourteenth. This is not ordinary transit between different locations and does not establish a culprit, motive or forgery. Preserve the three independent records, existing four-stage structure, Rowan Beck's role, retryable deduction and Q013 handoff. Exact dialogue wording is working presentation. The game-source dialogue must subsequently be reconciled against this decision; this story-only change does not claim a new runtime build or modify game assets.
