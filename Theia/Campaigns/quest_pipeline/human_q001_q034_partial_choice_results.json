@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "scope": "Human Q001-Q034 partial stage and choice persistence abstract checks",
+  "source_manifest_sha": "33fcde17af74cf7438d52e3cff27d7e338e208c4",
+  "partial_multiobjective_stages": 3,
+  "choices_checked": [
+    "Q012",
+    "Q015",
+    "Q034"
+  ],
+  "test_cases": 12,
+  "failures": [],
+  "status": "abstract_checks_passed",
+  "checks": [
+    "Incomplete multiobjective stages do not complete early",
+    "Partial objective state survives modeled JSON round-trip",
+    "Approved choice entries contain documented dialogue options",
+    "Approved choice entries require persistence"
+  ],
+  "remaining": [
+    "Actual choice selection and branch outcomes not simulated",
+    "Q012 final deduction menu unverified",
+    "Q034 destination mapping unresolved",
+    "Abandon and reaccept policy unresolved for all 34 quests",
+    "MMO server persistence not tested"
+  ]
+}
