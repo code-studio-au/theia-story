@@ -192,7 +192,7 @@
 
 **Completion:** “The planted clues share a source. This was designed to make both sides certain of the other's guilt.”
 
-## Q111 — Bram Oakfoot (proposed escort assignment)
+## Q111 — Bram Oakfoot (creator-approved primary escort contact)
 
 **Opening:** “The witness has stayed hidden for years. At Brightwater I learned that a patrol is responsible for the people in its care, not just the work written on its orders. If this witness agrees to speak, we get them out safely before asking for a full account.”
 
