@@ -286,7 +286,7 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 ## Q183 — A World Unbound: Kel'vari and Dominion reports
 
-**Inherited Kel'vari staging; Dominion report roles proposed:** Sel'ora receives the authenticated historical report; Aru'ven participates in the Kel'vari response without claiming authority over all enclaves. The separate Dominion report goes to Scout Brugha and Dominion representative. Both acknowledgements are required before completion. Spoken wording below is WORKING and may be polished without changing the outcomes.
+**Inherited Kel'vari staging; Dominion final report contact creator-approved 17 December 2026:** Sel'ora receives the authenticated historical report; Aru'ven participates in the Kel'vari response without claiming authority over all enclaves. The separate Dominion report is personally received and acknowledged by High Ruler Draven Korr, with Scout Brugha retaining the investigative role. Both acknowledgements are required before completion. Spoken wording below is WORKING and may be polished without changing the outcomes.
 
 ### Kel'vari report — Sel'ora and Aru'ven
 
@@ -319,25 +319,25 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 **Stage outcome:** Record Kel'vari historical-report acknowledgement and custodial preservation of the evidence. Do not imply a united Kel'vari government, new unrestricted Passage access or knowledge of the fragments' destination.
 
-### Dominion report — Scout Brugha and Dominion representative
+### Dominion report — Scout Brugha and High Ruler Draven Korr
 
-**Location:** Dominion audience or debriefing location; exact staging remains WORKING. This report is independent of the Kel'vari record.
+**Location:** Personal audience with High Ruler Draven Korr in Dominion territory; exact staging remains WORKING. This report is independent of the Kel'vari record.
 
 **Scout Brugha (opening):** “The Shroud began fading when Veilbreaker destroyed the Veil. We must keep that sequence clear.”
 
-**Dominion representative:** “And now Nhal's unified threat has ended, though our nations remain divided.”
+**Draven Korr:** “And now Nhal's unified threat has ended, though our nations remain divided.”
 
 **Player:** “Will the war end?”
 
 **Scout Brugha:** “Not because of this alone.”
 
-**Dominion representative:** “Peace will still require choices made by living people. Neither our victory nor the Kel'vari's testimony gives us authority to make those choices for everyone.”
+**Draven Korr:** “Peace will still require choices made by living people. Neither our victory nor the Kel'vari's testimony gives us authority to make those choices for everyone.”
 
 **Player choice — response tone (same story result):**
 - **Hope:** “Perhaps they will make those choices.”
 - **Concern:** “Then there is still more suffering ahead.”
 
-**Dominion representative (to hope):** “Perhaps. We can make an honest account and refuse to build tomorrow on another lie.”
+**Draven Korr (to hope):** “Perhaps. We can make an honest account and refuse to build tomorrow on another lie.”
 **Scout Brugha (to concern):** “Then our reports must name what we know and what we cannot promise.”
 
 **Stage outcome:** Record independent Dominion acknowledgement; do not claim cross-faction peace, a new Binding, or automatic access to Kel'vari records.
@@ -348,7 +348,7 @@ Q157 handoff required for the main story; Q169 retains its independent Q156 acce
 
 **In progress — neither report delivered:** “Two independent accounts remain to be delivered. Neither audience can speak for the other.”
 **In progress — only Kel'vari report outstanding:** “Sel'ora has not yet received the authenticated account. The Dominion cannot speak for the enclaves.”
-**In progress — only Dominion report outstanding:** “The Kel'vari record is secured. Scout Brugha and Dominion representative still require their own report.”
+**In progress — only Dominion report outstanding:** “The Kel'vari record is secured. Scout Brugha and High Ruler Draven Korr still require their own report.”
 
 **Persistence / skip:** The two acknowledgement facts are independent, durable and idempotent. Skipping dialogue or reconnecting must not erase a completed report or award completion before both reports. Q184 homecoming remains a separate follow-up.
 
