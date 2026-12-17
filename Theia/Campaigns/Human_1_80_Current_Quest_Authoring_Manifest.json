@@ -4930,7 +4930,7 @@
           "choice_id": "q034.choice.relief_priority",
           "objective_id": "q034.objective.02",
           "source_rule": "Choose one of two legitimate local relief priorities, complete delivery, return to village continuity.",
-          "options_status": "one_option_verified_farms_first_option_not_scripted",
+          "options_status": "one_verified_one_draft_pending_review",
           "destination_mapping_status": "requires_narrative_review",
           "completion_behavior": "deliver_selected_relief_and_report_to_brenna",
           "persistent_choice_required": true,
@@ -4940,9 +4940,15 @@
               "id": "healing_house_first",
               "line": "The healing house first.",
               "effect": "Anwen's supplies go first; farmers receive their share on next cart."
+            },
+            {
+              "id": "farm_supplies_first",
+              "line": "Send the farm supplies first.",
+              "effect": "Tomas receives first cart; healing house receives next cart.",
+              "source_status": "draft_requires_creator_review"
             }
           ],
-          "source": "Human_10_20_NPC_Dialogue_Scripts.md Q034"
+          "source": "Human_10_20_NPC_Dialogue_Scripts.md Q034 (one approved script line, one proposed draft)"
         }
       ],
       "quest_items": [],
