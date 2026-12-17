@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "record_required": [
+    "story_ref",
+    "source_commit",
+    "mmo_runtime_id",
+    "status",
+    "checks",
+    "approval"
+  ],
+  "status_values": [
+    "draft",
+    "validated",
+    "approved"
+  ],
+  "check_values": [
+    "pass",
+    "fail",
+    "blocked"
+  ],
+  "approval_rule": "approved requires nonempty runtime ID, all checks pass, named reviewer and approval date",
+  "export_rule": "Only approved records with confirmed MMO schema compatibility and migration safety may be exported",
+  "mmo_reference": "code-studio-au/theia-mmo@1550d75d",
+  "mmo_validator": "crates/network/examples/validate_quest_packs.rs",
+  "limitations": [
+    "Offline pack validation does not imply runtime pack loading",
+    "World references not validated by offline pack checker",
+    "Playable catalogue remains capped at 32",
+    "No stable crosswalk inferred"
+  ]
+}
