@@ -198,9 +198,13 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Brenna, offer / scene:** “The village needs a delivery more than a celebration. Nell has the stock ready, Tomas says the farms are waiting, and Anwen has her own list at the healing house. We can send supplies to either first. Both will get them; the choice is how we arrange the work.”
 
-**Player:** “The healing house first.”
+**Player choice A:** “The healing house first.”
 
-**Brenna, response:** “Anwen will appreciate it. The farmers will get their share on the next cart.”
+**Brenna, response A:** “Anwen will appreciate it. The farmers will get their share on the next cart.”
+
+**Player choice B (draft, editorial review required):** “Send the farm supplies first.”
+
+**Brenna, response B (draft, editorial review required):** “Tomas can get the first cart moving. Anwen's supplies go with the next one. Both deliveries still matter.”
 
 **Completion:** “A royal investigation ended, and we're still loading wagons. That's how I like it.”
 
