@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "scope": "Human Q001-Q034 recovery and choice readiness triage",
+  "source": "Human_1_80_Current_Quest_Authoring_Manifest.json",
+  "quests_checked": 34,
+  "objective_counts": {
+    "npc_interacted": 57,
+    "object_inspected": 37,
+    "object_interacted": 16,
+    "encounter_defended": 4,
+    "scene_observed": 4,
+    "region_discovered": 5,
+    "encounter_defeated": 5,
+    "dialogue_choice_recorded": 3,
+    "patrol_completed": 1,
+    "region_reached": 4
+  },
+  "reset_on_failure_objectives": [
+    "Q002/q002.objective.04",
+    "Q005/q005.objective.02",
+    "Q009/q009.objective.02",
+    "Q014/q014.objective.02",
+    "Q016/q016.objective.03",
+    "Q026/q026.objective.03",
+    "Q027/q027.objective.03",
+    "Q030/q030.objective.02",
+    "Q033/q033.objective.03"
+  ],
+  "abandon_policy_needs_review": 34,
+  "choice_findings": {
+    "Q012": "Approved retry semantics; final deduction menu and correct answer verification unresolved",
+    "Q015": "Two approved dialogue options recorded; runtime consequence persistence unverified",
+    "Q034": "Both dialogue options creator-approved; destination mapping requires narrative review"
+  },
+  "status": "triage_only_not_simulation",
+  "next_checks": [
+    "Simulate reset-on-failure only for nine marked objectives, preserving committed prior evidence",
+    "Specify abandon/reaccept rules before asserting recovery passes",
+    "Verify Q012 final deduction options against canon",
+    "Verify Q034 destination mapping and both delivery paths",
+    "Check disconnect restoration and reward once semantics with executable state model"
+  ]
+}
