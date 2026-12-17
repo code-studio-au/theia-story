@@ -64,7 +64,7 @@
 | Local summons bearer | Q035 | Covenant 20–40 | source contact |
 | Lysa Marden | Q019, Q023, VC-S01, VC02 | Human homeland; racial variant / Valecrown | offer/primary; turn-in; variant contact |
 | Maerin | AE1-14, AE1-16, AE1-B01, AE1-B02 | Aelari homeland | offer/primary; turn-in |
-| Mara Thorne | AE-H, DW-H, KO-H, Q018, Q022, Q025, Q027, Q029, Q030, Q047, Q057, Q062, Q094, Q102, Q104, Q106, Q107, Q109, Q110, Q112, Q116, Q117, Q136, Q160, Q183, VC-S03, VC01, VC05 | Human homeland; Covenant 20–40; Covenant 40–80; racial variant / Valecrown | offer/primary; turn-in; source contact; variant contact |
+| Mara Thorne | AE-H, DW-H, KO-H, Q018, Q021, Q022, Q025, Q027, Q029, Q030, Q047, Q057, Q062, Q094, Q102, Q104, Q106, Q107, Q109, Q110, Q112, Q116, Q117, Q136, Q160, Q183, VC-S03, VC01, VC05 | Human homeland; Covenant 20–40; Covenant 40–80; racial variant / Valecrown | offer/primary; turn-in; source contact; variant contact |
 | Clerk Ellis Fenner | Q041 | Covenant 20–40 | source contact |
 | Agent Julian Rook | Q061, Q108 | Covenant 20–40; Covenant 40–80 | source contact |
 | Clerk Rowan Beck | Q012, Q013 | Human homeland | Q012 offer/turn-in; Q013 contextual referral |
