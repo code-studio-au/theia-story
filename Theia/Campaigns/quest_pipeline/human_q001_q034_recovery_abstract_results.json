@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "scope": "Human Q001-Q034 abstract reset-on-failure recovery",
+  "execution": "JavaScript equivalent of committed Python policy checker using fetched manifest",
+  "manifest_sha": "33fcde17af74cf7438d52e3cff27d7e338e208c4",
+  "cases": 27,
+  "reset_objectives": 9,
+  "failures": [],
+  "status": "abstract_policy_checks_passed",
+  "limits": [
+    "Python script not directly executed",
+    "No actual MMO persistence tested",
+    "Only earlier-stage completed evidence modeled",
+    "Abandon/reaccept remains undefined for all 34",
+    "Dialogue-choice persistence and inventory remain untested"
+  ]
+}
