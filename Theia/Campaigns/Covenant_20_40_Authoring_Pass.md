@@ -4,7 +4,7 @@ Status: WORKING narrative design, 9 December 2026. Implements the requested auth
 
 ## Racial summons and homecoming
 
-Q035 requires only the player's own main homeland finale. Human Q031 and original dialogue unchanged; Dwarf DW-M24, Aelari AE1-18, Korrath K3-08. Use the identical Corven summons and Tidehold registration. Proposed delivery lines:
+Q035 requires only the player's own main homeland finale. Human Q031 completes the mandatory homeland resolution; Q032–Q034 are optional aftermath and do not gate Q035 (per Human canonical campaign). Preserve original Q031 dialogue. Dwarf DW-M24, Aelari AE1-18, Korrath K3-08. Use the identical Corven summons and Tidehold registration. Proposed delivery lines:
 - Torven: “When we first walked the galleries in Orndal, I thought there might be no future here. Now there is work enough for both of us, and this letter asks for yours beyond the mountain. Corven awaits you in Tidehold. The holds will still be here when you return.”
 - Talan: “You've helped bring the hunt to a good end, and Saela and Maerin have seen what you learned along the way. A summons has come from Tidehold. The Guardian's care need not stop at the edge of our forest. Carry the letter with care; listen to the people you meet as you listened here.”
 - Dromak: “You have heard our people's differing voices, and helped us preserve what the Keeper's traditions were meant to protect. Now hear those of our allies. This bears Corven's seal. Our council speaks for Drom Kar; the Covenant asks you to serve beyond it, without forgetting whose people you are.”
@@ -86,3 +86,9 @@ Static route dependency check passed all four routes. Human canonical text uncha
 ## Dialogue and NPC review supplement
 
 See [conditional dialogue review](Covenant_1_80_Dialogue_Review.md) and [consolidated NPC index](../Characters/Covenant_1_80_NPC_Index.md). The original optional classifications remain authoritative: Q046, Q048, Q051, Q055, Q083, Q087, Q090 never gate mandatory progression. Human Q048 remains an optional homecoming rather than a prerequisite for Q049.
+
+## Post-sign-off prerequisite clarification (17 December 2026)
+
+The canonical Human campaign explicitly locks Q032–Q034 as optional aftermath after Q031; Q035 follows the mandatory homeland resolution, not completion of Q034. The Q035 handoff never requires Cassian's ledger or a royal warrant for non-Human races.
+
+Q051 (The Feeder Gallery) and Q055 (The Nursery Route) are **optional** and must not be prerequisites for Q052, Q056, Q053, Q058 or Q066. Mandatory engineering authentication comes from Q049/Q050/Q052/Q053; mandatory ward authentication comes from Q054/Q056/Q057/Q058. Q051's mundane maintenance findings and Q055's rescued workers are supplementary context only. Skip routes must not assert the player performed these optional actions. The Q053 and Q058 authenticated reports remain mandatory evidence for the relevant foreign-capital routes; the player's own-capital homecoming supplies its approved equivalent. These are editorial prerequisite interpretations, not executable graph edits or changes to approved objectives.
