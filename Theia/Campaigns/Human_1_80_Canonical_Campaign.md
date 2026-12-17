@@ -156,7 +156,7 @@ Each entry gives **title — location — gameplay objective — lore purpose**.
 
 **Region(s):** Oth'irun and Kel'vari archive approaches. **Narrative objective:** Father revealed as Oth'varen, sixth resistant scholar; historical records independently verified.
 
-- **Q092 — The Custodian's Conditions.** Oth'irun and Kel'vari archive approaches. **Contact:** Sel'ora. **Gameplay objective:** Meet the archive party at a protected approach, accept access limits and recover its missing copyist. **Lore purpose:** Father revealed as Oth'varen, sixth resistant scholar; historical records independently verified.
+- **Q092 — The Custodian's Conditions.** Oth'irun and Kel'vari archive approaches. **Contact:** Sel'ora. **Gameplay objective:** Meet the archive party at a protected approach, accept access limits and recover its missing copyist. **Lore purpose:** Establish supervised Kel'vari archive access and research conditions for investigating the missing sixth scholar; Father's identity remains concealed until Q097.
 - **Q093 — An Audience Earned.** Oth'irun and Kel'vari archive approaches. Objective: Receive exposed record assignment; Protect threatened store; Rehouse records; Report
 - **Q094 — Six Names in the Record.** Oth'irun and Kel'vari archive approaches. **Contact:** Sel'ora / Mara. **Gameplay objective:** Compare the project list, verifier image and distinctive stability sequence; request Father's explanation. **Lore purpose:** Establish the missing sixth scholar and authenticate the historical evidence; Father's identity remains concealed until Q097.
 - **Q095 — The Scholar Who Remained.** Oth'irun and Kel'vari archive approaches. Objective: Present inversion readings; Review his precise corrections; Seek independent authentication
