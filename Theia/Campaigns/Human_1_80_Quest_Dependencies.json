@@ -1663,7 +1663,9 @@
       "objective": "Receive the custodian protection request and authorized route disclosure; Reach the endangered custodians by the authorized route; Protect custodians; Report the rescue through restricted case access, preserving enclave security",
       "type": "regional_optional",
       "minLevel": 40,
-      "prerequisites": [],
+      "prerequisites": [
+        "HUMAN_Q092_DONE"
+      ],
       "completionFlag": "HUMAN_Q100_DONE",
       "rewardXP": null,
       "mapId": null,
@@ -1679,7 +1681,9 @@
       "objective": "Compare conflicting historical copies.",
       "type": "regional_optional",
       "minLevel": 40,
-      "prerequisites": [],
+      "prerequisites": [
+        "HUMAN_Q092_DONE"
+      ],
       "completionFlag": "HUMAN_Q101_DONE",
       "rewardXP": null,
       "mapId": null,
@@ -1913,7 +1917,7 @@
       "title": "The Witness Vault",
       "location": "Oth'irun, Valecrown, contested delegation site, hostile Dominion military archive, Shroud",
       "contact": "Oth'varen",
-      "objective": "Complete the solo dungeon; defeat Malrec, interrupt the prepared projection and secure the authenticated transaction archive.",
+      "objective": "Enter the solo-accessible Witness Vault, protect witnesses and captives, permanently defeat Su'vareth, and recover her surviving contingency orders.",
       "type": "main_story",
       "minLevel": 45,
       "prerequisites": [
