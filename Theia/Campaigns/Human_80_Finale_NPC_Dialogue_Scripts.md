@@ -106,6 +106,8 @@
 
 ## Q183 — A World Unbound: Kel'vari and Covenant reports
 
+**Editorial baseline approved 17 December 2026 after voice-polish review.** Existing exact dialogue retained; performance direction, recording and localization remain production work.
+
 **Creator-locked staging (4 November 2026):** Sel'ora receives the authenticated historical report; Aru'ven participates in the Kel'vari response without claiming authority over all enclaves. The separate Covenant report goes to Mara and Corven. Both acknowledgements are required before completion. Spoken wording below is WORKING and may be polished without changing the outcomes.
 
 ### Kel'vari report — Sel'ora and Aru'ven
@@ -176,7 +178,7 @@
 
 **Creator-locked structure:** One Q184 completion and reward structure, with different homeland and familiar NPCs for each Covenant race. Select the variant for the player's race. All four homecoming structures are creator-approved; Dwarven and Korrath dialogue approved 11 December 2026.
 
-### Human variant — Elara in Millhaven
+### Human variant — Elara in Millhaven (EDITORIAL BASELINE APPROVED 17 DECEMBER 2026)
 
 **Opening:** “When you first came here, I sent you to speak to three people and learn what the village needed. Darian was finding his feet on the watch, Anwen had patients waiting, and Brenna had a caravan overdue. I never imagined where that road would take you. But those people are still here, and whatever the world has become, this is still a place you can call home.”
 
@@ -205,7 +207,7 @@
 
 **Optional orchard walk:** Take the apprentice from the orchard fence to the woodland edge. Follow fresh boar tracks both ways and let the apprentice notice where the animals stopped to feed. At the wardstone fork, the apprentice helps turn the footpath marker so it’s readable from the cottages. Back at the orchard, the apprentice sets down their bow and helps Maerin lift the rail. Keep the walk independent of Q184 completion and rewards.
 
-**Dialogue status:** Review draft. The homecoming stays with the player’s local relationships. Confidential finale details remain private.
+**Dialogue status:** Editorial baseline approved 17 December 2026 after voice-polish review. The homecoming stays with the player’s local relationships. Confidential finale details remain private.
 
 ### Dwarven variant — Torven in Orndal (APPROVED)
 
