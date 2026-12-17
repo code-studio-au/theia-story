@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "scope": "Human Q001-Q034 static stage graph and prerequisites after Q001 correction",
+  "source_commit": "2cd51b0884ec8082d66dd9165ccc0ab631cf6e8a",
+  "quest_count": 34,
+  "stage_count": 134,
+  "q001_any_order_contacts_then_elara": true,
+  "static_failures": [],
+  "static_result": "pass",
+  "not_tested": [
+    "narrative dialogue continuity",
+    "world/NPC evidence",
+    "inventory and failure-state behavior",
+    "full campaign branch simulation"
+  ],
+  "approval_status": "not_approved"
+}
