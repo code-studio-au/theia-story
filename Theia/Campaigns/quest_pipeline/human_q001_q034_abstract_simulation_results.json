@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "scope": "Human Q001-Q034 abstract stage/objective progression",
+  "source_manifest_sha": "33fcde17af74cf7438d52e3cff27d7e338e208c4",
+  "source_simulator_sha": "ecb351a352ccffbcced2955e67486d102bca3afb",
+  "execution_method": "JavaScript equivalent of committed Python abstract simulator against fetched live manifest",
+  "quests_checked": 34,
+  "test_cases": 239,
+  "failures": [],
+  "status": "passed_abstract_only",
+  "limitations": [
+    "Python file not directly executed",
+    "No actual MMO runtime",
+    "No choice-branch state transitions",
+    "No death/disconnect persistence",
+    "No inventory recovery",
+    "No NPC dialogue knowledge or lore continuity validation"
+  ]
+}
