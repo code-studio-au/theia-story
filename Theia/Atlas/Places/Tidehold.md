@@ -7,6 +7,8 @@ up: "../Atlas.md"
 ---
 # Tidehold
 
+**Authority and approval boundary (18 December 2026):** The approved [World Bible](../../../THEIA_WORLD_BIBLE.md), [creator decisions](../../../DECISIONS.md) and [canonical Human campaign](../../Campaigns/Human_1_80_Canonical_Campaign.md) govern the Human Alpha story and route. The narrative roles and named locations used in Q001–Q036 are established for authoring; exact distances, service placements, route geometry and legacy proposals below remain **working** until individually verified. The `Needs Review` metadata refers to these unresolved spatial and source-reconciliation details, **not** a rejection of the approved campaign or its place names. Do not infer native-game placement or player-facing string acceptance from this brief. See the [four-zone Alpha lore audit](../../Campaigns/Human_Alpha_Four_Zone_Lore_Terminology_Audit_2026-12-18.md).
+
 Historical source details retain their recorded approval limits; the [current campaign](../../Campaigns/CURRENT_HUMAN_CAMPAIGN.md) governs later chronology and outcomes.
 
 > [!note] Working geography
