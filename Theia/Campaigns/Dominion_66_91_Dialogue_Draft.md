@@ -150,7 +150,7 @@
 
 **NPC response:** “I knew some routes had survived. I did not know Oma'vira was using this one.”
 
-**Completion:** “Then help me understand what you haven't told us.”
+**Completion / aftermath (Thalira):** “You deserve an honest account. I will explain what I know about the surviving routes, and where my authority ends. The decision to permit passage belongs to those who guard the other side.”
 
 ## Q081 — Thalira
 
