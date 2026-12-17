@@ -41,7 +41,7 @@ H1 Millhaven (1–5), H2 Stoneford (5–10; includes Greyfall Quarry and Millhav
 | Q018 An Investigator's Standard | Main | Mara | Mara | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 | Q019 Dates in the Register | Main | Lysa | Lysa | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 | Q020 The King's Confidence | Main | Aldren | Aldren | Cassian supplies the military lead as a supporting scene contact; Aldren alone is the source journal giver and turn-in. The planning manifest retains its broader Aldren / Cassian contact label. Native interaction remains open. |
-| Q021 A Convenient Suspect | Main | Garrick | Garrick | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q021 A Convenient Suspect | Main | Garrick | Mara | Creator-locked handoff: report independently checked military evidence to Mara, then Q022. Prior game-source journal uses Garrick; update and verify in the implementation pass. |
 | Q022 Before the Request | Main | Mara | Mara | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 | Q023 The Clerk's Queue | Optional | Lysa | Lysa | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 | Q024 Bread and Barracks | Optional | Quartermaster Edwin Shaw | Quartermaster Edwin Shaw | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
@@ -73,10 +73,10 @@ H1 Millhaven (1–5), H2 Stoneford (5–10; includes Greyfall Quarry and Millhav
 - **[Clerk Rowan Beck](Campaign%20Cast/Rowan%20Beck.md):** Q012 endpoint; Q013 supporting referral
 - **Joss:** Q014
 - **[Reeve Agnes Holt](Campaign%20Cast/Agnes%20Holt.md):** Q015
-- **Mara:** Q018, Q022, Q025, Q027, Q029, Q030
+- **Mara:** Q018, Q021 (turn-in), Q022, Q025, Q027, Q029, Q030
 - **Lysa:** Q019, Q023
 - **Cassian:** Q020 supporting scene; Q028–031 scene cast
-- **Garrick:** Q021, Q026
+- **Garrick:** Q021 (giver), Q026
 - **[Quartermaster Edwin Shaw](Campaign%20Cast/Edwin%20Shaw.md):** Q024
 - **Aldren:** Q020, Q028, Q031
 
