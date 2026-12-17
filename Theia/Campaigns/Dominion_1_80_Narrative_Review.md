@@ -47,6 +47,10 @@ Halfling continuity review: HF-M01 establishes Tovin's capability and optimism; 
 
 **APPROVED:** Commander Bram Oakfoot is the primary Dominion escort contact for Q111, *The Witness Who Disappeared*. His established Brightwater evacuation experience supports the assignment. The witness is protected whether or not they agree to testify. Commander Kharvak remains available for other duties. This approval fixes the named contact and guiding dialogue principle; witness location, deployment, quest-state implementation and gameplay testing remain open. No other narrative decision is implied.
 
+## Creator decision — 17 December 2026: Dominion political representation
+
+**APPROVED:** High Ruler Draven Korr personally receives and acknowledges the Dominion's final report at Q183 in a Dominion audience. The separate Kel'vari report and acknowledgement remain independently required; neither report automatically completes the other. The Covenant–Dominion war remains unresolved. For Q171 expedition arrangements, a specifically authorized Dominion representative may act where location or confidentiality makes a personal audience impractical; this does not create a new named office or bypass Kel'vari and Passage custodian consent. Q083 remains optional, and Scout Brugha retains the investigative role. Exact delegate identity, scene staging, and runtime/journal enforcement remain open. This decision supersedes the earlier *recommendation* for Q171/Q183, not unrelated open narrative decisions.
+
 ### Next narrative decisions (recommendations, not creator locks)
 
 - Q111: use Commander Bram Oakfoot as primary civilian escort contact, given his established evacuation experience in HF-M35–37. Keep Commander Kharvak available for other assignments where appropriate. Exact witness location and deployment remain open.
