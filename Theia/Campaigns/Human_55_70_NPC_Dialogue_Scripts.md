@@ -300,7 +300,7 @@ Khor'vun operates a distributed Anchor network that amplifies the original tear.
 
 **Response:** “Look at the readings. The activation has already passed the cutoff point.”
 
-**Completion / aftermath:** “Sera, over the relay: Continue. Defeat Khor'vun and save whoever you can. But the sequence may no longer be reversible.”
+**Completion / aftermath:** “Sera, over the relay: Continue. Defeat Khor'vun and save whoever you can. The activation has passed the irreversible threshold; the Veil can no longer be saved.”
 
 
 ## Q156 — Khor'vun
