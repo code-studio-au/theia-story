@@ -1,0 +1,74 @@
+# Human Alpha narrative evidence review — 18 December 2026
+
+**Status: source-review evidence; not a final playable Alpha gate acceptance.** Scope is the locked Human opening through Millhaven (H1), Stoneford (H2), Valecrown (H3) and Tidehold (S1): Q001–034 (19 required, 15 optional) plus Q035–036. Beta and Release remain separate. No canon, quest IDs, rewards, XP, mechanics or source dialogue changed by this review.
+
+## Sources and evidence limits
+
+- Story main at review: `928a21ec063aa95892e5bd612e2464ef40e29a1c`; [canonical Human campaign](Human_1_80_Canonical_Campaign.md), [current authoring manifest](Human_1_80_Current_Quest_Authoring_Manifest.json), [dependency reference](Human_1_80_Quest_Dependencies.json), [conditional dialogue supplement](Covenant_1_80_Dialogue_Review.md), [NPC register](../Characters/Human_1_20_Zone_NPC_Register.md), [World Bible](../../THEIA_WORLD_BIBLE.md) and [creator decisions](../../DECISIONS.md), including 12 November and 17 December controls.
+- MMO main at review: [ffbb85fe](https://github.com/code-studio-au/theia-mmo/tree/ffbb85fe3bc6b609994911f93208b7cb70c7d46b). Committed [Human campaign source scripts](https://github.com/code-studio-au/theia-mmo/tree/ffbb85fe3bc6b609994911f93208b7cb70c7d46b/content/zones/covenant/campaign), [compiler](https://github.com/code-studio-au/theia-mmo/blob/ffbb85fe3bc6b609994911f93208b7cb70c7d46b/tools/covenant_campaign.py), [full-realm transform](https://github.com/code-studio-au/theia-mmo/blob/ffbb85fe3bc6b609994911f93208b7cb70c7d46b/tools/prepare_covenant_continent.py), [continent guide](https://github.com/code-studio-au/theia-mmo/blob/ffbb85fe3bc6b609994911f93208b7cb70c7d46b/content/zones/covenant/CONTINENT.md) and [17 December R16 qualification](https://github.com/code-studio-au/theia-mmo/blob/ffbb85fe3bc6b609994911f93208b7cb70c7d46b/content/zones/covenant/REVIEW.md).
+- Existing R16 evidence: 278 roads, 103,462.3 metres walked each way by the movement controller; 110 further routes in both directions; all 584 speaking positions reached in dialogue range and line of sight; ten quest markers and five escort paths checked. Separate 21-quest Human run included Tidehold; full simulations used repositioning between objectives. These are reported results, not repeated tests performed for this review.
+- On 18 December the creator reported personally traversing roads between zones in the editor with increased speed the preceding evening. This corroborates accessibility, not individual NPC interactions, normal-speed pacing or complete native-client quest progression. No inference of newly verified runtime behavior from conversational confidence.
+- The compiler names a sibling story `Seven_Roads_Quest_Bindings.json` registry, but it was not present at the queried default-branch path (404). Generated bindings, local terrain and native runtime artifacts were not available for fresh inspection. Existing documented compiler/run evidence remains usable; independent re-execution and exact exported binding inspection are not claimed.
+
+## Human route and lore review
+
+Compared 36 distinct script keys against Q001–036: 144 source stages, with 144 corresponding scripted operations and no missing/extra quest references or stage-count mismatches. The compiler checks one source objective per operation; some operations are intentionally adapted into a different runtime mechanism. The following is a source trace, **not** equivalence certification.
+
+| Segment | Required references | Optional | Source finding |
+|---|---|---|---|
+| Millhaven | Q001–004 | Q005–008 | Service, road safety, medical parcel and missing caravan advance naturally. Q003/Q008 depict observed healing improvements, not a confirmed supernatural cause. |
+| Stoneford | Q009–013 | Q014–017 | Freight evidence, seal comparison and independently checked records precede the authorised interview and Elara’s introduction. No culprit inferred early. |
+| Valecrown | Q018–022 | Q023–026 | Independent authentication, historical chronology, royal authority and Garrick's documented objection are distinct. Q021–022 do not conflate opposition to negotiations with guilt. |
+| Valecrown → Millhaven | Q027–031 | Q032–034 | Corroboration precedes warrant, capture alive and lawful custody; human warrant is limited and war remains unresolved. |
+| Tidehold | Q035–036 | None | Summons, registration, Corven briefing, sovereignty check and limited depot assignment. Ends before Q037; no later campaign revelation required. |
+
+The World Bible and current creator decisions establish the separate Human monarchy and Covenant High Ruler; the four sovereign members and their offices; the Shattered Delegation as a failed peace effort; restricted travel and hidden orders; later revelation boundaries. Checked these against the 36 authored offers/objective labels/replies and branch alternatives, the campaign contact greetings, and targeted terminology searches of the existing resident/quest source tables. Q019–020 use the Delegation chronology and Edric's loss without revealing the hidden cause. Q031 separates proven local guilt from the unresolved war. Q035–036 do not name the covert orders, the Kel’vari, the divine threat or other gated discoveries, and correctly restrict Corven’s authority. No lore conflict in these key scenes was found. This records a **scoped Alpha-facing lore/terminology check**; exhaustive rendered player-facing string and ambient-content verification across all four zones remains open.
+
+## Alternative dialogue source review
+
+Checked all five explicit choice sets in the 36 scripts (11 presented alternatives; three knowledge checks, two valid-priority choices). In the committed compiler, a `check` makes the first option the required objective and exposes other responses as retry dialogue; `either` is an at-least-one completion rule. The R16 report records both full simulations choosing opposite valid branches at 13 catalogue decisions and exercising seven retryable interactions; no per-branch log was re-run here.
+
+| Reference | Source-level review | Remaining verification |
+|---|---|---|
+| Q012 | One evidence comparison, two wrong answers; premature accusations rejected. | The twelfth/fourteenth discrepancy matches the existing draft but needs an explicit reason why those dates cannot both be true; ordinary transit alone is not proof of falsification. Keep this a lead, not proof. |
+| Q015 | Two legitimate repair priorities; both reopen ordinary crossing. | Confirm selected choice and resulting acknowledgement persist correctly. |
+| Q025 | Non-leading witness question advances; leading question prompts retry without fabricating testimony. | Verify interrupted conversation, repeat/reconnect and no unearned credit. |
+| Q034 | Either aid priority permitted; common local aftermath. | Verify actual delivery acknowledgement, unselected aid and optional status. |
+| Q036 | Correct sovereignty answer advances; incorrect centralised-authority answer explains limitation. | Verify prior-finale admission and retry in native UI. |
+
+This is a completed review of the explicit **implemented-source** alternatives, not exhaustive authored-tone/conditional-state coverage or verified runtime binding. The optional narrative tones from the original scripts and the pre-finale summons response are not all present as equivalent playable dialogue. No extra branch or reward has been approved.
+
+## Zone and travel narrative review
+
+Reviewed the [Millhaven](../Atlas/Places/Millhaven.md), [Stoneford](../Atlas/Places/Stoneford.md), [Valecrown](../Atlas/Places/Valecrown.md) and [Tidehold](../Atlas/Places/Tidehold.md) briefs against the current R16 continent guide, route source, zone review, and the movement evidence above. All four provide the narrative functions and ordinary travel connections required for Q001–036: Millhaven market/watch/healer/roads; Stoneford bridge and warehouse with Greyfall spur; Valecrown archives, court, garrison, lawful pursuit and homeward road; Tidehold High Ruler offices, delegates and quay. Q031 returns to Millhaven before Q035. The older Q035 Long Rein directions are overwritten in the full-continent transform with Crownway → Valecrown east gate → Embassy Highway → harbour road; do not treat Seven Roads directions as the current full-realm route. This completes the narrative route/zone-plan review; does not sign off every exact boundary, site, service, visibility or placement. Q030 is explicitly an adapted surface patrol/guard-court scene rather than the intended solo passage dungeon. Scene acceptance and native journey remain open.
+
+## Handoff approval and outstanding gates
+
+The creator's 12 November locked decision explicitly approves independent homeland finales, universal Q035 summons, Q036 bounded briefing, and optional Q032–034 excluded from the handoff. For the Human Alpha slice Q031 is the active-race closure, not a universal prerequisite. R16 documents a 21-required-quest run and Q035 after Q031/Q036 after Q035; the compiler checks dependency mapping using the active-race finale reservation. Scope and source-level dependency design are signed off by that recorded creator decision; test reports corroborate the Human-only adaptation. Broader admission must not inherit Q031 for other races. No current exported binding registry was freshly verified; shared runtime admission remains an implementation/Beta requirement. The Alpha shared-arc source review ends at Corven's depot assignment; Q037+ are not Alpha acceptance requirements.
+
+Additional gates to resolve before closing other categories:
+
+- Q005 and Q013: derived NPC register differs from canonical/manifest endpoint interpretation (Martin participates in Q005, Elara offers/receives; Rowan contributes to Q013, Elara offers/receives). Reconcile derived NPC-role document with approved canon before altering runtime. Q020 uses Aldren as endpoint, Cassian as scene participant. Q012's correspondent is explicitly renamed Rowan Beck in the compiler. 
+- 16 distinct offer/turn-in source aliases across Q001–036 (14 homeland plus Amabel and Corven); individual profile and supporting-contact mapping must be reconciled separately. This does not supersede the website's planning contact denominator or the previously reported count including supporting NPCs.
+- Q002/Q011/Q017 use checkpoints and encounters in place of complete protected moving sequences; Q029–030 compress civilian evacuation, dungeon and capture to conversation/area/kill operations. Required outcome and sequence align; exact scene quality, persistent changes and failure/retry behavior are not yet accepted. Creator choice needed if retaining temporary Alpha adaptations as final Alpha requirements.
+- 19 required homeland quests use development XP deltas (optional quests 75 XP; Q035–036 zero). Do not change reward or pacing until the deferred balance pass. Full normal-speed client journey, actual dialogue presentation, contact visibility and quest state/reconnect remain open.
+
+## Checklist evidence recommendation
+
+Only award source-review items whose wording is satisfied; evidence counts remain provisional, not formal gate completion:
+
+| Narrative category | Prior | Reassessed | Rationale |
+|---|---:|---:|---|
+| World history & lore | 4/6 | 5/6 | Alpha-facing lore and terminology checked against the committed playable-slice sources; complete player-facing consistency verification remains. |
+| Racial campaigns | 5/6 | 5/6 | Exact playable route sign-off still open, in particular adapted finale and continuous native journey. |
+| Homeland quest authoring | 4/6 | 4/6 | Stage count/route reviewed; exact objective and handoff acceptance plus rewards remain. |
+| Named quest NPC development | 3/6 | 3/6 | Endpoint inventory and accessibility evidence available; profiles/identities and exact role placement review require reconciliation. |
+| Homeland dialogue authoring | 3/6 | 4/6 | Explicit Alpha alternative dialogue branches reviewed; full runtime binding and branch outcome verification open. |
+| Zone design | 4/6 | 5/6 | Four location briefs and inter-zone narrative transitions reviewed; exact boundaries/access/placement sign-off open. |
+| Shared campaign | 4/6 | 6/6 | Alpha spoiler-free references reviewed; locked scope/dependencies signed off at source level and Human handoff corroborated by documented simulation. No gate acceptance inferred; broader shared runtime not certified. |
+
+Total: 32 of 42 provisional Alpha narrative checklist items evidenced (previously 27). All formal `completedGates` remain unchanged pending recorded final milestone approval. No implementation checklist or coverage, launch narrative maturity or content denominator changes recommended.
+
+## Beta follow-on — proposed review, not a new score
+
+Beta scope is all eight races through level 40. Source inventories already document eight homeland routes, 369 homeland quest concepts and 128 additional distinct Covenant/Dominion concepts through 40 (497 identified total). Do not count shared references twice. Next establish review denominators for: (1) eight completed route/dependency traces with race-correct gate and capital sequence, (2) quest, dialogue and NPC endpoint reviews through 40, (3) 24 homeland briefs plus later travel/site access plans, (4) faction-specific shared referrals, evidence and revelation timing, (5) eight end-to-end playable routes through 40 separately tracked as implementation. Beta acceptance remains unassessed until the criteria and measured denominators are agreed. Preserve the editorial 1–80 baseline and deferred XP balancing.
