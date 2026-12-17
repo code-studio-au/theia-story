@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "scope": "Human Q001-Q034 editorial objective and NPC completeness review",
+  "source": "Theia/Campaigns/Human_1_80_Current_Quest_Authoring_Manifest.json",
+  "quest_count": 34,
+  "objectives": 136,
+  "objective_types": {
+    "npc_interacted": 57,
+    "object_inspected": 37,
+    "object_interacted": 16,
+    "encounter_defended": 4,
+    "scene_observed": 4,
+    "region_discovered": 5,
+    "encounter_defeated": 5,
+    "dialogue_choice_recorded": 3,
+    "patrol_completed": 1,
+    "region_reached": 4
+  },
+  "quests_with_editorial_giver_and_turnin": 34,
+  "quests_with_choice_entries": 0,
+  "quests_with_quest_item_entries": 0,
+  "findings": [],
+  "interpretation": "Static editorial field coverage only. Empty choices/items are not proof of absent narrative branches or item mechanics. No dialogue source or NPC identity was crosschecked; no runtime evidence was simulated.",
+  "status": "static_objective_inventory_complete_deep_validation_pending"
+}
