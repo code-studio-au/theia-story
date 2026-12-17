@@ -188,7 +188,7 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Offer:** Borin. **Turn-in:** Borin. **Prerequisite:** DW-M13.
 
-**Scene and objectives:** Fight unidentified guards and rescue prospectors.
+**Scene and objectives:** Fight unidentified guards and rescue the missing prospectors tracked in DW-M12. These are distinct from the later occupation prisoners in DW-M22.
 
 **Borin, offer:** “We're bringing them home. I don't care what banner those guards claim to serve. The prospectors belong with their families, not locked away because they saw something someone wanted hidden.”
 
@@ -212,7 +212,7 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Offer:** Haldrek. **Turn-in:** High Thane Bromund. **Prerequisite:** DW-M15.
 
-**Scene and objectives:** Escape compound; report unauthorized extraction after local authority rejects verbal claim.
+**Scene and objectives:** Escape compound; deliver a preliminary report of unauthorized extraction and Varek's unsupported verbal claim to Bromund. A formal witness hearing and investigation authority follow in DW-M17.
 
 **Haldrek, offer:** “Get to Kar Durn. I should have challenged this sooner. Bromund must hear what we saw and what Varek claimed, and I must answer for my own decisions. We cannot settle this dispute inside a compound whose guards have turned against us.”
 
@@ -250,7 +250,7 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Offer:** Haldrek. **Turn-in:** High Thane Bromund. **Prerequisite:** DW-M16.
 
-**Scene and objectives:** Present witness testimony; Haldrek acknowledges mistakes; obtain investigation authority.
+**Scene and objectives:** Following the preliminary report in DW-M16, present formal witness testimony; Haldrek acknowledges mistakes; obtain investigation authority.
 
 **Haldrek, offer:** “I will answer for my part. A thane's responsibility is not measured by how confidently he speaks when things go well. I pushed for expansion, and people paid for decisions I should have examined more closely. Let Bromund hear the testimony without excuses.”
 
@@ -310,9 +310,9 @@ The three distinct canonical zones are D1 Orndal (levels 1–7), D2 Karvek (leve
 
 **Offer:** Borin. **Turn-in:** Torven. **Prerequisite:** DW-M21.
 
-**Scene and objectives:** Free prisoners; rescue trapped Borin with Torven.
+**Scene and objectives:** Borin orders the prisoner evacuation before entering the endangered gallery. During the operation, a collapse traps Borin; Torven leads the effort to free him after the other prisoners are secured. These prisoners are distinct from the prospectors rescued in DW-M14.
 
-**Borin, offer:** “Get the prisoners clear. Torven knows these galleries well enough to guide them, and I need you to make sure the way remains open. Don't let concern for the machinery delay the rescue.”
+**Borin, offer (before the collapse):** “Get the prisoners clear. Torven knows these galleries well enough to guide them, and I need you to make sure the way remains open. Don't let concern for the machinery delay the rescue.”
 
 **Torven, completion:** “I'm not leaving him behind. Borin stood beside me when I thought Orndal had nothing left to offer. I won't repay that by walking out without him.”
 
