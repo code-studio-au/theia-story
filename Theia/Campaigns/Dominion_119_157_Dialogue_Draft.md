@@ -264,7 +264,7 @@
 
 ## Q145 — Vaer'uun
 
-**Offer / opening:** “You have seen what Keeper concealed. You still cling to the judgment of gods who deceived their own. Is loyalty so precious to you that even evidence cannot disturb it? I once stood beside scholars who believed inquiry could change the world. Now their last survivor would have you fear the consequences of learning what we discovered.”
+**Offer / opening:** “You have seen evidence the old accounts left unexplained. You still cling to the judgment of gods whose decisions you have not yet fully examined. Is loyalty so precious to you that even evidence cannot disturb it? I once stood beside scholars who believed inquiry could change the world. Now their last survivor would have you fear the consequences of learning what we discovered.”
 
 **Player:** “You serve Nhal knowingly.”
 
