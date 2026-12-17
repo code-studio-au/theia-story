@@ -1623,15 +1623,7 @@
               "completion_evidence": "trusted_rust_server_fact_required",
               "credit_scope": "character",
               "reset_on_failure": false
-            }
-          ],
-          "next_stage": "q012.stage.02"
-        },
-        {
-          "stage_id": "q012.stage.02",
-          "order": 2,
-          "completion_rule": "all_required",
-          "objectives": [
+            },
             {
               "objective_id": "q012.objective.02",
               "type": "object_inspected",
@@ -1643,15 +1635,7 @@
               "completion_evidence": "trusted_rust_server_fact_required",
               "credit_scope": "character",
               "reset_on_failure": false
-            }
-          ],
-          "next_stage": "q012.stage.03"
-        },
-        {
-          "stage_id": "q012.stage.03",
-          "order": 3,
-          "completion_rule": "all_required",
-          "objectives": [
+            },
             {
               "objective_id": "q012.objective.03",
               "type": "object_inspected",
@@ -1669,7 +1653,7 @@
         },
         {
           "stage_id": "q012.stage.04",
-          "order": 4,
+          "order": 2,
           "completion_rule": "all_required",
           "objectives": [
             {
@@ -1688,7 +1672,19 @@
           "next_stage": null
         }
       ],
-      "choices": [],
+      "choices": [
+        {
+          "choice_id": "q012.choice.contradictory_shipment",
+          "objective_id": "q012.objective.04",
+          "source_rule": "Three independent records can be inspected in any order; incorrect deduction retryable; correct contradiction requires explicit evidence.",
+          "options_status": "requires_canonical_option_identifiers",
+          "correct_answer_status": "not_yet_verified",
+          "incorrect_answer_behavior": "retry_without_completion",
+          "completion_behavior": "record_authenticated_comparison_only_after_correct_deduction",
+          "persistent_choice_required": true,
+          "approval_status": "pending_narrative_review"
+        }
+      ],
       "quest_items": [],
       "inventory_possession_requirements": [],
       "consume_items_on_turn_in": [],
@@ -2057,15 +2053,7 @@
               "completion_evidence": "trusted_rust_server_fact_required",
               "credit_scope": "character",
               "reset_on_failure": false
-            }
-          ],
-          "next_stage": "q015.stage.03"
-        },
-        {
-          "stage_id": "q015.stage.03",
-          "order": 3,
-          "completion_rule": "all_required",
-          "objectives": [
+            },
             {
               "objective_id": "q015.objective.03",
               "type": "npc_interacted",
@@ -2083,7 +2071,7 @@
         },
         {
           "stage_id": "q015.stage.04",
-          "order": 4,
+          "order": 3,
           "completion_rule": "all_required",
           "objectives": [
             {
@@ -2103,7 +2091,7 @@
         },
         {
           "stage_id": "q015.stage.05",
-          "order": 5,
+          "order": 4,
           "completion_rule": "all_required",
           "objectives": [
             {
@@ -2122,7 +2110,18 @@
           "next_stage": null
         }
       ],
-      "choices": [],
+      "choices": [
+        {
+          "choice_id": "q015.choice.repair_priority",
+          "objective_id": "q015.objective.04",
+          "source_rule": "Interview miller and merchant in either order; player selects work order; both legitimate needs ultimately addressed; no permanent economic penalty.",
+          "options_status": "requires_canonical_option_identifiers",
+          "completion_behavior": "both_needs_addressed_before_final_resolution",
+          "acknowledgment_status": "local_variants_require_review",
+          "persistent_choice_required": true,
+          "approval_status": "pending_narrative_review"
+        }
+      ],
       "quest_items": [],
       "inventory_possession_requirements": [],
       "consume_items_on_turn_in": [],
@@ -4900,7 +4899,18 @@
           "next_stage": null
         }
       ],
-      "choices": [],
+      "choices": [
+        {
+          "choice_id": "q034.choice.relief_priority",
+          "objective_id": "q034.objective.02",
+          "source_rule": "Choose one of two legitimate local relief priorities, complete delivery, return to village continuity.",
+          "options_status": "two_priorities_not_named_in_verified_source",
+          "destination_mapping_status": "requires_narrative_review",
+          "completion_behavior": "deliver_selected_relief_and_report_to_brenna",
+          "persistent_choice_required": true,
+          "approval_status": "pending_narrative_review"
+        }
+      ],
       "quest_items": [],
       "inventory_possession_requirements": [],
       "consume_items_on_turn_in": [],
