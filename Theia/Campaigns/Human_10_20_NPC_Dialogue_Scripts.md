@@ -202,9 +202,9 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Brenna, response A:** “Anwen will appreciate it. The farmers will get their share on the next cart.”
 
-**Player choice B (draft, editorial review required):** “Send the farm supplies first.”
+**Player choice B (creator-approved 2026-12-17):** “Send the farm supplies first.”
 
-**Brenna, response B (draft, editorial review required):** “Tomas can get the first cart moving. Anwen's supplies go with the next one. Both deliveries still matter.”
+**Brenna, response B (creator-approved 2026-12-17):** “Tomas can get the first cart moving. Anwen's supplies go with the next one. Both deliveries still matter.”
 
 **Completion:** “A royal investigation ended, and we're still loading wagons. That's how I like it.”
 
