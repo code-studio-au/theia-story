@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-17",
+  "race": "Aelari",
+  "scope": "AE1-01 to AE1-18 and optional side arcs, source-level knowledge and handoff audit",
+  "source_files": [
+    "Aelari_1_20_NPC_Dialogue_Scripts.md",
+    "Aelari_1_80_Campaign_Outline.md",
+    "Covenant_20_40_Shared_Campaign.md"
+  ],
+  "results": {
+    "cub_reveal_sequence": "consistent in reviewed scripted sequence",
+    "early_cub_mentions": "no confirmed premature knowledge claims in reviewed lines",
+    "optional_pairs": [
+      [
+        "AE1-S01",
+        "AE1-S02"
+      ],
+      [
+        "AE1-S03",
+        "AE1-S04"
+      ]
+    ],
+    "reunion_gates": [
+      "AE1-03 first cub",
+      "AE1-07 second cub",
+      "AE1-13 third cub",
+      "AE1-16 boundary survey"
+    ],
+    "handoff": "AE1-18 precedes Q035; optional quests not required",
+    "shared_opening": "Q035–Q047 shared Covenant opening"
+  },
+  "notes": [
+    "AE1-R01 housing becomes available after arrival at Ridgewatch",
+    "NPC conditional dialogue state coverage not verified; source prose order alone does not prove runtime gates",
+    "No executable Aelari manifest verified in this review",
+    "No canon change or new approval asserted"
+  ],
+  "status": "source_level_continuity_pass_with_conditional_dialogue_review_open"
+}
