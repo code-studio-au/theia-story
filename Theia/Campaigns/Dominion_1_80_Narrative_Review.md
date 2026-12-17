@@ -43,6 +43,10 @@ Checked the twelve current homeland script files against the four approved catal
 
 Halfling continuity review: HF-M01 establishes Tovin's capability and optimism; HF-M08 introduces competing guild ambitions; HF-M19/20 show Bessa's safety concerns; HF-M33/34 distinguish Osric's ignored warnings from Tovin's personal accountability. HF-M39 retains separate combat, engineering and rescue contributions; HF-M40 acknowledges council failures and begins reconstruction while preserving Osric's inquiry. Pippa is a capable explorer and rescue guide with recurring warmth and humour. The locked Willowford Q184 return is unchanged. No new Conclave link, magic rule or villain identity is established. Optional activity staging (especially access to the Oldwater Vaults and flood-affected areas) still needs state-aware branch review.
 
+## Creator decision — 17 December 2026: Q111 escort contact
+
+**APPROVED:** Commander Bram Oakfoot is the primary Dominion escort contact for Q111, *The Witness Who Disappeared*. His established Brightwater evacuation experience supports the assignment. The witness is protected whether or not they agree to testify. Commander Kharvak remains available for other duties. This approval fixes the named contact and guiding dialogue principle; witness location, deployment, quest-state implementation and gameplay testing remain open. No other narrative decision is implied.
+
 ### Next narrative decisions (recommendations, not creator locks)
 
 - Q111: use Commander Bram Oakfoot as primary civilian escort contact, given his established evacuation experience in HF-M35–37. Keep Commander Kharvak available for other assignments where appropriate. Exact witness location and deployment remain open.
