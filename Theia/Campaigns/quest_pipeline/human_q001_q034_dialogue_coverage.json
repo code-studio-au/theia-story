@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "scope": "Human Q001-Q034 dialogue script presence and authoring choice inventory",
+  "sources": [
+    "Human_1_10_NPC_Dialogue_Scripts.md",
+    "Human_10_20_NPC_Dialogue_Scripts.md",
+    "Human_1_80_Current_Quest_Authoring_Manifest.json"
+  ],
+  "summary": {
+    "quests": 34,
+    "dialogue_headings_found": 34,
+    "quests_with_structured_choice": 3,
+    "quests_with_player_language_indicator": 32
+  },
+  "rows": [
+    {
+      "quest": "Q001",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 1378
+    },
+    {
+      "quest": "Q002",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 1316
+    },
+    {
+      "quest": "Q003",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 1033
+    },
+    {
+      "quest": "Q004",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 1058
+    },
+    {
+      "quest": "Q005",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 636
+    },
+    {
+      "quest": "Q006",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 1000
+    },
+    {
+      "quest": "Q007",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 644
+    },
+    {
+      "quest": "Q008",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": false,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 738
+    },
+    {
+      "quest": "Q009",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 1061
+    },
+    {
+      "quest": "Q010",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 831
+    },
+    {
+      "quest": "Q011",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": false,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 752
+    },
+    {
+      "quest": "Q012",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 1,
+      "dialogue_excerpt_length": 950
+    },
+    {
+      "quest": "Q013",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 1761
+    },
+    {
+      "quest": "Q014",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 1161
+    },
+    {
+      "quest": "Q015",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 1,
+      "dialogue_excerpt_length": 1185
+    },
+    {
+      "quest": "Q016",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 972
+    },
+    {
+      "quest": "Q017",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 1101
+    },
+    {
+      "quest": "Q018",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 678
+    },
+    {
+      "quest": "Q019",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 638
+    },
+    {
+      "quest": "Q020",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 676
+    },
+    {
+      "quest": "Q021",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 673
+    },
+    {
+      "quest": "Q022",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 643
+    },
+    {
+      "quest": "Q023",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 565
+    },
+    {
+      "quest": "Q024",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 664
+    },
+    {
+      "quest": "Q025",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 572
+    },
+    {
+      "quest": "Q026",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 569
+    },
+    {
+      "quest": "Q027",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 657
+    },
+    {
+      "quest": "Q028",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 605
+    },
+    {
+      "quest": "Q029",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 529
+    },
+    {
+      "quest": "Q030",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 579
+    },
+    {
+      "quest": "Q031",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 1867
+    },
+    {
+      "quest": "Q032",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 547
+    },
+    {
+      "quest": "Q033",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 0,
+      "dialogue_excerpt_length": 598
+    },
+    {
+      "quest": "Q034",
+      "dialogue_heading_found": true,
+      "dialogue_has_player_choice": true,
+      "manifest_structured_choices": 1,
+      "dialogue_excerpt_length": 569
+    }
+  ],
+  "limitations": "Heading and phrase inventory only; dialogue conditions, canonical knowledge, all possible branches, and NPC state were not fully validated. A player line is not necessarily a branching choice.",
+  "status": "dialogue_coverage_inventory_complete_narrative_review_open"
+}
