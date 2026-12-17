@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - 'Theia/Campaigns/quest_pipeline/**'
+      - 'Theia/Campaigns/Human_1_80_Current_Quest_Authoring_Manifest.json'
+      - 'Theia/Campaigns/Human_1_80_Current_Quest_Authoring_Manifest.json'
       - '.github/workflows/story-quest-pipeline.yml'
   pull_request:
     paths:
@@ -22,3 +24,6 @@ jobs:
         run: python3 Theia/Campaigns/quest_pipeline/validate_records.py Theia/Campaigns/quest_pipeline/human_q001_review.json
       - name: Simulate Q001 editorial rules
         run: python3 Theia/Campaigns/quest_pipeline/simulate_q001.py
+
+      - name: Check Human narrative contracts
+        run: python3 Theia/Campaigns/quest_pipeline/check_human_narrative_contracts.py
