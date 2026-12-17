@@ -1543,7 +1543,9 @@
       "objective": "Secure exposed records and access approval.",
       "type": "regional_optional",
       "minLevel": 40,
-      "prerequisites": [],
+      "prerequisites": [
+        "HUMAN_Q092_DONE"
+      ],
       "completionFlag": "HUMAN_Q093_DONE",
       "rewardXP": null,
       "mapId": null,
