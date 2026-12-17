@@ -1677,12 +1677,12 @@
           "choice_id": "q012.choice.contradictory_shipment",
           "objective_id": "q012.objective.04",
           "source_rule": "Three independent records can be inspected in any order; incorrect deduction retryable; correct contradiction requires explicit evidence.",
-          "options_status": "introductory_dialogue_options_verified_final_deduction_menu_unverified",
-          "correct_answer_status": "not_yet_verified",
+          "options_status": "creator_approved_final_deduction_menu",
+          "correct_answer_status": "creator_approved_editorial",
           "incorrect_answer_behavior": "retry_without_completion",
           "completion_behavior": "record_authenticated_comparison_only_after_correct_deduction",
           "persistent_choice_required": true,
-          "approval_status": "creator_approved_documented_behavior_only",
+          "approval_status": "creator_approved_editorial_menu_and_behavior",
           "documented_dialogue_options": [
             {
               "id": "copying_mistake",
@@ -1698,9 +1698,26 @@
           "correct_deduction": "Goods signed out before supposedly received",
           "incorrect_deduction_response": "Retry after comparing the dispatch dates",
           "source": "Human_1_10_NPC_Dialogue_Scripts.md Q012",
-          "approval_scope": "Read three records in any order; incorrect deduction retryable without lost progress; correct deduction records authenticated finding; final UI options remain to be authored.",
+          "approval_scope": "Creator-approved final deduction menu, retry behavior and evidence boundary; not runtime or full quest approval",
           "approval_basis": "Creator explicitly approved all presented recommendations in live conversation on 2026-12-17; Q012 additionally approved verbally.",
-          "quest_wide_approval": false
+          "quest_wide_approval": false,
+          "final_deduction_options": [
+            {
+              "id": "chronology_contradiction",
+              "line": "The shipment was signed out before the warehouse received it.",
+              "correct": true
+            },
+            {
+              "id": "late_courier",
+              "line": "The courier delivered the shipment later than expected.",
+              "correct": false
+            },
+            {
+              "id": "shipment_nonexistent",
+              "line": "The warehouse tally proves the shipment never existed.",
+              "correct": false
+            }
+          ]
         }
       ],
       "quest_items": [],
@@ -4937,10 +4954,10 @@
           "objective_id": "q034.objective.02",
           "source_rule": "Choose one of two legitimate local relief priorities, complete delivery, return to village continuity.",
           "options_status": "creator_approved_both_dialogue_options",
-          "destination_mapping_status": "requires_narrative_review",
+          "destination_mapping_status": "creator_approved_editorial",
           "completion_behavior": "deliver_selected_relief_and_report_to_brenna",
           "persistent_choice_required": true,
-          "approval_status": "creator_approved_dialogue_only",
+          "approval_status": "creator_approved_editorial_dialogue_and_delivery_mapping",
           "documented_dialogue_options": [
             {
               "id": "healing_house_first",
@@ -4955,7 +4972,17 @@
             }
           ],
           "source": "Human_10_20_NPC_Dialogue_Scripts.md Q034 (one approved script line, one proposed draft)",
-          "approval_scope": "Healing-house-first and farm-supplies-first player lines, Brenna responses, and delivery-order acknowledgment; not quest-wide or runtime approval"
+          "approval_scope": "Creator-approved dialogue, cart order, selected first delivery and Brenna report; not runtime or full quest approval",
+          "delivery_mapping": {
+            "healing_house_first": {
+              "first": "Anwen healing house",
+              "next": "Tomas farms"
+            },
+            "farm_supplies_first": {
+              "first": "Tomas farms",
+              "next": "Anwen healing house"
+            }
+          }
         }
       ],
       "quest_items": [],
