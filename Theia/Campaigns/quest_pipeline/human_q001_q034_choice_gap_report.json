@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "scope": "Human Q001-Q034 dialogue choice branch crosscheck against authoring manifest",
+  "choice_objectives": 3,
+  "affected_quests": 3,
+  "missing_structured_choice_definitions": 3,
+  "issues": [
+    {
+      "quest": "Q012",
+      "title": "Three Books",
+      "objective": "q012.objective.04",
+      "choice_alias": "contradictory_shipment",
+      "choice_options_defined": false,
+      "review_status": "needs_narrative_branch_definition"
+    },
+    {
+      "quest": "Q015",
+      "title": "One Bridge, Two Claims",
+      "objective": "q015.objective.04",
+      "choice_alias": "repair_priority",
+      "choice_options_defined": false,
+      "review_status": "needs_narrative_branch_definition"
+    },
+    {
+      "quest": "Q034",
+      "title": "A Village Still Working",
+      "objective": "q034.objective.02",
+      "choice_alias": "relief_priority",
+      "choice_options_defined": false,
+      "review_status": "needs_narrative_branch_definition"
+    }
+  ],
+  "impact": "Cannot verify choice options, mutually exclusive consequences, or persistence from manifest alone. Do not mark these narrative branches validated.",
+  "next_evidence": "Crosscheck canonical dialogue sources and add explicit option/consequence mapping without inventing outcomes.",
+  "approval_status": "blocked_for_affected_branches"
+}
