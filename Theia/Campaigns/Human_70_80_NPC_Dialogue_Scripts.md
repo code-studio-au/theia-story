@@ -123,7 +123,7 @@
 **Completion / aftermath:** “The mitigations are in place. Our agreement covers only what we've tested.”
 
 
-## Q169 — What the Shroud Concealed (replacement dialogue; WORKING wording, LOCKED story beats)
+## Q169 — What the Shroud Concealed (editorial dialogue baseline APPROVED 17 December 2026; LOCKED story beats)
 
 **Tarek, offer:** “The receding boundary has uncovered a site none of our surviving surveys describe. There are signs of an older occupation, but I won't assign it a name from the road. Will you investigate and bring back evidence we can authenticate?”
 
@@ -149,7 +149,7 @@
 
 ## Q169 — Tarek
 
-**SUPERSEDED dialogue: former transport survey.** The lines below are retained only as historical drafting evidence from [the prior version](https://github.com/code-studio-au/theia-mmo/blob/8151a4aaac1ec3a5e7fd972ac5951642f59bf938/docs/story/Theia/Campaigns/Human_70_80_NPC_Dialogue_Scripts.md#q169--tarek), not active Q169 dialogue or objectives. Q169 is now **What the Shroud Concealed** under the [creator decision](../../DECISIONS.md#2026-11-04--locked-q169-what-the-shroud-concealed-replaces-transport-survey); follow the [canonical campaign](Human_1_80_Canonical_Campaign.md) for journal recovery, authentication and Oth'varen's interpretation. Replacement speech is now authored above as WORKING dialogue; these old route-confirmation lines must not be used as completion evidence for the new quest.
+**SUPERSEDED dialogue: former transport survey.** The lines below are retained only as historical drafting evidence from [the prior version](https://github.com/code-studio-au/theia-mmo/blob/8151a4aaac1ec3a5e7fd972ac5951642f59bf938/docs/story/Theia/Campaigns/Human_70_80_NPC_Dialogue_Scripts.md#q169--tarek), not active Q169 dialogue or objectives. Q169 is now **What the Shroud Concealed** under the [creator decision](../../DECISIONS.md#2026-11-04--locked-q169-what-the-shroud-concealed-replaces-transport-survey); follow the [canonical campaign](Human_1_80_Canonical_Campaign.md) for journal recovery, authentication and Oth'varen's interpretation. Replacement speech is now authored above and editorially approved; these old route-confirmation lines must not be used as completion evidence for the new quest.
 
 **Opening:** “Ships, flight routes and the restricted Passage all have different limits. If one team arrives late, the whole operation may fail.”
 
