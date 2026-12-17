@@ -328,8 +328,8 @@
       "id": 21,
       "title": "A Convenient Suspect",
       "location": "Valecrown and approaches",
-      "contact": "Garrick",
-      "objective": "Check the alleged military source against Garrick's preserved logs; establish his opposition to peace is not proof of involvement.",
+      "contact": "Garrick / Mara",
+      "objective": "Check the alleged military source against Garrick's preserved logs; establish his opposition to peace is not proof of involvement and report the findings to Mara.",
       "type": "main_story",
       "minLevel": 10,
       "prerequisites": [
