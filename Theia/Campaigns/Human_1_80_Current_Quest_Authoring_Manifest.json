@@ -1682,7 +1682,7 @@
           "incorrect_answer_behavior": "retry_without_completion",
           "completion_behavior": "record_authenticated_comparison_only_after_correct_deduction",
           "persistent_choice_required": true,
-          "approval_status": "pending_narrative_review",
+          "approval_status": "creator_approved_documented_behavior_only",
           "documented_dialogue_options": [
             {
               "id": "copying_mistake",
@@ -1697,7 +1697,10 @@
           ],
           "correct_deduction": "Goods signed out before supposedly received",
           "incorrect_deduction_response": "Retry after comparing the dispatch dates",
-          "source": "Human_1_10_NPC_Dialogue_Scripts.md Q012"
+          "source": "Human_1_10_NPC_Dialogue_Scripts.md Q012",
+          "approval_scope": "Read three records in any order; incorrect deduction retryable without lost progress; correct deduction records authenticated finding; final UI options remain to be authored.",
+          "approval_basis": "Creator explicitly approved all presented recommendations in live conversation on 2026-12-17; Q012 additionally approved verbally.",
+          "quest_wide_approval": false
         }
       ],
       "quest_items": [],
@@ -2134,7 +2137,7 @@
           "completion_behavior": "both_needs_addressed_before_final_resolution",
           "acknowledgment_status": "Reeve records work order; both needs ultimately met",
           "persistent_choice_required": true,
-          "approval_status": "pending_narrative_review",
+          "approval_status": "creator_approved_documented_behavior_only",
           "documented_dialogue_options": [
             {
               "id": "mill_first",
@@ -2145,7 +2148,10 @@
               "line": "Prioritise delivery of repair supplies."
             }
           ],
-          "source": "Human_1_10_NPC_Dialogue_Scripts.md Q015"
+          "source": "Human_1_10_NPC_Dialogue_Scripts.md Q015",
+          "approval_scope": "Interview both parties in any order; choose mill-first or repair-supplies-first; both needs ultimately addressed without permanent economic penalty.",
+          "approval_basis": "Creator explicitly approved all presented recommendations in live conversation on 2026-12-17; Q012 additionally approved verbally.",
+          "quest_wide_approval": false
         }
       ],
       "quest_items": [],
