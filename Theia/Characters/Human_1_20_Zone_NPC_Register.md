@@ -11,55 +11,55 @@ H1 Millhaven (1–5), H2 Stoneford (5–10; includes Greyfall Quarry and Millhav
 
 | Quest | Type | Offer / primary contact | Turn-in | Supporting / notes |
 |---|---|---|---|---|
-| Q001 Before the Next Caravan | Main | Elara | Elara | Manifest contact; exact endpoint review remains open. |
-| Q002 The Road Patrol | Main | Darian | Darian | Manifest contact; exact endpoint review remains open. |
-| Q003 What the Healing House Needs | Main | Anwen | Anwen | Manifest contact; exact endpoint review remains open. |
-| Q004 The Missing Wheels | Main | Brenna | Brenna | Manifest contact; exact endpoint review remains open. |
+| Q001 Before the Next Caravan | Main | Elara | Elara | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q002 The Road Patrol | Main | Darian | Darian | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q003 What the Healing House Needs | Main | Anwen | Anwen | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q004 The Missing Wheels | Main | Brenna | Brenna | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 | Q005 The Fence at Dawn | Optional | Elara | Elara | Steward Martin Hale is the supporting farm-work contact; local repair acknowledgement precedes Elara's report. |
-| Q006 Seed Before Winter | Optional | Tomas | Tomas | Manifest contact; exact endpoint review remains open. |
-| Q007 A Cart That Can Move | Optional | Heddan | Heddan | Manifest contact; exact endpoint review remains open. |
-| Q008 The Healer's Ledger | Optional | Anwen | Anwen | Manifest contact; exact endpoint review remains open. |
+| Q006 Seed Before Winter | Optional | Tomas | Tomas | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q007 A Cart That Can Move | Optional | Heddan | Heddan | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q008 The Healer's Ledger | Optional | Anwen | Anwen | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 
 ## H2 — Stoneford and regional routes / Q009–Q017
 
 | Quest | Type | Offer / primary contact | Turn-in | Supporting / notes |
 |---|---|---|---|---|
-| Q009 An Unusual Buyer | Main | Elara | Elara | Manifest contact; exact endpoint review remains open. |
-| Q010 A Seal Without a Name | Main | Heddan | Heddan | Elara contextual contact; manifest reconciliation pending. |
-| Q011 At the River Crossing | Main | Brenna | Brenna | Manifest contact; exact endpoint review remains open. |
-| Q012 Three Books | Main | Clerk Rowan Beck | Clerk Rowan Beck | Manifest contact; exact endpoint review remains open. |
+| Q009 An Unusual Buyer | Main | Elara | Elara | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q010 A Seal Without a Name | Main | Heddan | Heddan | Elara supplies the contextual referral; Heddan is the source journal giver and turn-in. The planning manifest retains its broader Elara / Heddan contact label. Native interaction remains open. |
+| Q011 At the River Crossing | Main | Brenna | Brenna | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q012 Three Books | Main | Clerk Rowan Beck | Clerk Rowan Beck | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 | Q013 The Office After Edric | Main | Elara | Elara | Rowan Beck is a contextual referral contact; authorized Perrin interview and payment evidence precede Elara's introduction to Mara. |
-| Q014 The Quarry Bell | Optional | Joss | Joss | Manifest contact; exact endpoint review remains open. |
-| Q015 One Bridge, Two Claims | Optional | Reeve Agnes Holt | Reeve Agnes Holt | Manifest contact; exact endpoint review remains open. |
-| Q016 The Warehouse Night Watch | Optional | Brenna | Brenna | Manifest contact; exact endpoint review remains open. |
-| Q017 The Long Way Home | Optional | Elara | Elara | Manifest contact; exact endpoint review remains open. |
+| Q014 The Quarry Bell | Optional | Joss | Joss | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q015 One Bridge, Two Claims | Optional | Reeve Agnes Holt | Reeve Agnes Holt | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q016 The Warehouse Night Watch | Optional | Brenna | Brenna | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q017 The Long Way Home | Optional | Elara | Elara | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 
 ## H3 — Valecrown / Q018–Q026
 
 | Quest | Type | Offer / primary contact | Turn-in | Supporting / notes |
 |---|---|---|---|---|
-| Q018 An Investigator's Standard | Main | Mara | Mara | Manifest contact; exact endpoint review remains open. |
-| Q019 Dates in the Register | Main | Lysa | Lysa | Manifest contact; exact endpoint review remains open. |
-| Q020 The King's Confidence | Main | Aldren | Aldren | Cassian supplies the military lead as a supporting scene contact; not a separate quest giver. |
-| Q021 A Convenient Suspect | Main | Garrick | Garrick | Manifest contact; exact endpoint review remains open. |
-| Q022 Before the Request | Main | Mara | Mara | Manifest contact; exact endpoint review remains open. |
-| Q023 The Clerk's Queue | Optional | Lysa | Lysa | Manifest contact; exact endpoint review remains open. |
-| Q024 Bread and Barracks | Optional | Quartermaster Edwin Shaw | Quartermaster Edwin Shaw | Manifest contact; exact endpoint review remains open. |
-| Q025 A Witness's Own Words | Optional | Mara | Mara | Manifest contact; exact endpoint review remains open. |
-| Q026 The Walls Outside Court | Optional | Garrick | Garrick | Manifest contact; exact endpoint review remains open. |
+| Q018 An Investigator's Standard | Main | Mara | Mara | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q019 Dates in the Register | Main | Lysa | Lysa | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q020 The King's Confidence | Main | Aldren | Aldren | Cassian supplies the military lead as a supporting scene contact; Aldren alone is the source journal giver and turn-in. The planning manifest retains its broader Aldren / Cassian contact label. Native interaction remains open. |
+| Q021 A Convenient Suspect | Main | Garrick | Garrick | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q022 Before the Request | Main | Mara | Mara | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q023 The Clerk's Queue | Optional | Lysa | Lysa | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q024 Bread and Barracks | Optional | Quartermaster Edwin Shaw | Quartermaster Edwin Shaw | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q025 A Witness's Own Words | Optional | Mara | Mara | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q026 The Walls Outside Court | Optional | Garrick | Garrick | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 
 ## H3 and Millhaven return / Q027–Q034
 
 | Quest | Type | Offer / primary contact | Turn-in | Supporting / notes |
 |---|---|---|---|---|
-| Q027 The Price of an Office | Main | Mara | Mara | Manifest contact; exact endpoint review remains open. |
-| Q028 A Warrant, Not a Challenge | Main | Aldren | Aldren | Manifest contact; exact endpoint review remains open. |
-| Q029 Before the Hidden Passage | Main | Mara | Mara | Manifest contact; exact endpoint review remains open. |
-| Q030 The Hidden Passage | Main | Mara | Mara | Manifest contact; exact endpoint review remains open. |
+| Q027 The Price of an Office | Main | Mara | Mara | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q028 A Warrant, Not a Challenge | Main | Aldren | Aldren | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q029 Before the Hidden Passage | Main | Mara | Mara | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q030 The Hidden Passage | Main | Mara | Mara | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 | Q031 The Commission | Main | Aldren | Elara | Aldren warrant then required Elara home report. |
-| Q032 After the Arrest | Optional | Elara | Elara | Manifest contact; exact endpoint review remains open. |
-| Q033 The Watch Restored | Optional | Darian | Darian | Manifest contact; exact endpoint review remains open. |
-| Q034 A Village Still Working | Optional | Brenna | Brenna | Manifest contact; exact endpoint review remains open. |
+| Q032 After the Arrest | Optional | Elara | Elara | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q033 The Watch Restored | Optional | Darian | Darian | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q034 A Village Still Working | Optional | Brenna | Brenna | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 
 ## Contact-to-quest index (manifest aliases)
 
