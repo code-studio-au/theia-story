@@ -1,0 +1,704 @@
+{
+  "schema": 1,
+  "source": "Theia/Campaigns/Human_1_80_Current_Quest_Authoring_Manifest.json",
+  "source_commit": "928a21ec063aa95892e5bd612e2464ef40e29a1c",
+  "scope": "Human Q001-Q034 static manifest inventory; NOT quest simulation or narrative approval",
+  "summary": {
+    "quests": 34,
+    "stage_total": 136,
+    "unresolved_internal_prerequisites": 0,
+    "runtime_ids_assigned": 0,
+    "quests_with_blocking_issues": 34
+  },
+  "status": "inventory_audited_review_pending",
+  "quests": [
+    {
+      "id": "Q001",
+      "title": "Before the Next Caravan",
+      "stages": 4,
+      "prerequisites": [],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q002",
+      "title": "The Road Patrol",
+      "stages": 5,
+      "prerequisites": [
+        "Q001"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q003",
+      "title": "What the Healing House Needs",
+      "stages": 3,
+      "prerequisites": [
+        "Q002"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q004",
+      "title": "The Missing Wheels",
+      "stages": 4,
+      "prerequisites": [
+        "Q003"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q005",
+      "title": "The Fence at Dawn",
+      "stages": 4,
+      "prerequisites": [],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q006",
+      "title": "Seed Before Winter",
+      "stages": 3,
+      "prerequisites": [],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q007",
+      "title": "A Cart That Can Move",
+      "stages": 3,
+      "prerequisites": [],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q008",
+      "title": "The Healer's Ledger",
+      "stages": 4,
+      "prerequisites": [],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q009",
+      "title": "An Unusual Buyer",
+      "stages": 6,
+      "prerequisites": [
+        "Q004"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q010",
+      "title": "A Seal Without a Name",
+      "stages": 3,
+      "prerequisites": [
+        "Q009"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q011",
+      "title": "At the River Crossing",
+      "stages": 4,
+      "prerequisites": [
+        "Q010"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q012",
+      "title": "Three Books",
+      "stages": 4,
+      "prerequisites": [
+        "Q011"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q013",
+      "title": "The Office After Edric",
+      "stages": 3,
+      "prerequisites": [
+        "Q012"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q014",
+      "title": "The Quarry Bell",
+      "stages": 4,
+      "prerequisites": [],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q015",
+      "title": "One Bridge, Two Claims",
+      "stages": 5,
+      "prerequisites": [],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q016",
+      "title": "The Warehouse Night Watch",
+      "stages": 4,
+      "prerequisites": [],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q017",
+      "title": "The Long Way Home",
+      "stages": 4,
+      "prerequisites": [],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q018",
+      "title": "An Investigator's Standard",
+      "stages": 4,
+      "prerequisites": [
+        "Q013"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q019",
+      "title": "Dates in the Register",
+      "stages": 4,
+      "prerequisites": [
+        "Q018"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q020",
+      "title": "The King's Confidence",
+      "stages": 4,
+      "prerequisites": [
+        "Q019"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q021",
+      "title": "A Convenient Suspect",
+      "stages": 4,
+      "prerequisites": [
+        "Q020"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q022",
+      "title": "Before the Request",
+      "stages": 4,
+      "prerequisites": [
+        "Q021"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q023",
+      "title": "The Clerk's Queue",
+      "stages": 4,
+      "prerequisites": [],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q024",
+      "title": "Bread and Barracks",
+      "stages": 4,
+      "prerequisites": [],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q025",
+      "title": "A Witness's Own Words",
+      "stages": 4,
+      "prerequisites": [],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q026",
+      "title": "The Walls Outside Court",
+      "stages": 4,
+      "prerequisites": [],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q027",
+      "title": "The Price of an Office",
+      "stages": 5,
+      "prerequisites": [
+        "Q022"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q028",
+      "title": "A Warrant, Not a Challenge",
+      "stages": 4,
+      "prerequisites": [
+        "Q027"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q029",
+      "title": "Before the Hidden Passage",
+      "stages": 4,
+      "prerequisites": [
+        "Q028"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q030",
+      "title": "The Hidden Passage",
+      "stages": 4,
+      "prerequisites": [
+        "Q029"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q031",
+      "title": "The Commission",
+      "stages": 4,
+      "prerequisites": [
+        "Q030"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q032",
+      "title": "After the Arrest",
+      "stages": 4,
+      "prerequisites": [
+        "Q031"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q033",
+      "title": "The Watch Restored",
+      "stages": 4,
+      "prerequisites": [
+        "Q031"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    },
+    {
+      "id": "Q034",
+      "title": "A Village Still Working",
+      "stages": 4,
+      "prerequisites": [
+        "Q031"
+      ],
+      "unresolved_prerequisites": [],
+      "runtime_id": null,
+      "blocking_issue_count": 6,
+      "unresolved_capabilities": {
+        "implemented_verified": [],
+        "planned": [
+          "general_quest_acceptance_turn_in",
+          "multistage_objectives",
+          "npc_interaction_and_other_objective_kinds"
+        ],
+        "script_required": false
+      },
+      "editorial_status": "requires_branch_and_dialogue_review"
+    }
+  ]
+}
