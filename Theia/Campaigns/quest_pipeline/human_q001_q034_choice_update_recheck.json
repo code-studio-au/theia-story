@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "source_commit": "2a63e73a32a10ac16d4143388187fd1dfcd73074",
+  "scope": "Human Q001-Q034 static recheck following structured narrative-choice updates",
+  "quest_count": 34,
+  "stage_count": 131,
+  "structured_choice_quests": [
+    "Q012",
+    "Q015",
+    "Q034"
+  ],
+  "static_failures": [],
+  "status": "static_pass",
+  "unresolved": "Canonical option IDs, dialogue consequences and full branch simulations remain unverified. Do not mark approved."
+}
