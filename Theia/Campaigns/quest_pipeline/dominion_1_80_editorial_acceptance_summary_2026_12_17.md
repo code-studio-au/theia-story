@@ -51,3 +51,7 @@ Four Dominion racial homeland campaigns (Orc, Vaelari, Vorrath, Halfling), Domin
 - `Theia/Campaigns/quest_pipeline/dominion_q092_q118_dialogue_state_checkpoint_2026_12_17.md`
 - `Theia/Campaigns/quest_pipeline/dominion_q119_q157_reveal_continuity_checkpoint_2026_12_17.md`
 - `Theia/Campaigns/quest_pipeline/dominion_q158_q184_finale_editorial_checkpoint_2026_12_17.md`
+
+## Creator decision — 17 December 2026
+
+**APPROVED: Dominion 1–80 narrative editorial baseline.** The creator explicitly approved the proposed editorial acceptance on the basis described in section 6. The existing first-pass homeland, capital and shared dialogue is accepted as the working narrative authoring baseline; previously locked canon, dialogue and outcomes remain authoritative. Remaining line polish, conditional-state authoring, NPC placement and travel staging must be tracked as revisions rather than silently changing approved canon. This approval **does not certify** executable quest packs, runtime IDs, quest/journal persistence, level gates, world-state transitions, localization, voice, gameplay QA or alpha readiness.
