@@ -25,3 +25,7 @@
 
 ## Sign-off decision to request
 Approve the existing shared Q092–Q184 dialogue as the editorial narrative baseline, retaining already-approved scenes and documented corrections, with remaining runtime, journal-state and integration checks tracked separately. Do not mark final narrative sign-off without explicit creator approval.
+
+## Creator decision — 17 December 2026
+
+**APPROVED: Covenant Q092–Q184 narrative editorial baseline.** The creator explicitly accepted the proposed editorial sign-off on the basis described above. Existing shared dialogue is accepted as the narrative baseline; prior targeted dialogue and finale approvals remain in force. Canonical outcomes and the recorded corrections are preserved. This is **narrative/editorial approval only** and does not certify executable quest definitions, runtime conditional states, journal implementation, level gates, localization, voice recording or gameplay QA. Any subsequent narrative changes require tracked revision rather than silent alteration of this baseline.
