@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "story_ref": "Q003",
+  "title": "What the Healing House Needs",
+  "source_commit": "928a21ec063aa95892e5bd612e2464ef40e29a1c",
+  "mmo_runtime_id": null,
+  "status": "draft",
+  "editorial_sequence": [
+    "recover sealed parcel",
+    "inspect seal and contents",
+    "deliver to Anwen",
+    "witness treatment"
+  ],
+  "checks": [
+    {
+      "id": "stage-order-documentary-review",
+      "result": "pass",
+      "evidence": "Human_Q001_Q017_Rust_Authoring_Review.md documents the ordered objectives; this confirms documented intent only."
+    },
+    {
+      "id": "narrative-state-simulation",
+      "result": "blocked",
+      "evidence": "Item possession, replacement and treatment observation require explicit semantics; do not infer them from dialogue."
+    },
+    {
+      "id": "runtime-id-crosswalk",
+      "result": "blocked",
+      "evidence": "No verified runtime mapping; import is deferred."
+    }
+  ],
+  "approval": {
+    "reviewer": null,
+    "approved_at": null
+  }
+}
