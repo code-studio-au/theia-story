@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "scope": "Human choice objectives Q012 Q015 Q034 source crosscheck",
+  "sources": [
+    "Theia/Campaigns/Human_1_80_Canonical_Campaign.md",
+    "Theia/Campaigns/Human_Q001_Q017_Rust_Authoring_Review.md",
+    "Theia/Campaigns/Human_1_80_Current_Quest_Authoring_Manifest.json"
+  ],
+  "source_text_verified": {
+    "q012": true,
+    "q015": true,
+    "q034": true
+  },
+  "findings": [
+    {
+      "quest": "Q012",
+      "evidence": "Three records may be read in any order; wrong deduction is retryable; correct contradiction requires explicit semantic action.",
+      "status": "documented_rule_not_structured",
+      "unresolved": "Canonical correct shipment identifier and explicit options are not established in manifest."
+    },
+    {
+      "quest": "Q015",
+      "evidence": "Inspect supports, hear miller and merchant in either order, choose repair priority; both needs eventually addressed, with no permanent economic penalty.",
+      "status": "documented_rule_not_structured",
+      "unresolved": "Exact selectable work-order values and local acknowledgment mapping are not represented."
+    },
+    {
+      "quest": "Q034",
+      "evidence": "Choose a local relief priority and complete delivery; village life continues after royal case.",
+      "status": "high_level_intent_only",
+      "unresolved": "Two selectable priorities and delivery/acknowledgment branches require source-level verification."
+    }
+  ],
+  "decision": "Keep choice definitions blocked; preserve source constraints, do not invent options or mark validated."
+}
