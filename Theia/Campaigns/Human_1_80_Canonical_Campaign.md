@@ -74,7 +74,7 @@ Each entry gives **title — location — gameplay objective — lore purpose**.
 
 ### Levels 20–25: The Enemy Shore
 
-**Creator-locked 12 November 2026 handoff:** Q035–Q036 are common to all four Covenant races after their independent 1–20 campaigns. Q032–Q034 are optional human aftermath and cannot gate this transition. See [decision ledger](../../DECISIONS.md#2026-11-12--covenant-racial-openings-tidehold-handoff-and-cast-review--creator-locked-documentation). Existing human-only dependencies, structured authoring inventory and dialogue still need reconciliation; this prose update alone is not runtime implementation.
+**Creator-locked 12 November 2026 handoff:** Q035–Q036 are common to all four Covenant races after their independent 1–20 campaigns. Q032–Q034 are optional human aftermath and cannot gate this transition. See [decision ledger](../../DECISIONS.md#2026-11-12--covenant-racial-openings-tidehold-handoff-and-cast-review--creator-locked-documentation). See the [Q035 summons register](../Characters/Covenant_20_40_Zone_NPC_Register.md#q035-summons) for the four finales, local bearers and shared binding references.
 
 
 **Region(s):** Tidehold, Northwatch, hostile Dominion military sites, Heartlands. **Narrative objective:** Minor Resonator; preliminary Brynja note before meeting her; sample choice has dialogue echoes.

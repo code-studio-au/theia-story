@@ -8,7 +8,7 @@
   },
   "notes": [
     "This is one consolidated working quest inventory, not production Rust definitions.",
-    "Runtime IDs and editorial H/HS mapping deliberately unresolved; do not auto-assign.",
+    "Q031, Q035 and Q036 record binding references from theia-mmo PR #81 (8ddb37eb). Leave other runtime IDs and historical H/HS mappings unresolved until verified.",
     "Planning level bands do not impose eligibility gates.",
     "Item possession and consumption remain quest-specific unresolved fields.",
     "Current Rust P3-11 objective foundation is narrower than this manifest.",
@@ -4367,7 +4367,7 @@
         "mapping_status": "unreviewed",
         "legacy_completion_alias": "HUMAN_Q031_DONE"
       },
-      "runtime_id": null,
+      "runtime_id": "theia.quest.human.launch.0031",
       "definition_status": "planning_not_importable",
       "narrative_source": "Human_1_80_Canonical_Campaign.md",
       "giver_npc": {
@@ -4496,7 +4496,6 @@
       },
       "blocking_issues": [
         "editorial_mapping_unapproved",
-        "stable_runtime_id_unassigned",
         "stable_npc_target_ids_unassigned",
         "rewards_unbalanced",
         "evidence_provenance_needs_engine_binding",
@@ -4963,7 +4962,7 @@
         "mapping_status": "requires_review_after_creator_2026_11_12_restructure",
         "legacy_completion_alias": "HUMAN_Q035_DONE"
       },
-      "runtime_id": null,
+      "runtime_id": "theia.quest.human.launch.0035",
       "definition_status": "planning_not_importable",
       "narrative_source": "Human_1_80_Canonical_Campaign.md",
       "giver_npc": {
@@ -4971,7 +4970,7 @@
         "stable_id": null
       },
       "turn_in_npc": {
-        "editorial_contact": "Tidehold High Ruler's office",
+        "editorial_contact": "Registrar Amabel Cross at the High Ruler's office in Tidehold",
         "stable_id": null,
         "requires_verification": true
       },
@@ -4980,8 +4979,14 @@
         "minimum_level": null,
         "level_gate_approved": false,
         "prerequisite_quest_refs": [],
-        "prerequisite_runtime_ids": null,
-        "race_completion_gate": "Player must have completed their own race-specific level 1–20 campaign; per-race runtime completion IDs unresolved; do not treat empty legacy prerequisite list as unconditional."
+        "prerequisite_runtime_ids": [],
+        "race_completion_gate": "Require completion of the finale selected by the character's race in race_finales. A missing race or another homeland's completion cannot unlock Q035.",
+        "race_finales": {
+          "human": "theia.quest.human.launch.0031",
+          "dwarf": "theia.quest.dwarven.launch.dw-m24",
+          "aelari": "theia.quest.aelari.launch.ae1-18",
+          "korrath": "theia.quest.korrath.launch.k3-08"
+        }
       },
       "stages": [
         {
@@ -5091,7 +5096,6 @@
       },
       "blocking_issues": [
         "editorial_mapping_unapproved",
-        "stable_runtime_id_unassigned",
         "stable_npc_target_ids_unassigned",
         "rewards_unbalanced",
         "evidence_provenance_needs_engine_binding",
@@ -5109,7 +5113,7 @@
         "mapping_status": "unreviewed",
         "legacy_completion_alias": "HUMAN_Q036_DONE"
       },
-      "runtime_id": null,
+      "runtime_id": "theia.quest.human.launch.0036",
       "definition_status": "planning_not_importable",
       "narrative_source": "Human_1_80_Canonical_Campaign.md",
       "giver_npc": {
@@ -5128,7 +5132,9 @@
         "prerequisite_quest_refs": [
           "Q035"
         ],
-        "prerequisite_runtime_ids": null
+        "prerequisite_runtime_ids": [
+          "theia.quest.human.launch.0035"
+        ]
       },
       "stages": [
         {
@@ -5238,7 +5244,6 @@
       },
       "blocking_issues": [
         "editorial_mapping_unapproved",
-        "stable_runtime_id_unassigned",
         "stable_npc_target_ids_unassigned",
         "rewards_unbalanced",
         "evidence_provenance_needs_engine_binding",

@@ -110,9 +110,9 @@ The Markdown review recorded 184 campaign entries, 684 unique stage IDs and 684 
 
 **Important migration boundary:** The legacy `HUMAN_Q001_DONE`–`HUMAN_Q184_DONE` strings in the derived dependency reference are editorial completion aliases, **not approved runtime IDs or proof that shared Q035–Q184 require a human character**. Do not mechanically compile or enforce them as human-only gates.
 
-**Racial entry:** The player's race-specific level 1–20 storyline must be complete before the common Q035 `The Covenant Calls` summons. Stable completion facts for dwarf, Aelari and Korrath have not been approved because their campaigns are not yet authored. An empty legacy `prerequisites` array for Q035 must not mean unconditional availability.
+**Racial entry:** For Q035 `The Covenant Calls`, select the [required homeland finale](../Characters/Covenant_20_40_Zone_NPC_Register.md#q035-summons) by the character’s race using `eligibility.race_finales` in the [manifest](Human_1_80_Current_Quest_Authoring_Manifest.json). Require completion of that one quest. A missing or unknown race leaves the summons unavailable. The empty shared prerequisite list adds no further conditions.
 
-**Shared progression:** After Q035, common Covenant quests must not require the human-only Q031 flag or the Cassian ledger. Shared quest progress and completion must be race-neutral. Q032–Q034 remain optional human aftermath after Q031 and do not block Q035.
+**Shared progression:** Q036 requires only shared Q035 completion. Later common Covenant quests must not require the human-only Q031 flag or the Cassian ledger. Shared quest progress and completion must be race-neutral. Q032–Q034 remain optional human aftermath after Q031 and do not block Q035.
 
 **Q184:** One common quest identity/completion and race-specific homeland, contact and dialogue bindings. Never grant the human Millhaven/Elara history to other races.
 

@@ -4,7 +4,7 @@
 
 | Area | Quests | Contacts / roles |
 |---|---|---|
-| Homeland capitals and Tidehold | Q035–036 | Torven (Dwarven), Talan (Aelari), Dromak (Korrath), existing Human summons bearer; Corven and his office |
+| Homeland capitals and Tidehold | Q035–036 | [Local summons bearers](#q035-summons), Registrar Amabel Cross and High Ruler Corven |
 | Tidehold provision depot | Q037 | Ysra |
 | Tidehold / Northwatch Landing | Q038–040 | Nessa, Darian, garrison quartermaster |
 | Hostile Dominion military store | Q041 | Ellis Fenner (friendly staging); Nemi's records |
@@ -21,6 +21,21 @@
 | Lantern Redoubt / Shroud | Q086–091 | Aru'ven, Tarek, Sel'ora |
 
 Q053 receiving contact: Caelith for Human/Korrath; Mara for Aelari. Dwarf uses DW-H instead. Dwarf and Aelari undertake Q063–065 after their other foreign inquiries; Korrath use KO-H then return for Q066. All races share Q066–091. The existing Human dialogue and canonical campaign govern exact shared contacts; the area groupings above do not create new quest endpoints.
+
+## Q035 summons
+
+The character must complete their own homeland finale. The contact who receives that final report delivers the same [letter from Corven’s office](../Campaigns/Human_20_30_NPC_Dialogue_Scripts.md) with a local acknowledgement. Human Q032–Q034 remain optional.
+
+| Homeland | Required finale | Local bearer |
+|---|---|---|
+| [Human](Human_1_20_Zone_NPC_Register.md) | Q031 | Elara |
+| [Dwarf](Dwarven_1_20_Zone_NPC_Register.md) | DW-M24 | Torven |
+| [Aelari](Aelari_1_20_Zone_NPC_Register.md) | AE1-18 | Talan |
+| [Korrath](Korrath_1_20_Zone_NPC_Register.md) | K3-08 | First Elder Dromak |
+
+All four routes end Q035 with Registrar Amabel Cross at the High Ruler’s office in Tidehold. Corven’s Q036 briefing requires only shared Q035 completion.
+
+The [validated editorial check](https://github.com/code-studio-au/theia-story/blob/2be62cfcf45cac68de36979dd1bb7beef3c4e807/Theia/Campaigns/quest_pipeline/covenant_20_40_final_crossfile_editorial_check_2026_12_17.md) confirms these routes. The [authoring manifest](../Campaigns/Human_1_80_Current_Quest_Authoring_Manifest.json) records the [MMO binding references](https://github.com/code-studio-au/theia-mmo/blob/8ddb37eb2a3d60af1dea9a540cacff0a755e81d7/docs/gameplay/COVENANT_SHARED_SUMMONS_ADMISSION.md) under Q035 `eligibility.race_finales`. The `human` namespace on shared Q035 and Q036 identifies their original inventory. All four races use those same two journal entries.
 
 ## Geography references
 
