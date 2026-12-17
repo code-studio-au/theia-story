@@ -176,6 +176,14 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 **Player choice B:** “Someone falsified them.” → **Clerk Rowan Beck:** “Maybe. Evidence first, accusation afterward.”
 
+**Final deduction menu (creator-approved 2026-12-17):** After examining the stock book, courier docket and warehouse tally in any order, the player selects one conclusion.
+
+- **A — Correct:** “The shipment was signed out before the warehouse received it.” Rowan uses the existing correct-comparison response; the authenticated discrepancy is recorded.
+- **B — Retryable:** “The courier delivered the shipment later than expected.” Rowan uses the existing incorrect-comparison response; all examined records remain available.
+- **C — Retryable:** “The warehouse tally proves the shipment never existed.” Rowan uses the existing incorrect-comparison response; all examined records remain available.
+
+**Evidence boundary:** The date contradiction is established; the identity or motive of any falsifier is not yet proved. Neither introductory speculation response is the final deduction.
+
 **Incorrect comparison:** “Look again. Two records agree on the dispatch date. Which one doesn't?”
 
 **Correct comparison:** “There it is. The goods were signed out before they were supposedly received.”
