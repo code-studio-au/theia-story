@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-17",
+  "scope": "Human homeland Q001-Q034 post-editorial consolidated evidence",
+  "manifest_sha": "a0e6b78a67a459d2fd71ab7cc73ead3f710c8fdc",
+  "dialogue_sha": [
+    "3933b884fd12e2c34b19d80af4c177610be5e7e8",
+    "499ef13d08839da3df0ca22c96db29188636bb4d"
+  ],
+  "method": "Equivalent JavaScript abstract checks executed against GitHub manifest; dialogue heading coverage compared across both source scripts",
+  "results": {
+    "progression": 239,
+    "recovery": 27,
+    "partial_and_choice": 12,
+    "total": 278,
+    "failures": 0,
+    "dialogue_sections": 34,
+    "missing_dialogue_sections": 0,
+    "duplicate_dialogue_sections": 0
+  },
+  "approval_scope": "Q012 Q015 Q031 Q034 targeted editorial decisions approved, not blanket quest sign-off",
+  "remaining": [
+    "Review residual WORKING/draft notes and conditional dialogue for editorial applicability",
+    "No full NPC-state dialogue engine simulation",
+    "No runtime persistence or engine integration",
+    "No complete quest-wide narrative sign-off"
+  ],
+  "status": "post_editorial_abstract_regression_passed_narrative_signoff_pending"
+}
