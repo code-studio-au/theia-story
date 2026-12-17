@@ -163,11 +163,13 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Q031 completion boundary:** The warrant handoff precedes the required report home to Elara. Complete the canonical custody/removal confirmation and home report before closing the betrayal arc.
 
-**Elara, home report (WORKING):** “Cassian was brought back alive, then? And the king has removed him from office?”
+**Elara, home report (creator-approved 2026-12-17):** “Cassian was brought back alive, then? And the king has removed him from office?”
 
 **Player:** “Yes. The inquiry continues under a limited commission. Edric's death is not the end of the evidence.”
 
 **Elara:** “Good. People here deserved an answer, not a convenient story. Your work here is done. Whatever comes next, bring back what can be proved.”
+
+**Homecoming continuity:** Elara's question occurs only after Cassian has been captured alive and removed from office; the player reports the limited commission, not a verdict or authority over other peoples. This dialogue is creator-approved as written.
 
 **Completion evidence:** Confirm lawful custody and removal from office, receive Aldren's limited warrant, and report its terms to Elara. This does not absolve the Dominion or end the war.
 
@@ -205,6 +207,8 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 **Player choice B (creator-approved 2026-12-17):** “Send the farm supplies first.”
 
 **Brenna, response B (creator-approved 2026-12-17):** “Tomas can get the first cart moving. Anwen's supplies go with the next one. Both deliveries still matter.”
+
+**Delivery continuity (creator-approved 2026-12-17):** Healing-house-first sends the first cart to Anwen and the next to Tomas's farms. Farms-first sends the first cart to Tomas and the next to Anwen. The player completes the selected first delivery and reports to Brenna; the second delivery is explicitly scheduled, not silently treated as already delivered. Both priorities remain served without permanent deprivation.
 
 **Completion:** “A royal investigation ended, and we're still loading wagons. That's how I like it.”
 
