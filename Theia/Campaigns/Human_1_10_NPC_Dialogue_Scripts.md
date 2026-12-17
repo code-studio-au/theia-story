@@ -2,7 +2,7 @@
 
 **Status: Needs Review — authored dialogue, not recorded or implemented.** Based on [Human 1–80 Canonical Campaign](Human_1_80_Canonical_Campaign.md) and [Q001–Q017 working authoring review](Human_Q001_Q017_Rust_Authoring_Review.md). This expands the earlier [vertical slice dialogue brief](Human_1_10_Vertical_Slice_Implementation.md) into reusable quest-offer, progress, choice and turn-in dialogue. All lines are original first-pass text.
 
-**Coverage:** This first pass now contains Q001–Q017, including WORKING drafts for optional Q014–Q017 and Elara's Q013 completion handoff. Their canonical quests and outcomes remain authoritative in the campaign; draft dialogue and completion-evidence detail do not independently approve extra objectives or mechanics.
+**Coverage:** This first pass now contains Q001–Q017, including editorially reviewed optional Q014–Q017 and Elara's Q013 completion handoff. Their canonical quests and outcomes remain authoritative in the campaign; editorial dialogue and completion-evidence detail do not independently approve extra objectives or mechanics.
 
 ## Dialogue design constraints
 
@@ -204,7 +204,7 @@ The player is a new Human resident/traveler, not a chosen hero. Early speakers k
 
 **Q013 completion boundary:** Obtain Elara's introduction to Mara after the payment evidence and authorized interview. The correspondent's referral is not final completion.
 
-**Elara, completion (WORKING dialogue; after original evidence and authorised interview):** “You brought the instruction back, and Perrin answered under the reeve's authority. That's something Mara can examine, not just another rumour about Edric's office.”
+**Elara, completion (creator-approved editorial dialogue 2026-12-17; after original evidence and authorised interview):** “You brought the instruction back, and Perrin answered under the reeve's authority. That's something Mara can examine, not just another rumour about Edric's office.”
 
 **Player:** “Will she believe us?”
 
