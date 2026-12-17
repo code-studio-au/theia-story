@@ -47,7 +47,11 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 **Garrick, response:** “They can show where I was and what orders I gave. They won't prove I liked the negotiations.”
 
-**Completion:** “You've checked the logs. Tell Mara what they show, even if it makes an easier story harder to tell.”
+**Garrick, referral:** “You've checked the logs. Tell Mara what they show, even if it makes an easier story harder to tell.”
+
+**Mara, completion (WORKING):** “His objection to the negotiations is no proof of involvement. The deployment records and signatures point to different channels. Leave the copied findings with me; I'll arrange the return of his papers.”
+
+**Creator-locked endpoint:** Garrick gives Q021; Mara receives the final report and turns it in. Q022 is then available from Mara. No separate mandatory return to Garrick.
 
 
 ## Q022 — Before the Request
