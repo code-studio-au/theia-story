@@ -1677,12 +1677,27 @@
           "choice_id": "q012.choice.contradictory_shipment",
           "objective_id": "q012.objective.04",
           "source_rule": "Three independent records can be inspected in any order; incorrect deduction retryable; correct contradiction requires explicit evidence.",
-          "options_status": "requires_canonical_option_identifiers",
+          "options_status": "introductory_dialogue_options_verified_final_deduction_menu_unverified",
           "correct_answer_status": "not_yet_verified",
           "incorrect_answer_behavior": "retry_without_completion",
           "completion_behavior": "record_authenticated_comparison_only_after_correct_deduction",
           "persistent_choice_required": true,
-          "approval_status": "pending_narrative_review"
+          "approval_status": "pending_narrative_review",
+          "documented_dialogue_options": [
+            {
+              "id": "copying_mistake",
+              "line": "Could be a copying mistake.",
+              "effect": "Rowan advises comparing all three records; not a final deduction."
+            },
+            {
+              "id": "falsification_suspicion",
+              "line": "Someone falsified them.",
+              "effect": "Rowan insists evidence precede accusation; not a final deduction."
+            }
+          ],
+          "correct_deduction": "Goods signed out before supposedly received",
+          "incorrect_deduction_response": "Retry after comparing the dispatch dates",
+          "source": "Human_1_10_NPC_Dialogue_Scripts.md Q012"
         }
       ],
       "quest_items": [],
@@ -2115,11 +2130,22 @@
           "choice_id": "q015.choice.repair_priority",
           "objective_id": "q015.objective.04",
           "source_rule": "Interview miller and merchant in either order; player selects work order; both legitimate needs ultimately addressed; no permanent economic penalty.",
-          "options_status": "requires_canonical_option_identifiers",
+          "options_status": "verified_in_dialogue",
           "completion_behavior": "both_needs_addressed_before_final_resolution",
-          "acknowledgment_status": "local_variants_require_review",
+          "acknowledgment_status": "Reeve records work order; both needs ultimately met",
           "persistent_choice_required": true,
-          "approval_status": "pending_narrative_review"
+          "approval_status": "pending_narrative_review",
+          "documented_dialogue_options": [
+            {
+              "id": "mill_first",
+              "line": "Prioritise the mill's immediate needs."
+            },
+            {
+              "id": "repair_supplies_first",
+              "line": "Prioritise delivery of repair supplies."
+            }
+          ],
+          "source": "Human_1_10_NPC_Dialogue_Scripts.md Q015"
         }
       ],
       "quest_items": [],
@@ -4904,11 +4930,19 @@
           "choice_id": "q034.choice.relief_priority",
           "objective_id": "q034.objective.02",
           "source_rule": "Choose one of two legitimate local relief priorities, complete delivery, return to village continuity.",
-          "options_status": "two_priorities_not_named_in_verified_source",
+          "options_status": "one_option_verified_farms_first_option_not_scripted",
           "destination_mapping_status": "requires_narrative_review",
           "completion_behavior": "deliver_selected_relief_and_report_to_brenna",
           "persistent_choice_required": true,
-          "approval_status": "pending_narrative_review"
+          "approval_status": "pending_narrative_review",
+          "documented_dialogue_options": [
+            {
+              "id": "healing_house_first",
+              "line": "The healing house first.",
+              "effect": "Anwen's supplies go first; farmers receive their share on next cart."
+            }
+          ],
+          "source": "Human_10_20_NPC_Dialogue_Scripts.md Q034"
         }
       ],
       "quest_items": [],
