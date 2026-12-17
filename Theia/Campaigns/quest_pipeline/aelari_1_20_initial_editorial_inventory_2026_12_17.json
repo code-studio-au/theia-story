@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-17",
+  "race": "Aelari",
+  "scope": "Level 1–20 homeland editorial inventory and initial continuity review",
+  "sources": [
+    "Aelari_1_20_NPC_Dialogue_Scripts.md",
+    "Aelari_1_80_Campaign_Outline.md",
+    "Covenant_Narrative_Signoff.md"
+  ],
+  "inventory": {
+    "quests": 34,
+    "main": 18,
+    "optional": 16,
+    "duplicate_editorial_ids": 0
+  },
+  "story_findings": [
+    "Mother bear and three cubs are represented across the homeland arc",
+    "First cub receives care near the storehouse; second is rescued on the Ridgewatch approach; third is freed from trappers at Sylvaren",
+    "Ward markers and return crossing are addressed before the mother reunites with all three cubs",
+    "AE1-18 closes with a First Hunt meal",
+    "Campaign outline states AE1-18 precedes Q035; optional quests not required"
+  ],
+  "status": "initial_editorial_inventory_not_final_signoff",
+  "remaining": [
+    "Validate numbered main quest ordering and explicit optional dependencies against quest source",
+    "Review NPC knowledge and dialogue state boundaries",
+    "Confirm transition into Q035 and racial 20–40 route",
+    "Do not treat draft dialogue as automatically approved"
+  ]
+}
