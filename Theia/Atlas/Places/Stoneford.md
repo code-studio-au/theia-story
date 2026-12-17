@@ -20,7 +20,7 @@ up: "../Atlas.md"
 ## Connections
 **WORKING historical route:** Regional caravan road to Valecrown.
 
-**SUPERSEDED transport proposal:** Coaches were included in this old source but are not selected for the initial network. [Locked Travel and Transport](../Travel_and_Transport.md) specifies ships and fixed-route flight paths, with onward foot/mount travel. This does not approve a flight hub, schedule or new route at Stoneford.
+**SUPERSEDED transport proposal — historical reference only, not approved player-facing terminology:** Coaches were included in this old source but are not selected for the initial network. [Locked Travel and Transport](../Travel_and_Transport.md) specifies ships and fixed-route flight paths, with onward foot/mount travel. This does not approve a flight hub, schedule or new route at Stoneford. **Content-authoring guardrail:** Do not add coach services, coach-route signage, coach travel dialogue or coach map labels to the playable Alpha Stoneford export based on this archived proposal. Ordinary freight wagons and caravans in the established quest narrative are not a player transport service and should not be removed or renamed. Any future transport addition requires a separate approved decision.
 
 ## Community and function
 Warehouses, milling, workshops, transport and regional records; surrounding woodland and river threats
