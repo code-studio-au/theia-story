@@ -559,7 +559,7 @@
       "id": 35,
       "title": "The Covenant Calls",
       "location": "Covenant racial capitals and Tidehold",
-      "contact": "Local summons bearer / Corven's office",
+      "contact": "Local summons bearer / Registrar Amabel Cross at Corven's office",
       "objective": "Receive the universal summons after completing the player's racial 1–20 campaign; travel to Tidehold; register with Corven's office",
       "type": "main_story",
       "minLevel": 20,
@@ -569,7 +569,7 @@
       "mapId": null,
       "npcId": null,
       "encounterId": null,
-      "race_specific_prerequisite_policy": "Requires completion of the active character's own racial 1–20 campaign. Race-specific completion flags not yet assigned; do not interpret empty legacy prerequisites as unconditional availability."
+      "race_specific_prerequisite_policy": "Use Q035 eligibility.race_finales in Human_1_80_Current_Quest_Authoring_Manifest.json. Require the character's own finale even though the shared prerequisite list is empty. Q031 applies only to Humans. Q032–Q034 remain optional."
     },
     {
       "id": 36,
@@ -3113,8 +3113,8 @@
     "status": "BLOCKING_NOT_EXECUTABLE",
     "scope": "Q035 onward Covenant shared campaign",
     "legacy_completion_aliases": "HUMAN_Q035_DONE through HUMAN_Q184_DONE are legacy historical labels, not approved human-only runtime gates. Do not bind shared quests to human-only flags.",
-    "race_specific_entry": "Q035 requires completion of the active character's own racial 1–20 campaign; specific stable runtime identifiers remain unapproved.",
+    "race_specific_entry": "Q035 requires the character's own homeland finale. See the Q035 race_specific_prerequisite_policy above.",
     "common_progression": "After race-aware Q035 completion, Q036 onward uses shared Covenant progression independent of starting race; preserve legacy aliases only as migration provenance until stable IDs and journal migration are approved.",
-    "runtime_action": "Allocate stable cross-race IDs and migration mappings, validate accepted/completed journals against exact catalogue bytes, and test all four racial entry paths before import."
+    "runtime_action": "Verify remaining IDs and migration mappings, validate accepted and completed journals against exact catalogue bytes, and test all four entry paths before import."
   }
 }
