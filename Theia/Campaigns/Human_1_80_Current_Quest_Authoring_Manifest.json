@@ -25863,7 +25863,7 @@
         "evidence_provenance_needs_engine_binding",
         "inventory_and_choice_semantics_require_quest_specific_review"
       ],
-      "race_variants": "One shared quest ID and completion structure. Human: Millhaven, Elara, Anwen/Brenna/Darian. Dwarf/Aelari/Korrath: respective homelands and established familiar NPCs, to be bound when racial campaigns approved."
+      "race_variants": "One shared quest ID and completion/reward structure after both Q183 reports. Human: Elara in Millhaven (Anwen/Brenna/Darian familiar companions). Aelari: Talan at Maerin's orchard fence in Boughstead; optional orchard walk after completion. Dwarven: Torven at the reclaimed hold's public entrance in Orndal. Korrath: Urodan at an established First Highlands village gathering place. Narrative contacts and homecoming structures approved; stable actor IDs, exact world placements and runtime bindings remain unresolved."
     }
   ],
   "migration_provenance": "Consolidated from nine chapter draft JSON files, verified for 184 quest IDs, stage counts and target aliases; former files deleted from current tree, recoverable in Git history."
