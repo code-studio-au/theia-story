@@ -92,3 +92,32 @@ See [conditional dialogue review](Covenant_1_80_Dialogue_Review.md) and [consoli
 The canonical Human campaign explicitly locks Q032–Q034 as optional aftermath after Q031; Q035 follows the mandatory homeland resolution, not completion of Q034. The Q035 handoff never requires Cassian's ledger or a royal warrant for non-Human races.
 
 Q051 (The Feeder Gallery) and Q055 (The Nursery Route) are **optional** and must not be prerequisites for Q052, Q056, Q053, Q058 or Q066. Mandatory engineering authentication comes from Q049/Q050/Q052/Q053; mandatory ward authentication comes from Q054/Q056/Q057/Q058. Q051's mundane maintenance findings and Q055's rescued workers are supplementary context only. Skip routes must not assert the player performed these optional actions. The Q053 and Q058 authenticated reports remain mandatory evidence for the relevant foreign-capital routes; the player's own-capital homecoming supplies its approved equivalent. These are editorial prerequisite interpretations, not executable graph edits or changes to approved objectives.
+
+## Editorial race-specific dialogue overlay — Q047/Q053/Q059/Q062/Q066 (17 December 2026)
+
+**Status:** Accepted working editorial overlay for the shared story, preserving the Human canonical wording for Human players. These are narrative variants and evidence receipts, not executable conditions. Minor NPC names remain provisional where previously marked.
+
+| Quest | Race | Offer / completion or handoff dialogue | Evidence / access boundary |
+| --- | --- | --- | --- |
+| Q047 | Human | Retain canonical Mara completion: “The contract gives us a legitimate reason to seek Dwarven expertise.” | Q049 next; Q048 optional. |
+| Q047 | Dwarven | Mara: “Brynja can compare the Northwatch measurements with the hold's original drawings. Ask her to authenticate the difference before we accuse anyone.” | DW-H next, signed engineering comparison. |
+| Q047 | Aelari | Mara: “Caelith must compare the ward reference with her approved baseline. Your familiarity with Sylvaren cannot replace her independent findings.” | AE-H next, signed ward reference and permission. |
+| Q047 | Korrath | Mara: “Ask Urodan to compare the authenticated ancestral warning with Northwatch's measurements. Similarity is evidence to examine, not proof of a familiar culprit.” | KO-H next, Dromak's restricted consent. |
+| Q053 | Human | Retain canonical Bromund departure and Caelith receipt. | Both engineering report and letter must be received by Caelith before Q054. |
+| Q053 | Dwarven | Uses DW-H equivalent rather than repeating foreign Kar Durn chain. | Brynja comparison and Bromund introduction go to Caelith. |
+| Q053 | Aelari | Bromund: “Mara must receive the authenticated report and my letter. They establish a reason to ask, not authority to enter her investigation.” Mara: “Both records are received. The royal inquiry still requires its own permission.” | Receipt of both items at Valecrown; VC01 next. |
+| Q053 | Korrath | Bromund: “Take these findings to Caelith. Let her judge what the wards may reveal.” Caelith: “The report and letter are registered. Access to our records is a separate question.” | Receipt of both items at Sylvaren; Q054 next. |
+| Q059 | Human | Retain canonical Nessa coastal briefing. | Q058 coastal consent and engineering evidence already present. |
+| Q059 | Dwarven | Nessa: “Seralyth's limited reference is authenticated. Our destination remains a hostile installation, not an allied port.” | Q058 and DW-H engineering evidence. |
+| Q059 | Aelari | Nessa: “Caelith's signed reference, Brynja's engineering report and Aldren's procurement warrant agree on the inquiry's scope. None grants us permission from Dominion officers.” | Require AE-H, Q053 engineering report and VC06. |
+| Q059 | Korrath | Nessa: “Seralyth's limited reference and the engineering findings are in order. We can investigate the coastal lead without claiming authority over the Dominion.” | Q058 and Q053; KO-H retained. |
+| Q062 | Human | Retain canonical Mara completion to Drom Kar. | Q063 next. |
+| Q062 | Dwarven | Mara: “The coastal comparison is secure. Before Drom Kar, we must follow the royal procurement trail through Valecrown.” | VC01 next; then Q063–065. |
+| Q062 | Aelari | Mara: “The coastal findings and royal ledger are corroborated. Carry the sealed comparisons to Drom Kar.” | Q063 next; VC06 already completed. |
+| Q062 | Korrath | Mara: “Urodan's warning is already authenticated. Return privately to Sera in Drom Kar with these coastal findings; do not repeat the custodians' inquiry.” | Q066 next after all evidence; no Q063–065 repeat. |
+| Q066 | Human | Sera: “The reports from the holds, Sylvaren, the coast and Drom Kar establish a pattern. We are the Guardians; we offer association, not compulsory membership.” | Canonical Q065 and shared evidence. |
+| Q066 | Dwarven | Sera: “Your hold's authenticated drawings, the ward record, the royal ledger, the coast and Drom Kar now tell a common story. We are the Guardians. You may work beside us without surrendering your people's authority.” | DW-H, Q058, Q062, VC06, Q065. |
+| Q066 | Aelari | Sera: “Your homeland's ward record, the hold's drawings, the royal inquiry, the coast and Drom Kar establish a pattern. We are the Guardians; association is your choice.” | AE-H, Q053, VC06, Q062, Q065. |
+| Q066 | Korrath | Sera: “Your custodians' warning, Valecrown's ledger, Kar Durn's drawings, Sylvaren's ward record and the coastal findings agree. We are the Guardians. Our name gives us no authority over your homeland.” | KO-H, VC06, Q053, Q058, Q062; no Q063–065. |
+
+**Dialogue constraints:** These variants do not disclose Father's identity, Nhal or the Binding. Independent sovereign permission and evidence copies are preserved. Q051 and Q055 remain optional, and no line presumes their completion.
