@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "scope": "Human Q001-Q034 blocker classification and static stage-link review",
+  "status": "static_review_complete_narrative_validation_open",
+  "counts": {
+    "editorial_mapping_unapproved": 34,
+    "stable_runtime_id_unassigned": 34,
+    "stable_npc_target_ids_unassigned": 34,
+    "rewards_unbalanced": 34,
+    "evidence_provenance_needs_engine_binding": 34,
+    "inventory_and_choice_semantics_require_quest_specific_review": 34
+  },
+  "issues": [
+    {
+      "quest": "Q001",
+      "type": "editorial_manifest_mismatch",
+      "detail": "Manifest serializes Darian→Anwen→Brenna as four sequential stages; approved editorial rule permits three contacts in any order before Elara. Requires correction before claiming simulation parity."
+    }
+  ],
+  "notes": [
+    "Runtime IDs, NPC IDs, rewards and engine binding are implementation blockers, not automatic narrative failures.",
+    "Editorial mapping and quest-specific inventory/choice semantics require narrative review.",
+    "No executable branch simulation or dialogue audit is claimed by this report."
+  ],
+  "quest_count": 34
+}
