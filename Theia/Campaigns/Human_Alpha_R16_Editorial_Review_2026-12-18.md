@@ -1,6 +1,6 @@
 # Human Alpha · R16 editorial review · 18 December 2026
 
-**Creator acceptance · 18 December 2026.** The creator accepted **World history & lore** for the reviewed four-zone export and **Homeland quest authoring** for the 36 entries below, including the listed Alpha adaptations. Both have six of six Alpha checks. The [decision record](../../DECISIONS.md) preserves the limits. Full client interaction, dialogue and exact playable route reviews remain open.
+**Creator acceptance · 18 December 2026.** The creator accepted **World history & lore** for the reviewed four-zone export and **Homeland quest authoring** for the 36 entries below, including the listed Alpha adaptations. The creator also accepted **Racial campaigns** for the [exact Human route](#approved-human-route). All three categories have six of six Alpha checks. The [decision record](../../DECISIONS.md) keeps full client interaction and conditional dialogue open.
 
 This review uses the [canonical campaign](Human_1_80_Canonical_Campaign.md), [184-entry working manifest](Human_1_80_Current_Quest_Authoring_Manifest.json), [dependency reference](Human_1_80_Quest_Dependencies.json), [Human register](../Characters/Human_1_20_Zone_NPC_Register.md), [summons register](../Characters/Covenant_20_40_Zone_NPC_Register.md#q035-summons), [World Bible](../../THEIA_WORLD_BIBLE.md) and [decisions](../../DECISIONS.md). The [earlier evidence](Human_Alpha_Narrative_Evidence_Review_2026-12-18.md) and [four-zone audit](Human_Alpha_Four_Zone_Lore_Terminology_Audit_2026-12-18.md) describe earlier candidates. The [current contact decisions](../Characters/Human_Alpha_NPC_Reconciliation_2026-12-18.md#current-alpha-decisions) govern the cast.
 
@@ -24,6 +24,18 @@ The local editorial selection contains 3,062 occurrences and 2,171 distinct stri
 - [Stoneford](../Atlas/Places/Stoneford.md) distinguishes freight wagons from a passenger service. The local quarry consignment and missing shift are separate errands. Neither grants Q012 evidence. Perrin, Evin and Nera identify the same cases at the same warehouse. The dates suggest an inquiry and cannot establish guilt.
 - [Valecrown](../Atlas/Places/Valecrown.md) separates the Human court from alliance government. Garrick's opposition is insufficient evidence. The case witness and Halden have distinct statements, actors, gates and records. Cassian's responsibility is established through evidence before detention. Sorn is the combat target. Cassian survives in custody. The Dominion's wider role remains unresolved.
 - [Tidehold](../Atlas/Places/Tidehold.md) presents a mixed harbour. Aldren rules the Human kingdom. Corven's alliance mandate preserves the authority of all four peoples. No other homeland requires Aldren's commission. Neither the later hidden society nor the divine threat or covert orders are disclosed in the reviewed slice.
+
+## Approved Human route
+
+The creator approved the 21 required quests below for Alpha narrative on 18 December. The [current Human quest manifest](Human_1_80_Current_Quest_Authoring_Manifest.json) and [contact register](../Characters/Human_1_20_Zone_NPC_Register.md) govern the homeland sequence. The [summons register](../Characters/Covenant_20_40_Zone_NPC_Register.md#q035-summons) governs the transition.
+
+| Required quests | Story progression |
+| --- | --- |
+| Q001–Q004 and Q009–Q013 | Follow the missing caravan from Millhaven to the Stoneford records and secure the introduction to Mara. |
+| Q018–Q022 and Q027–Q031 | Establish the case in Valecrown, secure Cassian alive in the surface encounter and report the commission to Elara. |
+| Q035–Q036 | Receive the summons from Elara, register with Amabel at Tidehold and hear Corven's briefing. |
+
+The [revision 8 server results](https://github.com/code-studio-au/theia-mmo/blob/102073a45f63d18a34a7affdca859bbb4fb73631/docs/gameplay/evidence/covenant-alpha-2026-12-18/checks.json) record 70 distinct dialogue actions, three retries and 9,650 XP on the required Human run. The character reached level 20 and retained all 21 completions after restart. The separate 36-quest run included all 15 optional quests. Development travel moved the character between objectives. The continuous client journey remains unverified.
 
 ## Quest handoff
 

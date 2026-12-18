@@ -1108,7 +1108,23 @@ identifies the tested export.
   include movement checkpoints, an evacuation conveyed through dialogue
   and a surface encounter for the arrest.
 
-These decisions complete the two Alpha narrative checklists. Exact route
-sign-off, full NPC interaction and conditional dialogue reviews, encounter
-balance and implementation acceptance remain open. Later milestones and
-the approval status of the wider working manifest are unchanged.
+These decisions complete the two Alpha narrative checklists. The next
+decision records the separate route approval. NPC interactions, conditional
+dialogue, encounter balance and implementation acceptance remain open.
+Later milestones and the approval status of the wider working manifest
+are unchanged.
+
+## 2026-12-18 — Human Alpha racial campaign route accepted
+
+The creator accepted **Racial campaigns** for Alpha narrative, completing
+all six checks. The [approved R16 route](Theia/Campaigns/Human_Alpha_R16_Editorial_Review_2026-12-18.md#approved-human-route)
+covers Human levels 1–20 through Millhaven, Stoneford, Valecrown and
+Tidehold. The required sequence is Q001–Q004, Q009–Q013, Q018–Q022,
+Q027–Q031 and Q035–Q036. The 15 optional homeland quests remain optional.
+
+The decision includes the surface arrest, the return to Elara after the
+commission, Amabel's registration at Tidehold and Corven's briefing.
+The server completed the 21 required quests using development travel and
+restored the journal after a database restart. Continuous client questing,
+the full cast interaction review, conditional dialogue and implementation
+acceptance remain open. The decision covers the Human Alpha route only.
