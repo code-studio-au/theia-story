@@ -7,6 +7,8 @@ up: "../Atlas.md"
 ---
 # Stoneford
 
+**R16 Alpha design approval · 18 December 2026.** The [creator decision](../../../DECISIONS.md) confirms the boundaries, access and placement for Stoneford in the [four-zone R16 design](https://github.com/code-studio-au/theia-mmo/blob/5fa6697da9c45e7c5d3b00c7c2abb5b58eddc2e8/content/zones/covenant/CONTINENT.md). Legacy proposals and details outside that layout retain their previous status.
+
 **Authority:** [World Bible](../../../THEIA_WORLD_BIBLE.md) for world constraints; [canonical Human campaign](../../Campaigns/Human_1_80_Canonical_Campaign.md) for the established launch location and access sequence. Historical source details below remain WORKING or ARCHIVED unless explicitly established there.
 
 > [!note] Working geography
