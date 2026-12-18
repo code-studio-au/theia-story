@@ -393,7 +393,7 @@
       "title": "A Witness's Own Words",
       "location": "Valecrown and approaches",
       "contact": "Mara",
-      "objective": "Interview a witness without leading questions; record and compare the independent account.",
+      "objective": "Practise interviewing Halden, the Valecrown petition writer, without leading him. Compare his account of a public hearing with the usher’s seating record and file it with Mara.",
       "type": "regional_optional",
       "minLevel": 10,
       "prerequisites": [],

@@ -1,13 +1,13 @@
 ---
 type: character
-canon_status: Needs Review
+canon_status: approved-role; proposed-development
 source: "../Human_Alpha_NPC_Reconciliation_2026-12-18.md"
 source_status: WORKING
 up: "../Characters.md"
 ---
 # Reeve Agnes Holt
 
-**Approval scope:** Source-confirmed role and current playable-source mapping; the existing working personal name and any new character-development details remain subject to creator ratification. No new biography, family, quest, outcome or schedule is established.
+**Alpha approval · 18 December 2026.** The [creator decision](../../../DECISIONS.md) confirms this name, role and location. Character development, appearance, family relationships and schedules remain outside this approval.
 
 ## Public role and location
 

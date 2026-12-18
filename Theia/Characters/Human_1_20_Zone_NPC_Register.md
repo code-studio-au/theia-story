@@ -1,6 +1,6 @@
 # Human — Level 1–20 zone and NPC register
 
-**Status:** Derived narrative planning index, not new canon or runtime definitions. Source: [canonical campaign](../Campaigns/Human_1_80_Canonical_Campaign.md), [dependency index](../Campaigns/Human_1_80_Quest_Dependencies.json), [manifest](../Campaigns/Human_1_80_Current_Quest_Authoring_Manifest.json), [1–10 dialogue](../Campaigns/Human_1_10_NPC_Dialogue_Scripts.md), [10–20 dialogue](../Campaigns/Human_10_20_NPC_Dialogue_Scripts.md), [settlement register](../../THEIA_HUMAN_HEARTLANDS_SETTLEMENT_REGISTER.md). Existing approved roles and provisional names retain their status. Zone assignment is by campaign segment; recurring NPCs need not reside permanently in every zone they visit. Unnamed contacts remain role labels. All quest IDs are editorial. See [racial overview](../../COVENANT_RACIAL_1_20_OVERVIEW.md).
+**Status:** Derived narrative planning index, not new canon or runtime definitions. Source: [canonical campaign](../Campaigns/Human_1_80_Canonical_Campaign.md), [dependency index](../Campaigns/Human_1_80_Quest_Dependencies.json), [manifest](../Campaigns/Human_1_80_Current_Quest_Authoring_Manifest.json), [1–10 dialogue](../Campaigns/Human_1_10_NPC_Dialogue_Scripts.md), [10–20 dialogue](../Campaigns/Human_10_20_NPC_Dialogue_Scripts.md), [settlement register](../../THEIA_HUMAN_HEARTLANDS_SETTLEMENT_REGISTER.md). See the [approved Alpha contacts and scope](Human_Alpha_NPC_Reconciliation_2026-12-18.md#current-alpha-decisions). Other working identities retain their status. Zone assignment is by campaign segment; recurring NPCs need not reside permanently in every zone they visit. Unnamed contacts remain role labels. All quest IDs are editorial. See [racial overview](../../COVENANT_RACIAL_1_20_OVERVIEW.md).
 
 **R9 placement reference** · [Millhaven speakers](Seven_Roads_Roster.md#millhaven) · [Stoneford speakers](Seven_Roads_Roster.md#stoneford) · [Valecrown speakers](Seven_Roads_Roster.md#valecrown). These links describe the [playtest map](../Atlas/Seven_Roads/README.md). Campaign endpoints below keep their existing status.
 
@@ -41,11 +41,11 @@ H1 Millhaven (1–5), H2 Stoneford (5–10; includes Greyfall Quarry and Millhav
 | Q018 An Investigator's Standard | Main | Mara | Mara | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 | Q019 Dates in the Register | Main | Lysa | Lysa | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 | Q020 The King's Confidence | Main | Aldren | Aldren | Cassian supplies the military lead as a supporting scene contact; Aldren alone is the source journal giver and turn-in. The planning manifest retains its broader Aldren / Cassian contact label. Native interaction remains open. |
-| Q021 A Convenient Suspect | Main | Garrick | Mara | Creator-locked handoff: report independently checked military evidence to Mara, then Q022. Prior game-source journal uses Garrick; update and verify in the implementation pass. |
+| Q021 A Convenient Suspect | Main | Garrick | Mara | Creator-locked handoff: report independently checked military evidence to Mara, then Q022. The R16 candidate now uses Mara. Full client handoff verification remains open. |
 | Q022 Before the Request | Main | Mara | Mara | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 | Q023 The Clerk's Queue | Optional | Lysa | Lysa | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 | Q024 Bread and Barracks | Optional | Quartermaster Edwin Shaw | Quartermaster Edwin Shaw | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
-| Q025 A Witness's Own Words | Optional | Mara | Mara | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
+| Q025 A Witness's Own Words | Optional | Mara | Mara | Halden the petition writer provides the approved practice account. He is separate from the required Q022 case witness. |
 | Q026 The Walls Outside Court | Optional | Garrick | Garrick | Source journal endpoint cross-checked; native interaction and final runtime binding remain open. |
 
 ## H3 and Millhaven return / Q027–Q034

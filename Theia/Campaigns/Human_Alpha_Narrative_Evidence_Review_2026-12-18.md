@@ -1,5 +1,13 @@
 # Human Alpha narrative evidence review — 18 December 2026
 
+## Subsequent evidence and creator decisions
+
+The [18 December decisions](../../DECISIONS.md) confirm the 17 Alpha names, roles and locations, the separate Q025 practice witness and the R16 four-zone layout. The creator accepted Alpha narrative Zone design. Shared campaign already has separate editorial approval. The [current contact record](../Characters/Human_Alpha_NPC_Reconciliation_2026-12-18.md#current-alpha-decisions) supersedes earlier role and placement findings below.
+
+The creator clarified that the 17 December travel playtest reached **all Covenant zones in game**, with no quests completed. This supersedes the editor-only description below. The exact build, travel speed and platform were not specified. The [MMO candidate report](https://github.com/code-studio-au/theia-mmo/tree/5fa6697da9c45e7c5d3b00c7c2abb5b58eddc2e8/docs/gameplay/evidence/covenant-alpha-2026-12-18) separately records four simulated paths to the shared briefing and Linux client checks at all four Alpha locations. Complete native quest play and final lore review remain open.
+
+## Original assessment
+
 **Status: source-review evidence; not a final playable Alpha gate acceptance.** Scope is the locked Human opening through Millhaven (H1), Stoneford (H2), Valecrown (H3) and Tidehold (S1): Q001–034 (19 required, 15 optional) plus Q035–036. Beta and Release remain separate. No canon, quest IDs, rewards, XP, mechanics or source dialogue changed by this review.
 
 ## Sources and evidence limits

@@ -89,14 +89,19 @@ Cassian must initially appear helpful and competent, not a theatrical villain. A
 
 ## Q025 — A Witness's Own Words
 
-**Mara, offer / scene:** “I want the witness's words, not yours. People often try to give an investigator the answer they think she expects, especially when a royal office is involved. Ask what happened before you ask who was responsible. If they cannot remember something, record that too.”
+**Mara, offer / scene:** “Practise with Halden, the petition writer. Ask about the public hearing. Let him tell you where he stood before you tell him what you think he saw.”
 
-**Player:** “How do I avoid leading them?”
+**Player:** “Where were you standing, and what could you see?”
 
-**Mara, response:** “Let them finish. Record what they don't know as carefully as what they do.”
+**Halden:** “By the pillar with the broken foot. I could see the clerk’s desk. A girl in a red shawl was reading a petition about the price of bread.”
 
-**Completion:** “That account stands on its own. Whether it supports our theory is a separate matter.”
+**Player, leading question:** “You saw the baker read the petition, didn’t you?”
 
+**Halden, retry:** “Now I am wondering whether I saw that or whether I just heard you say it. Ask me about the room.”
+
+**Completion after checking the usher’s seating record:** “The seating record supports his account. I’ll put your work in the training file.”
+
+*Authoring boundary.* Use the two questions as alternatives. Only the open question advances the exercise. Neither response supplies the independent case testimony in Q022.
 
 ## Q026 — The Walls Outside Court
 

@@ -1,5 +1,18 @@
 # Human Alpha NPC reconciliation — 18 December 2026
 
+## Current Alpha decisions
+
+On 18 December the [creator approved](../../DECISIONS.md) the names, roles and locations of every linked card in the table below. Millhaven has Elara Fenwick, Darian Cole, Sister Anwen, Brenna Holt, Martin Hale, Tomas Greymere and Heddan Pike. Stoneford has Rowan Beck, Joss Arden and Agnes Holt. Valecrown has Mara Thorne, Lysa Marden, King Aldren Vaelmont, Garrick Ashford and Edwin Shaw. Tidehold has Amabel Cross and Corven Vaelmont. This confirms all **15 homeland and two transition profiles**. Martin supports the farm work. The distinct journal endpoint count remains 16.
+
+Apply these corrections to the dated source snapshot below.
+
+- Q021 starts with Garrick and ends with Mara, who offers Q022.
+- The petition witness supplies the required Q022 account only. The approved [petition writer Halden](Seven_Roads_Roster.md#halden) supplies Q025 practice testimony only. In the [R16 candidate](https://github.com/code-studio-au/theia-mmo/pull/82) he is `theia.covenant.hal` at 10325 east, 9754 south in Valecrown. This brings the runtime contact count to **44**. He is separate from Halden Marr and outside the 17-card register.
+
+The [runtime checks](https://github.com/code-studio-au/theia-mmo/tree/5fa6697da9c45e7c5d3b00c7c2abb5b58eddc2e8/docs/gameplay/evidence/covenant-alpha-2026-12-18) cover placements and selected interactions. Full NPC interaction acceptance remains open.
+
+## Earlier source review
+
 **Status: source-level role and placement review, not exhaustive runtime or creator name ratification.** Follow [canonical Human campaign](../Campaigns/Human_1_80_Canonical_Campaign.md), [manifest](../Campaigns/Human_1_80_Current_Quest_Authoring_Manifest.json), [Human NPC register](Human_1_20_Zone_NPC_Register.md), [shared NPC register](Covenant_20_40_Zone_NPC_Register.md), and [Alpha narrative review](../Campaigns/Human_Alpha_Narrative_Evidence_Review_2026-12-18.md). This is a derived evidence record. No game assets, dialogue outcomes, XP, IDs, quest rules, approved character details or placements were changed.
 
 ## Results

@@ -1,13 +1,13 @@
 ---
 type: character
-canon_status: Needs Review
+canon_status: approved-role; proposed-development
 source: "../Human_Alpha_NPC_Reconciliation_2026-12-18.md"
 source_status: WORKING
 up: "../Characters.md"
 ---
 # Registrar Amabel Cross
 
-**Approval scope:** Source-confirmed role and current playable-source mapping; the existing working personal name and any new character-development details remain subject to creator ratification. No new biography, family, quest, outcome or schedule is established.
+**Alpha approval · 18 December 2026.** The [creator decision](../../../DECISIONS.md) confirms this name, role and location. Character development, appearance, family relationships and schedules remain outside this approval.
 
 ## Public role and location
 
@@ -23,7 +23,7 @@ Q035 turn-in/registration only, after completion of the adventurer’s own homel
 
 ## Identity and continuity boundaries
 
-Working name shared across Covenant routes; no new personal history, family, faction authority or race-specific restriction proposed.
+The same registrar serves all Covenant routes. This role grants no additional faction authority and introduces no race-specific restriction.
 
 ## Current source placement
 

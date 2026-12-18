@@ -1,5 +1,7 @@
 # Human Alpha four-zone lore and terminology audit — 18 December 2026
 
+**Subsequent evidence · 18 December 2026.** The [R16 export review](https://github.com/code-studio-au/theia-mmo/tree/5fa6697da9c45e7c5d3b00c7c2abb5b58eddc2e8/docs/gameplay/evidence/covenant-alpha-2026-12-18) records zero guarded-term matches, the Q021 handoff, separate Q022 and Q025 witnesses, four racial summons runs and Linux conversations in each zone. The [creator decisions](../../DECISIONS.md) cover the R16 layout, named contact profiles and practice witness. Full semantic review and explicit lore approval remain open. The findings below describe the earlier source state.
+
 **Decision: Alpha World history & lore check 6 remains OPEN.** This is a focused documentary cross-check, not an exhaustive player-facing text export, native gameplay verification or creator final sign-off.
 
 ## Scope and sources

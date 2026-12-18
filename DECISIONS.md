@@ -1064,3 +1064,30 @@ Creator approved making the discrepancy a genuine contradiction: the same two ma
 ## 2026-12-18 — Q021 A Convenient Suspect: Garrick gives, Mara receives (LOCKED)
 
 Creator approved Garrick Ashford as the Q021 quest giver and Mara Thorne as its turn-in contact. Keep Garrick's account and the independent deployment/signature checks; the player reports the evidence to Mara, who concludes Q021 and offers Q022. Do not require a separate player return to Garrick merely to hand in the quest; arrange any return of his papers without an additional mandatory backtrack. Preserve Garrick's genuine opposition to peace and the distinction between that opposition and evidence of involvement. The existing Q020 prerequisite, four objective stages, Q022 handoff and all XP remain unchanged. Exact delivery wording is working. Reconcile the MMO journal endpoint, final acknowledgement and next quest availability in the consolidated implementation pass; no runtime change or verification is claimed here.
+
+## 2026-12-18 — Human Alpha contact identities and Q025 practice witness (LOCKED)
+
+The creator approved the **names, roles and locations** of the 17 linked
+[Alpha contact profiles](Theia/Characters/Human_Alpha_NPC_Reconciliation_2026-12-18.md).
+These are the fifteen Human homeland planning contacts and the two Tidehold
+contacts. Martin Hale supports Q005. Elara gives and receives it. This
+decision leaves biographies, appearances, family relationships, schedules,
+other supporting identities and complete client interaction review open.
+
+The creator also approved **Halden, the Valecrown petition writer**, as
+the practice witness for optional Q025. Mara gives and receives the exercise.
+Halden describes a public hearing. The usher's seating record helps the
+player check his account. He is distinct from Halden Marr and from the
+independent case witness required by Q022. Q025 cannot award case evidence,
+replace Q022 or gate Q027.
+
+## 2026-12-18 — Human Alpha narrative Zone design accepted (R16)
+
+The creator signed off the [R16 boundaries, access and placement](https://github.com/code-studio-au/theia-mmo/blob/5fa6697da9c45e7c5d3b00c7c2abb5b58eddc2e8/content/zones/covenant/CONTINENT.md)
+for H1 Millhaven, H2 Stoneford, H3 Valecrown and S1 Tidehold and accepted
+**Zone design for Alpha narrative**. The design covers the farm and
+freight roads, bridge and yard, gates and royal court, and the Embassy
+Highway to coastal Tidehold. Historical geography proposals outside the
+R16 layout retain their existing status. This decision leaves campaign
+sign-off, player-facing lore review, full quest play, multiplayer and
+implementation acceptance open.
