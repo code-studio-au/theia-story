@@ -1,5 +1,7 @@
 # Human Alpha narrative evidence review — 18 December 2026
 
+The [R16 editorial review](Human_Alpha_R16_Editorial_Review_2026-12-18.md) supersedes the earlier export findings below. It records the corrected bounty text, the four-zone inventory and all 36 quest handoffs.
+
 ## Subsequent evidence and creator decisions
 
 The [18 December decisions](../../DECISIONS.md) confirm the 17 Alpha names, roles and locations, the separate Q025 practice witness and the R16 four-zone layout. The creator accepted Alpha narrative Zone design. Shared campaign already has separate editorial approval. The [current contact record](../Characters/Human_Alpha_NPC_Reconciliation_2026-12-18.md#current-alpha-decisions) supersedes earlier role and placement findings below.
