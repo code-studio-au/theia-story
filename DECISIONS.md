@@ -1091,3 +1091,24 @@ Highway to coastal Tidehold. Historical geography proposals outside the
 R16 layout retain their existing status. This decision leaves campaign
 sign-off, player-facing lore review, full quest play, multiplayer and
 implementation acceptance open.
+
+## 2026-12-18 — Human Alpha lore and quest authoring accepted (R16)
+
+The creator accepted two additional narrative categories for the Human
+level 1–20 route through Millhaven, Stoneford, Valecrown and Tidehold.
+The [R16 editorial review](Theia/Campaigns/Human_Alpha_R16_Editorial_Review_2026-12-18.md)
+records the inventory and individual adaptations. The [revision 8 evidence](https://github.com/code-studio-au/theia-mmo/tree/41b24b0b5cab63a7553251273d89f143d1598a9a/docs/gameplay/evidence/covenant-alpha-2026-12-18)
+identifies the tested export.
+
+- **World history & lore** covers the reviewed four-zone wording and
+  terminology, including the corrected scope of Vessa's two bounties.
+  Text in images and prompts created only at runtime remain outside scope.
+- **Homeland quest authoring** covers the 34 Human homeland quests and
+  their handoff through Q035 and Q036. The accepted Alpha adaptations
+  include movement checkpoints, an evacuation conveyed through dialogue
+  and a surface encounter for the arrest.
+
+These decisions complete the two Alpha narrative checklists. Exact route
+sign-off, full NPC interaction and conditional dialogue reviews, encounter
+balance and implementation acceptance remain open. Later milestones and
+the approval status of the wider working manifest are unchanged.
